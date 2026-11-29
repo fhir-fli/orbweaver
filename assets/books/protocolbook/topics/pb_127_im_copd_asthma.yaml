@@ -24,6 +24,8 @@
 # Cross-book pass 2026-08-28: COPD saturation target 90-92% -> 88-92%, the
 #   standard hypercapnia cap this file's own header already flagged. Also
 #   states that the START trigger and the HOLD target are different numbers.
+# 2026-11-28: the closing callout still said 90–92%; now 88–92% like the
+#   oxygen box above it.
 # ============================================================
 
 topic:
@@ -108,4 +110,4 @@ topic:
         alert_fill: "0xFFFFF3E0"
         alert_text: "0xFFE65100"
       markdown: |
-        If the patient has known or suspected COPD, aim for an **spO₂ of 90–92%, not higher**.
+        If the patient has known or suspected COPD, aim for an **spO₂ of 88–92%, not higher**.

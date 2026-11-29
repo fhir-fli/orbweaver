@@ -1,4 +1,4 @@
-# translated-from-sha256: 1a4c6d4ea6e91af6f7f019be2605292d51c0dc96584f20268a388a141c4c1875
+# translated-from-sha256: e3005218cdd55dabbc0100d363451c21e215932a02adf1e3921c6354ed5bfcec
 topic:
   id: "pb-im-copd-asthma"
   title: "EPOC y asma del adulto"
@@ -73,4 +73,4 @@ topic:
       alert_fill: "0xFFFFF3E0"
       alert_text: "0xFFE65100"
     markdown: |
-      Si el paciente tiene EPOC conocida o sospechada, busque una **spO₂ de 90–92%, no más alta**.
+      Si el paciente tiene EPOC conocida o sospechada, busque una **spO₂ de 88–92%, no más alta**.

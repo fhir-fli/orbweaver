@@ -73,7 +73,7 @@ topic:
         - id: "major"
           label: "Major"
           criteria:
-            - "Over EKG Changes"
+            - "Overt EKG Changes"
             - "6.5 mEq/L and Over"
           actions:
             - provider_level: "A"
