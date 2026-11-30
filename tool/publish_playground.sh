@@ -16,6 +16,15 @@ DOCS="${1:-../fhir_fli_documentation}"
 BASE="/fhir_fli_documentation/orbweaver_demo/"
 [ -d "$DOCS/jaspr/web" ] || { echo "no docs site at $DOCS" >&2; exit 1; }
 
+# The WHO Pocket Book stays out of anything on the web: neither WHO licence
+# (202610340, 202611859) covers web distribution, only the app stores. The
+# playground's samples are all ProtocolBook, WVEMS and calculators, so drop
+# the who_imci asset folders from the bundle for this build, then restore.
+restore() { [ -f pubspec.yaml.bak ] && mv pubspec.yaml.bak pubspec.yaml; }
+trap restore EXIT
+cp pubspec.yaml pubspec.yaml.bak
+grep -v 'assets/books/who_imci/' pubspec.yaml.bak > pubspec.yaml
+
 rm -rf build/web
 flutter build web -t lib/main_playground.dart --release --no-tree-shake-icons --base-href "$BASE"
 sed -i 's#<title>[^<]*</title>#<title>Orbweaver Playground</title>#' build/web/index.html
@@ -23,6 +32,11 @@ sed -i 's#"name": *"[^"]*"#"name": "Orbweaver Playground"#; s#"short_name": *"[^
 
 rm -rf "$DOCS/jaspr/web/orbweaver_demo"
 cp -r build/web "$DOCS/jaspr/web/orbweaver_demo"
+if find "$DOCS/jaspr/web/orbweaver_demo" -path '*who_imci*' | grep -q .; then
+  echo "WHO material found in the playground build; refusing" >&2
+  rm -rf "$DOCS/jaspr/web/orbweaver_demo"
+  exit 1
+fi
 mkdir -p "$DOCS/jaspr/web/orbweaver/schema"
 cp schema/*.schema.json "$DOCS/jaspr/web/orbweaver/schema/"
 
