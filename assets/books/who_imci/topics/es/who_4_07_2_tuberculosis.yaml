@@ -1,0 +1,136 @@
+# translated-from-sha256: 18815d82274430121fabb2a6608f8195bef6b8b1af905a1b29cee80e32801cb2
+topic:
+  id: "who-imci-4-7-2-tuberculosis"
+  title: "Tuberculosis"
+  list_subtitle: "4.7.2 · Xpert Ultra · HRZE · 4 meses en la no grave"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["tuberculosis", "isoniazida", "rifampicina", "pirazinamida", "etambutol", "mantoux", "xpert ultra", "shine", "pediátrico"]
+  aliases:
+  - "TB"
+  category: "medical"
+  page_number: 115
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      La mayoría de los niños infectados por **M. tuberculosis** **no desarrollan TB**;
+      la progresión depende de la competencia inmunitaria, que es más débil en los **muy
+      pequeños** y está alterada por el **VIH, la desnutrición, el sarampión y la tos
+      ferina**. La TB es más grave en los **pulmones, las meninges o el riñón**; pueden afectarse
+      ganglios, huesos, articulaciones, abdomen y piel. Muchos niños se presentan
+      solo con **retraso del crecimiento, pérdida de peso o fiebre prolongada**. La tos
+      de **> 14 días** puede ser un signo de presentación; la TB pulmonar con esputo positivo se
+      diagnostica **rara vez** en los niños.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      El riesgo es mayor si hay un **caso activo en la casa**, desnutrición, VIH,
+      o sarampión en los últimos meses. Considere la TB en todo niño con:
+      - **pérdida de peso / retraso del crecimiento** inexplicados
+      - **fiebre > 2 semanas**
+      - **tos crónica ≥ 14 días** (± sibilancias)
+      - **contacto** con un adulto con TB pulmonar contagiosa probable/confirmada
+
+      A la exploración: líquido en un lado del tórax (menor entrada de aire, matidez
+      pétrea); adenopatías cervicales aumentadas **no dolorosas** o un absceso ganglionar;
+      signos de meningitis (LCR con predominio de linfocitos, proteínas altas); tumefacción/masas
+      abdominales; tumefacción/deformidad progresiva de un hueso o una articulación
+      (incluida la **columna**).
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      - **Baciloscopia (Ziehl–Neelsen) + cultivo** — tres aspirados gástricos
+        matutinos, LCR, líquido pleural o ascítico. Las tasas de detección son
+        bajas, así que un resultado **positivo confirma** pero uno **negativo no descarta** la TB.
+      - **Radiografía de tórax** — un patrón **miliar**, o un infiltrado /
+        consolidación persistente (a menudo con derrame o complejo primario), apoya la TB.
+      - **Mantoux / prueba cutánea con PPD** — **> 10 mm** sugiere TB; **< 10 mm** es
+        dudosa tras la BCG y puede ser **falsamente negativa** en el VIH, la enfermedad
+        miliar, la desnutrición grave o el sarampión reciente.
+      - **Xpert Ultra** (Xpert MTB/RIF Ultra) es ahora la **prueba diagnóstica
+        inicial en todo niño** con presunta TB — no solo cuando se sospecha TB-MDR o
+        TB asociada al VIH. Es mucho más sensible que el
+        Xpert original y además detecta la resistencia a la rifampicina. Use muestras
+        respiratorias (esputo, aspirado gástrico) **o heces** — una alternativa no invasiva
+        al aspirado gástrico. **Un Ultra negativo no descarta la
+        TB**; repítalo si el primer resultado es negativo y la probabilidad
+        previa es ≥ 5%.
+      - Ofrezca la **prueba del VIH de rutina** a todos los niños con sospecha de TB.
+  - type: "prose"
+    title: "Tratamiento — principios y dosis"
+    markdown: |
+      Dé un **ciclo completo** a todos los casos confirmados o muy probables;
+      **ante la duda, trate**. Siga el **programa nacional de TB**. Trate también
+      otros diagnósticos probables (neumonía bacteriana, meningitis, parásitos intestinales,
+      giardiasis) mientras valora la respuesta de la TB. Dosis diarias recomendadas (para
+      limitar la hepatotoxicidad):
+      - **Isoniazida (H): 10 mg/kg** (10–15; máx. 300 mg/día)
+      - **Rifampicina (R): 15 mg/kg** (10–20; máx. 600 mg/día)
+      - **Pirazinamida (Z): 35 mg/kg** (30–40)
+      - **Etambutol (E): 20 mg/kg** (15–25)
+  - type: "prose"
+    title: "Pautas de tratamiento (OMS 2022)"
+    markdown: |
+      - **TB no grave → 4 meses (2HRZ[E] / 2HR).** Los niños de **3 meses–16
+        años** con enfermedad no grave, sensible a los fármacos y con baciloscopia negativa pueden
+        curarse en **4 meses, no 6** (ensayo SHINE, NEJM 2022 — no inferior;
+        recomendación fuerte de la OMS). Añada **E** en entornos de alta prevalencia de VIH o donde
+        sea probable la resistencia a la isoniazida.
+      - **TB pulmonar grave / extensa → 6 meses (2HRZE / 4HR).** Mantenga
+        el ciclo de 6 meses en la enfermedad extensa o cavitada, la TB miliar o la
+        enfermedad con baciloscopia positiva.
+      - **Meningitis tuberculosa, TB vertebral con signos neurológicos, TB
+        osteoarticular → 12 meses (2HRZE / 10HR).** En la **meningitis tuberculosa
+        sensible a los fármacos**, una **pauta intensiva de 6 meses** — H, R y Z a dosis altas
+        con **etionamida en lugar de etambutol** — es una alternativa aceptada
+        a la pauta de 12 meses (OMS 2022).
+      - **Lactantes de 0–3 meses:** trate con prontitud con las pautas estándar,
+        ajustando las dosis a la edad y a la posible toxicidad.
+      - Pautas **intermitentes (tres veces por semana)** solo donde el TDO (tratamiento directamente observado) esté
+        bien establecido y el niño sea **VIH negativo** — nunca en zonas de alta prevalencia
+        de VIH.
+      - La **estreptomicina** **no** es de primera línea — resérvela para la TB-MDR en un niño
+        con sensibilidad conocida.
+  - type: "prose"
+    title: "Qué se considera TB no grave"
+    callout: true
+    markdown: |
+      La pauta de 4 meses se aplica a la enfermedad **no grave**, definida como: **
+      TB ganglionar periférica**; **TB ganglionar intratorácica sin obstrucción
+      de la vía aérea**; **derrame pleural no complicado**; o **enfermedad paucibacilar
+      no cavitada limitada a un lóbulo sin patrón miliar** —
+      y **con baciloscopia negativa**. Cualquier enfermedad más extensa, cavitada, miliar,
+      con baciloscopia positiva, o del SNC/hueso/articulación es **grave** y requiere la
+      pauta más larga.
+  - type: "prose"
+    title: "TB-MDR y vigilancia"
+    markdown: |
+      - **TB-MDR:** trátela con una **fluoroquinolona u otro fármaco de segunda línea**,
+        dentro de un programa de TB-MDR que funcione — decidido por un clínico
+        con experiencia en TB pediátrica.
+      - **Vigilancia:** confirme que se toma la medicación (observación directa);
+        vigile la **ganancia de peso a diario** y la **temperatura dos veces al día**.
+        La mejoría debe verse en **1 mes** — si no, revise la
+        adherencia, busque complicaciones y reconsidere el diagnóstico.
+  - type: "prose"
+    title: "Contactos y tratamiento preventivo"
+    markdown: |
+      - **Notifique** el caso a las autoridades sanitarias del distrito; asegúrese de que el tratamiento
+        lo supervisa el programa nacional de TB.
+      - **Cribe a todos los contactos domésticos** (y a los escolares si es necesario) y
+        trate los casos activos que encuentre.
+      - Los **niños < 5 años** (y los contactos niños mayores/adolescentes, y las
+        personas con VIH) que son contactos domésticos/estrechos y en los que — tras la
+        evaluación clínica — **no** se encuentra TB activa deben recibir
+        **tratamiento preventivo de la TB**. Opciones (OMS 2022):
+        - **6 meses de isoniazida (6H)** — 10 mg/kg/día (intervalo 7–15; máx. 300 mg)
+        - **3 meses de isoniazida + rifampicina (3HR)** — más corta, mejor cumplimiento
+        - **3 meses de isoniazida + rifapentina semanales (3HP)** — para niños
+          **≥ 2 años**
+
+        Las pautas más cortas basadas en rifamicinas tienen **mejores tasas de cumplimiento**
+        que 6 meses de isoniazida sola.
+      - **Seguimiento** en casa/hospital: compruebe la adherencia, cribe a los otros niños
+        de la familia, mejore la ventilación de la vivienda y reduzca el humo en el interior, apoye la
+        nutrición, y mantenga al día las vacunas.

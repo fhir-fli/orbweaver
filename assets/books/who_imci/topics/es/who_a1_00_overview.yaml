@@ -1,0 +1,72 @@
+# translated-from-sha256: 37b935b9a6f9ee6d4b5bbcc1112b2ff90106fb8b3cc9584a47c695dd58262878
+topic:
+  id: "who-imci-a1-practical-procedures"
+  title: "Procedimientos prácticos"
+  list_subtitle: "Anexo 1 · consentimiento, analgesia, sujeción"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + midazolam/ketamine PK"
+  tags: ["procedimientos", "anexo 1", "analgesia", "sedación", "midazolam", "ketamina", "sujeción", "pediátrico"]
+  aliases:
+  - "Procedimientos prácticos"
+  - "Anexo 1"
+  category: "medical"
+  page_number: 333
+  blocks:
+  - type: "prose"
+    title: "Antes de cualquier procedimiento"
+    highlight: true
+    markdown: |
+      - **Explique** primero el procedimiento a los padres — o al niño
+        si tiene edad suficiente — y **hable de los riesgos** y obtenga el **consentimiento**.
+      - Haga los procedimientos en **lactantes pequeños en un entorno cálido** para
+        **evitar la hipotermia**.
+      - **Una buena luz es imprescindible.** Explique a los niños mayores lo que va a
+        pasar.
+      - Dé **analgesia** cuando sea necesario.
+  - type: "prose"
+    title: "Analgesia y sedación para procedimientos"
+    markdown: |
+      En algunos procedimientos (p. ej., **colocación de un tubo torácico** o **canalización
+      femoral**), considere la **sedación con midazolam** o una **anestesia
+      ligera con ketamina** (vea el
+      [§9.1.2 cuidados intraoperatorios](topic:who-imci-9-1-2-intraoperative)).
+      - **Midazolam (benzodiacepina de elección):** **0.1–0.2 mg/kg IV**, o
+        **0.3–0.5 mg/kg intranasal / bucal / oral** cuando no hay vía
+        IV (acción más corta, varias vías; en la Lista de Medicamentos Esenciales para Niños de la OMS).
+        **Diazepam 0.1–0.2 mg/kg IV** es una alternativa si no hay
+        midazolam.
+      - **Ketamina: 4–5 mg/kg IM** (la biodisponibilidad IM es de ~40%, así que pueden
+        necesitarse dosis más altas, de hasta ~6–8 mg/kg) — actúa en **5–10 min** y
+        dura unos **20 min**; o **0.5–2 mg/kg IV** (inicio más rápido).
+  - type: "prose"
+    title: "⚠ Seguridad de la vía aérea durante la sedación"
+    callout: true
+    markdown: |
+      Al dar **cualquier sedación o anestesia ligera**: **controle la
+      vía aérea del niño**, **cuidado con la depresión respiratoria**, y
+      **vigile la saturación de oxígeno** con un pulsioxímetro cuando sea posible.
+      **Asegúrese de tener a mano una bolsa de reanimación — y, si es
+      posible, oxígeno.** Donde lo haya, el **flumazenilo** puede revertir la
+      sobresedación por benzodiacepinas (úselo **con precaución** — puede desencadenar
+      convulsiones) — pero **el soporte de la vía aérea y el oxígeno van primero**.
+  - type: "prose"
+    title: "Sujeción y envoltura del niño"
+    markdown: |
+      Se puede sujetar a un niño con seguridad **envolviéndolo en una sábana doblada**:
+      - Pase **un extremo** de la sábana **por debajo de los brazos** a ambos lados.
+      - Lleve el **otro extremo por delante** y **envuelva con él**
+        al niño.
+
+      La misma sujeción se usa para **inmovilizar a un niño para explorarle** los
+      ojos, los oídos o la boca.
+  - type: "prose"
+    title: "Procedimientos de este anexo"
+    markdown: |
+      - [A1.1 Administración de inyecciones](topic:who-imci-a1-1-injections) — IM, SC,
+        intradérmica.
+      - [A1.2 Administración de líquidos parenterales](topic:who-imci-a1-2-parenteral-fluids)
+        — IV periférica, intraósea, vena central, venodisección, umbilical.
+      - [A1.3 Sonda nasogástrica](topic:who-imci-a1-3-ng-tube)
+      - [A1.4 Punción lumbar](topic:who-imci-a1-4-lumbar-puncture)
+      - [A1.5 Drenaje torácico](topic:who-imci-a1-5-chest-drain)
+      - [A1.6 Punción suprapúbica](topic:who-imci-a1-6-suprapubic)
+      - [A1.7 Medición de la glucemia](topic:who-imci-a1-7-blood-glucose)

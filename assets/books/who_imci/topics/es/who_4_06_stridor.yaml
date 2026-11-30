@@ -1,0 +1,42 @@
+# translated-from-sha256: e2238d91d5447f25e98eccfe94634ce9069ecf0af86705eafa41f29336df1bd7
+topic:
+  id: "who-imci-4-6-stridor"
+  title: "Estridor"
+  list_subtitle: "4.6 · crup · difteria · epiglotitis · anafilaxia"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["estridor", "crup", "difteria", "epiglotitis", "anafilaxia", "vía aérea", "respiratorio", "pediátrico"]
+  aliases:
+  - "Estridor"
+  category: "medical"
+  page_number: 102
+  blocks:
+  - type: "prose"
+    title: "El signo de presentación es el estridor"
+    highlight: true
+    markdown: |
+      El estridor es un **ruido áspero durante la inspiración**, por estrechamiento de las
+      vías aéreas en la **orofaringe, la región subglótica o la tráquea**. Si la
+      obstrucción está **por debajo de la laringe**, el estridor puede aparecer también en la
+      espiración. Causas principales del estridor grave: **crup viral** (a menudo
+      sarampión u otros virus), **cuerpo extraño**, **absceso retrofaríngeo**,
+      **difteria** y **traumatismo laríngeo** (Cuadro 9). También puede aparecer en la
+      primera infancia por **anomalías congénitas**.
+  - type: "prose"
+    title: "Anamnesis"
+    markdown: |
+      - **primer** episodio de estridor o episodio **recurrente**
+      - antecedente de **atragantamiento**
+      - estridor presente **poco después del nacimiento**
+  - type: "table"
+    title: "Cuadro 9 · Diagnóstico diferencial del estridor"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Crup viral**", "Tos perruna; dificultad respiratoria; voz ronca; si es sarampión, signos de sarampión"]
+    - cells: ["**Absceso retrofaríngeo**", "Tumefacción de partes blandas en la parte posterior de la garganta; dificultad para tragar; fiebre"]
+    - cells: ["**Cuerpo extraño**", "Antecedente de atragantamiento brusco; dificultad respiratoria"]
+    - cells: ["**Difteria**", "**Cuello de toro** por adenopatías cervicales y edema; garganta enrojecida; **membrana faríngea grisácea**; secreción nasal sanguinolenta; sin vacunación DPT"]
+    - cells: ["**Epiglotitis**", "Estridor suave; **niño de aspecto «séptico»**; tos escasa o nula; **babeo** de saliva; incapacidad para beber"]
+    - cells: ["**Anomalía congénita**", "Estridor presente desde el nacimiento"]
+    - cells: ["**Anafilaxia**", "Antecedente de exposición a un alérgeno; sibilancias; choque; urticaria y edema de labios y cara"]
+    - cells: ["**Quemaduras**", "Labios tumefactos; inhalación de humo"]

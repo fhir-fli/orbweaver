@@ -1,0 +1,27 @@
+# translated-from-sha256: 40d6b3cbebcebf0745c509f6760deef7845d89d7e7c2f37ab3bb9148a129ac35
+topic:
+  id: "who-imci-8-6-1-discharge"
+  title: "Alta hospitalaria"
+  list_subtitle: "8.6.1 · respuesta lenta · control de CV · seguimiento ambulatorio"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "alta", "seguimiento", "pediátrico"]
+  aliases:
+  - "Alta en el VIH"
+  category: "medical"
+  page_number: 249
+  blocks:
+  - type: "prose"
+    title: "Los que responden despacio pueden irse a casa"
+    highlight: true
+    markdown: |
+      Los niños infectados por el VIH pueden responder **despacio o de forma incompleta** al
+      tratamiento habitual, y pueden tener **fiebre persistente, diarrea persistente y
+      tos crónica**. Si su **estado general es bueno**, no necesitan
+      permanecer en el hospital sino que pueden **verse regularmente de forma ambulatoria**.
+  - type: "prose"
+    title: "Antes del alta"
+    markdown: |
+      - **Mida la carga viral** antes del alta, y de nuevo a las **2–4 semanas** de
+        iniciar o cambiar el TAR.
+      - Asegúrese de que estén en marcha el **suministro de TAR y el apoyo a la adherencia** — un
+        **cuidador** responsable identificado y la **vinculación con la atención ambulatoria del VIH**.

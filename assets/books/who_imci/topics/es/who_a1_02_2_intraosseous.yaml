@@ -1,0 +1,79 @@
+# translated-from-sha256: c9b3a2dce7485c31f2de4bc030d170ad36292dfa2fdb28bfcc402b5e3de1d62d
+topic:
+  id: "who-imci-a1-2-2-intraosseous"
+  title: "Infusión intraósea"
+  list_subtitle: "A1.2.2 · tibia proximal · acceso de urgencia"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + PALS / EZ-IO"
+  tags: ["procedimientos", "intraósea", "io", "tibia proximal", "acceso de urgencia", "anexo 1", "pediátrico"]
+  aliases:
+  - "Intraósea"
+  - "Acceso IO"
+  category: "medical"
+  page_number: 340
+  blocks:
+  - type: "prose"
+    title: "Acceso de urgencia seguro"
+    highlight: true
+    markdown: |
+      La infusión intraósea es un método **seguro, sencillo y fiable** de administrar
+      líquidos y fármacos en una urgencia **cuando no es posible el acceso
+      venoso**.
+      - **Primera opción:** la **tibia proximal** — el centro de la
+        cara anteromedial, en la unión del tercio superior y el
+        medio (para evitar la placa epifisaria), o al menos **1–2 cm por debajo
+        de la tuberosidad tibial**.
+      - **Alternativa:** el **fémur distal**, 2 cm por encima del cóndilo
+        lateral.
+  - type: "prose"
+    title: "Material"
+    markdown: |
+      - **Agujas de médula ósea / intraóseas de calibre 15–18** (o de **calibre 21**
+        si no las hay). Si no hay ninguna, pueden usarse **agujas hipodérmicas o palomillas
+        de gran calibre** en los niños pequeños. Un **dispositivo IO comercial**
+        (p. ej., EZ-IO) es más rápido donde lo haya.
+      - Solución antiséptica y gasas estériles.
+      - Una **jeringa estéril de 5 ml llena de solución salina normal**, una segunda
+        jeringa estéril de 5 ml, equipo de infusión IV y **guantes estériles**.
+  - type: "prose"
+    title: "Técnica"
+    markdown: |
+      - Coloque un **almohadillado bajo la rodilla** para que quede flexionada **30°** desde
+        la extensión, con el talón apoyado en la mesa. Localice el sitio; lávese las manos
+        y póngase guantes estériles; limpie la piel.
+      - **Estabilice la tibia proximal** con la mano izquierda (ya no estéril)
+        — sujete el muslo y la rodilla por encima y por fuera del sitio, con los dedos
+        y el pulgar alrededor de la rodilla pero **no directamente detrás** del sitio de
+        inserción. Vuelva a palpar las referencias.
+      - Introduzca la aguja con un **ángulo de 90°**, con el bisel hacia el pie.
+        Avance despacio con un movimiento **suave y firme de giro/perforación**.
+      - **Pare** cuando note una **disminución brusca de la resistencia** o pueda
+        aspirar sangre — la aguja está ahora fija en el hueso. **Retire el
+        estilete.**
+      - **Aspire 1 ml de médula** (parece sangre) para confirmar la colocación.
+        Conecte la jeringa de solución salina, estabilice la aguja, e **inyecte despacio
+        3 ml** mientras palpa en busca de extravasación. Si no la hay, inicie la infusión.
+      - Aplique los apósitos y fije la aguja.
+      - **Nota:** no poder aspirar médula **no** significa que la aguja esté
+        mal colocada.
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      - Vigile la infusión por la facilidad con que fluye el líquido y la respuesta
+        clínica del niño. **Compruebe que la pantorrilla no se hincha** durante la
+        infusión.
+      - **Pare y retire la aguja en cuanto haya un acceso
+        venoso** — en cualquier caso, **no la mantenga > 24 h** (para limitar el
+        riesgo de infección).
+      - **Recién nacidos:** el acceso IO **puede** usarse, pero se **prefiere la vena
+        umbilical** para la reanimación neonatal
+        ([A1.2.5](topic:who-imci-a1-2-5-umbilical)).
+  - type: "prose"
+    title: "⚠ Complicaciones"
+    callout: true
+    markdown: |
+      - **Penetración incompleta** de la cortical ósea — la aguja no queda
+        bien fija; se produce infiltración bajo la piel.
+      - **Penetración de la cortical posterior** (más frecuente) —
+        infiltración; la pantorrilla se pone tensa.
+      - **Infección** — celulitis en el sitio, o (rara vez)
+        **osteomielitis**.

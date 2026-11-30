@@ -9,8 +9,9 @@ tool/l10n/second_read/summary.tsv.
 
     tool/l10n/bakeoff/.venv/bin/python tool/l10n/second_read.py [--limit N]
 
-Pages: every page es.py translates (WHO is not among them: licence 202610340
-does not cover translation, so no WHO text goes to a model). Pairs where the
+Pages: every page es.py translates except WHO. WHO licence 202610340, clause 6,
+forbids releasing the licensed material into public LLMs, and this reader sends
+text to a hosted model, so no WHO text goes to it. Pairs where the
 Spanish has no letters are skipped (numbers and signs the checker already
 compares). Long pages go in chunks of CHUNK pairs.
 
@@ -75,7 +76,8 @@ def parse(text):
 
 def pages():
     return [e for e in es.english_pages()
-            if os.path.exists(os.path.join(REPO, es.target(e)))]
+            if '/who_imci/' not in e
+            and os.path.exists(os.path.join(REPO, es.target(e)))]
 
 
 def main():

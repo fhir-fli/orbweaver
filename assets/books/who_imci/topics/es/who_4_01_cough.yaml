@@ -1,0 +1,95 @@
+# translated-from-sha256: 9cf3b666e6d52d35ae4d57273799a695d2c15059453f1101005f371c86a02e93
+topic:
+  id: "who-imci-4-1-cough"
+  title: "Niño que consulta por tos"
+  list_subtitle: "4.1 · anamnesis · exploración · diferencial (Cuadro 6)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["tos", "dificultad para respirar", "neumonía", "diagnóstico diferencial", "respiración rápida", "respiratorio", "pediátrico"]
+  aliases:
+  - "Tos"
+  - "Dificultad para respirar"
+  category: "medical"
+  page_number: 76
+  blocks:
+  - type: "prose"
+    title: "Sobre este capítulo"
+    highlight: true
+    markdown: |
+      La tos y la dificultad para respirar son frecuentes en los niños pequeños, y van
+      desde una enfermedad leve y autolimitada hasta una potencialmente mortal. La mayoría
+      de los episodios de tos son el **resfriado común** — pero la causa grave más
+      frecuente y la principal causa de muerte es la **neumonía**, que debe considerarse
+      **primero** en cualquier diferencial (Cuadro 6). Este capítulo abarca a los niños
+      de **2 meses a 5 años**; para los lactantes **< 2 meses** vea el
+      [§3](topic:who-imci-3-6-danger-signs), y para los niños con desnutrición
+      grave vea el §7.
+  - type: "prose"
+    title: "Anamnesis"
+    markdown: |
+      Preste especial atención a:
+      - la **tos** — su **duración**, y cualquier **acceso con estridor inspiratorio (gallo),
+        vómitos o cianosis central**
+      - la **exposición a la TB** (o tos crónica) en la familia
+      - un antecedente de **atragantamiento** o de **inicio brusco** de los síntomas
+      - infección por **VIH** conocida o posible
+      - los **antecedentes de vacunación** — BCG, DPT, sarampión, **Haemophilus influenzae
+        tipo b**, neumococo
+      - antecedentes personales o familiares de **asma**
+  - type: "prose"
+    title: "Exploración — general y torácica"
+    markdown: |
+      No todos los niños muestran todos los signos.
+      - **General:** cianosis central; apnea, boqueo, quejido, aleteo
+        nasal, sibilancia o estridor audibles; **cabeceo** (sincrónico con la
+        inspiración — dificultad grave); taquicardia; palidez palmar intensa.
+      - **Frecuencia respiratoria** — cuéntela durante **1 min con el niño tranquilo**.
+        **Respiración rápida:** **< 2 meses ≥ 60**, **2–11 meses ≥ 50**,
+        **1–5 años ≥ 40** respiraciones/min.
+      - **Pulsioximetría (SpO₂)** — mídala en **todo** niño con tos o
+        dificultad para respirar donde sea posible. La **hipoxemia (SpO₂ < 90%)**
+        predice fuertemente la muerte y puede estar presente **sin cianosis
+        visible** — trátela como un signo vital esencial, no como una prueba opcional.
+      - **Tórax:** tiraje subcostal; hiperinsuflación; latido de la punta o
+        tráquea desplazados de la línea media; PVY elevada; a la auscultación, crepitantes
+        gruesos, ausencia de entrada de aire o respiración bronquial, o sibilancias;
+        ritmo cardíaco anormal; signos de **derrame** a la percusión (matidez
+        pétrea) o de **neumotórax** (hiperresonancia).
+  - type: "prose"
+    title: "Qué se considera tiraje subcostal"
+    callout: true
+    markdown: |
+      El **tiraje subcostal** es cuando la parte inferior de la pared torácica se **hunde**
+      al inspirar. Si solo se hunden las partes blandas **entre las costillas**
+      o **por encima de la clavícula**, **no** es tiraje
+      subcostal.
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      - **Pulsioximetría** — para detectar la hipoxia y decidir cuándo iniciar y
+        retirar el oxígeno ([Cuadro 5](topic:who-imci-chart5-oxygen)).
+      - **Hemograma completo.**
+      - **Radiografía de tórax** solo en la **neumonía grave**, la neumonía que no
+        responde al tratamiento, las complicaciones, el diagnóstico dudoso o la
+        enfermedad asociada al VIH.
+  - type: "table"
+    title: "Cuadro 6 · Diagnóstico diferencial de la tos / dificultad respiratoria"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Neumonía**", "Tos con **respiración rápida**; tiraje subcostal; fiebre; crepitantes gruesos, respiración bronquial o matidez; quejido"]
+    - cells: ["**Derrame / empiema**", "Menor movimiento del lado afectado; **matidez pétrea**; ausencia de entrada de aire sobre el derrame"]
+    - cells: ["**Asma / sibilancias**", "Episodios recurrentes de falta de aire o sibilancias; tos nocturna o sibilancias con el ejercicio; **responde a los broncodilatadores**; antecedentes familiares/personales de alergia o asma"]
+    - cells: ["**Bronquiolitis**", "Tos; sibilancias y crepitantes; habitualmente **edad < 1 año**"]
+    - cells: ["**Paludismo**", "Respiración rápida en un niño febril; **frotis o PDR positivos**; palidez palmar; zona endémica; respiración profunda (acidótica); auscultación pulmonar limpia"]
+    - cells: ["**Anemia grave**", "Falta de aire con el esfuerzo; palidez palmar intensa; **Hb < 6 g/dl**"]
+    - cells: ["**Insuficiencia cardíaca**", "PVY elevada (niños mayores); latido de la punta desplazado a la izquierda; soplo cardíaco; ritmo de galope; crepitantes finos en las bases pulmonares; hígado aumentado y palpable"]
+    - cells: ["**Cardiopatía congénita (cianótica)**", "Cianosis; acropaquias; soplo cardíaco; signos de insuficiencia cardíaca"]
+    - cells: ["**Cardiopatía congénita (acianótica)**", "Dificultad para alimentarse/mamar con retraso del crecimiento; sudoración de la frente; precordio hiperdinámico; soplo cardíaco; signos de insuficiencia cardíaca"]
+    - cells: ["**Tuberculosis**", "**Tos crónica (> 14 días)**; contacto con TB; crecimiento escaso/pérdida de peso; Mantoux positivo; complejo primario o TB miliar en la radiografía; esputo positivo en niños mayores"]
+    - cells: ["**Tos ferina**", "Accesos de tos con **gallo, vómitos, cianosis o apnea**; bien entre los accesos; sin fiebre; sin vacunación DPT"]
+    - cells: ["**Cuerpo extraño**", "Antecedente de **atragantamiento brusco**; estridor o dificultad respiratoria bruscos; sibilancia focal o disminución focal de los ruidos respiratorios"]
+    - cells: ["**Neumotórax**", "Inicio brusco (habitualmente tras un traumatismo torácico importante); hiperresonancia en un lado; desplazamiento mediastínico al lado opuesto"]
+    - cells: ["**Neumonía por Pneumocystis**", "Lactante de 2–6 meses con cianosis central; tórax hiperexpandido; respiración rápida; acropaquias; cambios radiográficos con auscultación pulmonar limpia; VIH positivo en la madre o el niño"]
+    - cells: ["**Crup**", "Estridor inspiratorio; sarampión actual; tos perruna; voz ronca"]
+    - cells: ["**Difteria**", "Sin vacunación DPT; estridor inspiratorio; **membrana faríngea grisácea**; arritmia cardíaca"]
+    - cells: ["**COVID-19**", "Contacto con un caso; fiebre, tos, a veces respiración rápida o hipoxia (puede ser **silente** — mida la SpO₂); anosmia/ageusia en niños mayores; suele ser leve en los niños pero puede causar neumonía o (rara vez) MIS-C semanas después de la infección"]

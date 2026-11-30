@@ -1,0 +1,61 @@
+# translated-from-sha256: cdff908001bb539f04904cce4d9aed4e61ca861b3769bcb942b7ffa200e14c5e
+topic:
+  id: "who-imci-4-5-wheeze"
+  title: "Sibilancias"
+  list_subtitle: "4.5 · respuesta al broncodilatador · diferencial (Cuadro 8)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["sibilancias", "broncodilatador", "salbutamol", "asma", "bronquiolitis", "respiratorio", "pediátrico"]
+  aliases:
+  - "Sibilancias"
+  category: "medical"
+  page_number: 91
+  blocks:
+  - type: "prose"
+    title: "Qué le dicen las sibilancias"
+    highlight: true
+    markdown: |
+      La sibilancia es un **silbido agudo en la espiración** por estrechamiento de
+      la vía aérea distal. Para oír una sibilancia leve, acerque el oído a la boca
+      del niño mientras está tranquilo, o use un estetoscopio.
+      - **< 2 años:** sobre todo **virales** (bronquiolitis, tos y resfriados).
+      - **> 2 años:** sobre todo **asma** (Cuadro 8).
+
+      Algunos niños con **neumonía** también tienen sibilancias — considere siempre la
+      neumonía, sobre todo si hay respiración rápida. Un niño con sibilancias pero
+      **sin fiebre, sin tiraje y sin signos de peligro** es poco probable que tenga
+      neumonía y **no debe** recibir antibióticos.
+  - type: "prose"
+    title: "Anamnesis y exploración"
+    markdown: |
+      - **Anamnesis:** sibilancias previas; falta de aire, tos o sibilancias nocturnas / de
+        madrugada; respuesta a los broncodilatadores; diagnóstico de asma
+        o tratamiento prolongado del asma; antecedentes familiares de alergia o asma.
+      - **Exploración:** sibilancias espiratorias; espiración prolongada; percusión
+        resonante; hiperinsuflación; roncus; falta de aire en reposo o con el
+        esfuerzo; tiraje subcostal si es grave.
+  - type: "prose"
+    title: "Respuesta a un broncodilatador de acción rápida"
+    markdown: |
+      Si la causa de las sibilancias no está clara, o el niño tiene respiración rápida o
+      tiraje, dé un **broncodilatador de acción rápida** y **revalore
+      a los 15 min** — la respuesta ayuda al diagnóstico. Adminístrelo mediante
+      (vea el [§4.5.2](topic:who-imci-4-5-2-asthma) para las dosis):
+      - **salbutamol nebulizado**, o
+      - **salbutamol con inhalador de dosis medida + cámara espaciadora**, o
+      - **adrenalina subcutánea** si no hay ninguno de los anteriores.
+
+      **Signos de mejoría:** menos dificultad respiratoria (respiración más fácil),
+      menos tiraje subcostal, mejor entrada de aire. Los niños que siguen
+      con signos de **hipoxia** (cianosis, SpO₂ ≤ 90%, no puede beber, tiraje
+      grave) o respiración rápida tras el broncodilatador deben recibir una **segunda
+      dosis** e **ingresar**.
+  - type: "table"
+    title: "Cuadro 8 · Diagnóstico diferencial de las sibilancias"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Asma**", "Sibilancias / opresión torácica recurrentes, algunas sin relación con resfriados o inducidas por el ejercicio; hiperinsuflación; espiración prolongada; entrada de aire reducida (si es grave); **buena respuesta a los broncodilatadores**"]
+    - cells: ["**Bronquiolitis**", "**Primer** episodio de sibilancias en un niño **< 2 años**; en la temporada de bronquiolitis; hiperinsuflación; espiración prolongada; entrada de aire reducida (si es grave); **respuesta escasa o nula** a los broncodilatadores; apnea en lactantes pequeños (sobre todo prematuros)"]
+    - cells: ["**Sibilancias con tos o resfriado**", "Sibilancias siempre relacionadas con tos y resfriados; sin antecedentes familiares/personales de asma, eccema, fiebre del heno; espiración prolongada; **buena respuesta** a los broncodilatadores; tienden a ser **menos graves** que las sibilancias del asma"]
+    - cells: ["**Cuerpo extraño**", "Inicio brusco de atragantamiento o sibilancias; las sibilancias pueden ser **unilaterales**; atrapamiento aéreo con hiperresonancia y desplazamiento mediastínico; colapso pulmonar; **sin respuesta** a los broncodilatadores"]
+    - cells: ["**Neumonía**", "Fiebre; crepitantes gruesos; quejido"]

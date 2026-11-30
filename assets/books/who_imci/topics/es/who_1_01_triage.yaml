@@ -1,0 +1,50 @@
+# translated-from-sha256: c6dbc333f975a3c0fbc4156642c1e99c4308e560d419a61e2548730742f55981
+topic:
+  id: "who-imci-1-1-triage"
+  title: "Triaje"
+  list_subtitle: "1.1 · urgencia / prioridad / no urgente"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + SpO2/FEAST"
+  tags: ["triaje", "signos de urgencia", "signos de prioridad", "etat", "aiepi", "pediátrico"]
+  aliases:
+  - "ETAT"
+  - "Signos de urgencia"
+  category: "medical"
+  page_number: 2
+  blocks:
+  - type: "prose"
+    title: "Qué es el triaje"
+    highlight: true
+    markdown: |
+      El **triaje** es el proceso de evaluar rápidamente a los niños enfermos
+      poco después de su llegada, para clasificarlos en tres grupos:
+
+      - **Urgencia** — tienen signos de urgencia; necesitan
+        **tratamiento inmediato**.
+      - **Prioridad** — tienen signos de prioridad; pasan al
+        **principio de la fila** para ser evaluados sin demora.
+      - **No urgente** — sin signos de urgencia ni de prioridad;
+        esperan su turno.
+  - type: "prose"
+    title: "Signos de urgencia"
+    markdown: |
+      - **Respiración obstruida o ausente**
+      - **Dificultad respiratoria grave**
+      - **Cianosis central** — o **SpO₂ < 90%** donde haya
+        pulsioximetría
+      - **Signos de choque** — manos frías, llenado capilar > 3 s,
+        frecuencia cardíaca rápida con pulso débil, PA baja/no medible
+      - **Coma** (o conciencia muy disminuida)
+      - **Convulsiones**
+      - **Deshidratación grave** en un niño con diarrea — letargia,
+        ojos hundidos, pliegue cutáneo que regresa muy lentamente (dos cualesquiera)
+  - type: "prose"
+    title: "Actúe ya"
+    callout: true
+    markdown: |
+      - Los niños con **cualquier** signo de urgencia necesitan
+        **tratamiento inmediato para evitar la muerte**.
+      - Si un niño tiene **uno o más signos de urgencia**, **no**
+        pierda tiempo buscando signos de prioridad — trate primero.
+      - En el choque, los líquidos son **prudentes, no reflejos** (tras FEAST)
+        — vea el [Cuadro 7](topic:who-imci-chart7-iv-fluids-shock).
+      - Los signos de prioridad están en la página siguiente (1.2).

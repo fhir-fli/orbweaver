@@ -1,0 +1,85 @@
+# translated-from-sha256: 6475ed8857a92fa5a144886b0877aa4bc67294c9bd0afc8235c59a7f0c318fe6
+topic:
+  id: "who-imci-3-11-3-lbw-problems"
+  title: "BPN — problemas frecuentes"
+  list_subtitle: "3.11.3 · síndrome de dificultad respiratoria · ECN"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (LISA, NEC probiotics)"
+  tags: ["síndrome de dificultad respiratoria", "sdr", "enterocolitis necrosante", "ecn", "cpap", "surfactante", "lisa", "probióticos", "prematuro", "pediátrico"]
+  aliases:
+  - "SDR"
+  - "Enterocolitis necrosante"
+  category: "medical"
+  page_number: 61
+  blocks:
+  - type: "prose"
+    title: "Síndrome de dificultad respiratoria"
+    highlight: true
+    markdown: |
+      Los prematuros tienen riesgo de SDR por **déficit de surfactante**. El riesgo
+      se reduce con **corticoides prenatales** en la madre con riesgo de
+      parto prematuro — **betametasona 12 mg IM cada 24 h × 2 dosis**
+      (preferida), **o dexametasona 6 mg IM cada 12 h × 4 dosis**. El SDR
+      suele aparecer
+      en los **primeros 3 días** y es autolimitado (el nacimiento desencadena la producción
+      de surfactante) — dé soporte al lactante hasta que se resuelva el déficit. Las características
+      suelen ser evidentes en las **4 h** siguientes al nacimiento:
+      - **taquipnea**
+      - **quejido espiratorio**
+      - **tiraje intercostal / subcostal**
+      - **cianosis**
+  - type: "prose"
+    title: "SDR — tratamiento"
+    markdown: |
+      - **Manipulación mínima** del lactante.
+      - **Oxígeno suplementario** si es necesario para mantener la **SpO₂ en 90–95%** (límites
+        de alarma 89% / 95% — evite la hipoxia y el daño ocular de la hiperoxia).
+      - **Al principio sin alimentación oral**; dé **líquidos IV**.
+      - Mantenga una **temperatura normal**.
+      - **Antibióticos IV** para la sepsis neonatal (es difícil descartar la neumonía
+        como causa).
+      - **CPAP** — se usa incluso en la espiración para evitar el colapso de la vía aérea, mejorar
+        la oxigenación y reducir la fatiga respiratoria (§10.7).
+      - El **surfactante**, si lo hay, mejora los resultados — adminístrelo mediante la
+        **técnica LISA** (un catéter fino, o una **sonda de alimentación 8F** donde no
+        haya catéteres específicos) durante la **respiración espontánea
+        con CPAP**, evitando la intubación.
+      - Si persisten la dificultad respiratoria o la hipoxemia, haga una **radiografía de tórax**
+        para descartar un neumotórax.
+  - type: "prose"
+    title: "Enterocolitis necrosante"
+    markdown: |
+      Una **infección intestinal** que puede aparecer en los lactantes de bajo peso al nacer,
+      sobre todo **después de iniciar la alimentación enteral** — más frecuente en
+      los alimentados con fórmula, pero posible en los que reciben lactancia materna. **Prevención:**
+      leche materna en lugar de fórmula, y — donde haya productos de **calidad
+      farmacéutica** — **probióticos multicepa**, que reducen
+      la ECN grave y la mortalidad en los prematuros (evidencia de alta certeza).
+
+      **Signos:**
+      - **distensión o dolor abdominal**
+      - **intolerancia a la alimentación**
+      - **vómito bilioso** o líquido bilioso por la sonda nasogástrica
+      - **sangre en las heces**
+
+      **Signos sistémicos:** apnea, somnolencia o inconsciencia, fiebre o
+      hipotermia.
+  - type: "prose"
+    title: "ECN — tratamiento"
+    markdown: |
+      - **Suspenda la alimentación enteral.**
+      - Coloque una **sonda nasogástrica** y déjela en **drenaje libre**.
+      - Inicie una **infusión IV de suero glucosalino**
+        ([§3.10](topic:who-imci-3-10-supportive-care) para la velocidad).
+      - Inicie antibióticos: **ampicilina (o penicilina) + gentamicina +
+        metronidazol durante 10 días**.
+      - Si aparece apnea, dé **oxígeno por catéter nasal**; si continúa,
+        dé **aminofilina o cafeína IV**
+        ([§3.11.2](topic:who-imci-3-11-2-lbw-small)).
+      - Si el lactante está **pálido, mida la Hb y transfunda si Hb < 10 g/dl**.
+      - Haga una **radiografía de abdomen en decúbito supino y lateral** — el gas fuera
+        del intestino sugiere **perforación** → pida a un cirujano que vea al lactante
+        **con urgencia**.
+      - Explore al lactante a diario; reintroduzca la LME por sonda nasogástrica cuando el
+        abdomen esté blando y no doloroso, las heces sean normales (sin sangre)
+        y no haya vómitos biliosos. Empiece despacio, aumentando **1–2 ml
+        por toma al día**.

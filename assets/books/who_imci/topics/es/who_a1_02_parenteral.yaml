@@ -1,0 +1,30 @@
+# translated-from-sha256: 91512631dfa104e8fe7a5533c047cc351bc901b304e3181048a2392cf84f8006
+topic:
+  id: "who-imci-a1-2-parenteral-fluids"
+  title: "Administración de líquidos parenterales"
+  list_subtitle: "A1.2 · vías de acceso IV"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 (no change)"
+  tags: ["procedimientos", "acceso iv", "líquidos parenterales", "anexo 1", "pediátrico"]
+  aliases:
+  - "Líquidos parenterales"
+  - "Acceso IV"
+  category: "medical"
+  page_number: 338
+  blocks:
+  - type: "prose"
+    title: "Elección de la vía"
+    highlight: true
+    markdown: |
+      Establezca el acceso IV por la **vía menos invasiva que funcione**.
+      Por orden de preferencia:
+      - [A1.2.1 Cánula permanente en una vena periférica](topic:who-imci-a1-2-1-peripheral-iv)
+        — primera opción (incluidas las venas del cuero cabelludo en los lactantes).
+      - [A1.2.2 Infusión intraósea](topic:who-imci-a1-2-2-intraosseous)
+        — segura, sencilla y fiable en una **urgencia** cuando el acceso
+        venoso fracasa.
+      - [A1.2.3 Canalización de una vena central](topic:who-imci-a1-2-3-central-vein)
+        — yugular externa o femoral; **no es de uso sistemático**.
+      - [A1.2.4 Venodisección](topic:who-imci-a1-2-4-cutdown)
+        — safena mayor; **menos adecuada si la rapidez es esencial**.
+      - [A1.2.5 Cateterismo de la vena umbilical](topic:who-imci-a1-2-5-umbilical)
+        — en los recién nacidos, primeros días de vida.

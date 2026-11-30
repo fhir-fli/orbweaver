@@ -1,0 +1,49 @@
+# translated-from-sha256: 90719a8b4f31ca3c767e42444cf943a95507a34e3af1b9d33736ebcc477e8f89
+topic:
+  id: "who-imci-1-8-electrocution"
+  title: "Electrocución"
+  list_subtitle: "1.8 · ABC, líquidos para la mioglobinuria, cuidado de las heridas"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + 2025 AHA"
+  tags: ["electrocución", "lesión eléctrica", "quemaduras", "mioglobinuria", "rabdomiólisis", "aiepi", "pediátrico"]
+  aliases:
+  - "Lesión eléctrica"
+  category: "medical"
+  page_number: 34
+  blocks:
+  - type: "prose"
+    title: "Atención de urgencia"
+    highlight: true
+    markdown: |
+      - Asegure el **soporte de la vía aérea, la respiración y la circulación**.
+      - Dé **oxígeno**, sobre todo si hay **hipoxia grave, quemaduras faciales u
+        orales, pérdida de conciencia, incapacidad para proteger la vía aérea o
+        dificultad respiratoria**.
+  - type: "prose"
+    title: "Monitorización cardíaca"
+    markdown: |
+      - Ponga a todo niño con una **lesión eléctrica importante** en
+        **monitorización ECG / cardíaca continua** — la corriente eléctrica puede
+        causar **arritmias, incluso tardías**.
+  - type: "prose"
+    title: "Busque traumatismos"
+    markdown: |
+      Busque lesiones traumáticas — **neumotórax, peritonitis, fracturas
+      pélvicas**.
+
+      **Cuidado con el "iceberg":** la lesión de tejidos profundos y músculo a lo largo del
+      trayecto de la corriente puede ser **mucho más extensa de lo que sugiere la quemadura
+      externa visible**.
+  - type: "prose"
+    title: "Líquidos y mioglobina"
+    markdown: |
+      - Inicie **suero salino normal o Ringer lactato**, ajustado a una **diuresis
+        ≥ 2 ml/kg/h** en todo niño con **quemaduras o
+        mioglobinuria** importantes (más alta que el objetivo habitual de 0.5–1 ml/kg/h).
+      - **El manitol o el bicarbonato NO están respaldados de rutina** — considérelos
+        solo si la diuresis sigue siendo insuficiente **pese a una reanimación enérgica
+        con cristaloides**.
+  - type: "prose"
+    title: "Cuidado de las heridas"
+    markdown: |
+      - Administre la **vacuna antitetánica** según esté indicado y haga el **cuidado de las heridas**.
+      - El tratamiento puede incluir una **fasciotomía precoz** cuando sea necesario.

@@ -1,0 +1,36 @@
+# translated-from-sha256: 589b72a485e9430010d6695720552a593db2b44e081bd5684984b459cc1bc43b
+topic:
+  id: "who-imci-4-3-3-pneumothorax"
+  title: "Neumotórax"
+  list_subtitle: "4.3.3 · descompresión con aguja → drenaje torácico"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["neumotórax", "descompresión con aguja", "drenaje torácico", "respiratorio", "pediátrico"]
+  aliases:
+  - "Neumotórax"
+  category: "medical"
+  page_number: 89
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Aire en el espacio pleural — habitualmente por **rotura alveolar** o infección
+      por **organismos productores de gas**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Los signos varían según la extensión del colapso pulmonar, la presión intrapleural y
+      la rapidez de instauración.
+      - Tórax **abombado en el lado afectado** (si es unilateral); latido cardíaco
+        **desplazado al lado contrario** del neumotórax; ruidos respiratorios disminuidos en el
+        lado afectado; quejido, dificultad respiratoria grave; la **cianosis** puede
+        aparecer tarde.
+      - **Diferencial:** quiste pulmonar, enfisema lobar, bullas, hernia
+        diafragmática.
+      - **La radiografía de tórax es crucial** para confirmar el diagnóstico.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - Inserte una **aguja para la descompresión urgente**, **antes** de colocar un
+        drenaje torácico intercostal.
+      - Vea el Anexo A1.5 para las pautas del drenaje torácico.

@@ -1,0 +1,51 @@
+# translated-from-sha256: 8807337f16a3269d0753e55e6f7caff2c4912749dea17d0f35847d17f8f312c9
+topic:
+  id: "who-imci-9-2-3-wall-defects"
+  title: "Defectos de la pared abdominal"
+  list_subtitle: "9.2.3 · gastrosquisis · onfalocele · cierre"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "gastrosquisis", "onfalocele", "congénito", "recién nacido", "pediátrico"]
+  aliases:
+  - "Gastrosquisis"
+  - "Onfalocele"
+  category: "medical"
+  page_number: 266
+  blocks:
+  - type: "prose"
+    title: "La pared no se cierra del todo"
+    highlight: true
+    markdown: |
+      La pared abdominal no se desarrolla por completo y queda abierta.
+      - **Gastrosquisis:** intestino expuesto.
+      - **Onfalocele:** intestino cubierto por una capa fina.
+
+      Un intestino expuesto pierde **líquido y calor con rapidez**.
+  - type: "prose"
+    title: "Tratamiento — proteja y reanime"
+    callout: true
+    markdown: |
+      - Aplique un **apósito estéril**, y cúbralo con una **bolsa de plástico o film
+        transparente** (evita la pérdida de líquido y la hipotermia).
+      - **No dé nada por vía oral.** Coloque una **sonda nasogástrica** en drenaje libre.
+      - **Líquidos IV — isotónicos** (solución salina normal o cristaloide balanceado, + glucosa al 5%
+        como mantenimiento; evite los líquidos hipotónicos). **Las necesidades de líquidos en la
+        gastrosquisis son muy altas — hasta 150–175 ml/kg/día** porque el intestino expuesto
+        pierde grandes volúmenes al tercer espacio.
+        - **Choque:** bolo de 20 ml/kg de Hartmann / Ringer lactato o solución salina
+          normal.
+        - **Deshidratación (sin choque):** 10–20 ml/kg de cristaloide isotónico + glucosa al 5%
+          en 20 min.
+        - Luego **mantenimiento + reposición** de las pérdidas nasogástricas.
+      - **Antibióticos:** **la profilaxis frente a la flora cutánea es suficiente** hasta el cierre
+        (APSA); una pauta más amplia (ampicilina + gentamicina ± metronidazol) es
+        razonable cuando el cierre quirúrgico vaya a retrasarse.
+      - **Valoración urgente** por un cirujano con experiencia en cirugía pediátrica.
+  - type: "prose"
+    title: "Estrategias de cierre"
+    markdown: |
+      - **Cierre fascial primario** — **de elección** cuando el espacio abdominal y la
+        hemodinámica lo permiten (menos tiempo hasta las tomas, estancia más corta).
+      - **Cierre sin suturas** — con el muñón del cordón umbilical + apósito
+        adhesivo; seguro y eficaz, a menudo sin sedación/intubación.
+      - **Reducción escalonada con silo** — cuando el cierre primario no es posible;
+        menos complicaciones digestivas en los casos no complicados pero estancia más larga.

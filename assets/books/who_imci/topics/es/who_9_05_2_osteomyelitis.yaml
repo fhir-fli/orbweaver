@@ -1,0 +1,57 @@
+# translated-from-sha256: a25d7b7fa97b6eaf98995c8e5721da14fa2b03750b5341a9c5263992b6e8dc6d
+topic:
+  id: "who-imci-9-5-2-osteomyelitis"
+  title: "Osteomielitis"
+  list_subtitle: "9.5.2 · cloxacilina / ceftriaxona · 3–4 sem · paso precoz a vía oral"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "osteomielitis", "infección ósea", "drepanocitosis", "pediátrico"]
+  aliases:
+  - "Osteomielitis"
+  category: "medical"
+  page_number: 288
+  blocks:
+  - type: "prose"
+    title: "Infección ósea por diseminación hematógena"
+    highlight: true
+    markdown: |
+      Infección de un hueso, normalmente por **diseminación hematógena** (también por fracturas abiertas).
+      Microorganismos más frecuentes: **S. aureus**, **Salmonella** (en la drepanocitosis)
+      y **Mycobacterium tuberculosis**. En los niños de **6 meses–4 años**,
+      **Kingella kingae** es ahora una causa principal — crece mal en cultivo pero
+      es **sensible a los betalactámicos**, así que la cloxacilina empírica la cubre.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **Aguda:** dolor y sensibilidad del hueso afectado; fiebre habitualmente
+        intermitente; **rechazo a mover** el miembro afectado o a **apoyarlo**. La
+        radiografía precoz puede ser normal — los cambios tardan **12–14 días** en aparecer.
+      - La **ecografía** puede detectar una **colección subperióstica antes** que la
+        radiografía y está cada vez más disponible en el primer nivel de referencia. La **RM** es
+        el patrón oro — úsela **donde la haya / si es posible remitir**.
+      - Envíe un **hemocultivo** y, **donde sea posible, PCR** (útil para seguir la
+        respuesta y decidir el paso a antibióticos orales).
+      - **Crónica:** fístulas crónicas con supuración sobre el hueso; la radiografía muestra
+        elevación del periostio y **secuestro** (hueso muerto).
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **Valoración** por un cirujano con experiencia en cirugía pediátrica; drene un
+        absceso subperióstico o de partes blandas.
+      - **Elección del antibiótico** (el cloranfenicol **ya no se recomienda** —
+        resistencia elevada y toxicidad medular):
+        - **Primera línea, prevalencia baja de SARM:** **cloxacilina (o flucloxacilina)
+          50 mg/kg IV 4 veces al día**.
+        - **Donde el SARM es prevalente / para una cobertura empírica más amplia:** **clindamicina
+          10–13 mg/kg IV 3–4 veces al día** (máx. 40 mg/kg/día) — buena penetración ósea,
+          excelente biodisponibilidad oral, en la Lista de Medicamentos Esenciales de la OMS.
+        - **Osteomielitis por Salmonella (drepanocitosis):** **ceftriaxona
+          80 mg/kg IV una vez al día**.
+      - **Duración — mucho más corta que antes:** total de **3–4 semanas** en la
+        enfermedad no complicada. Dé **IV durante ~3–5 días** hasta la mejoría
+        clínica (afebril, menos dolor, mejor función — un **descenso ≥ 50% de la
+        PCR** donde pueda medirse respalda el cambio), y luego complete el ciclo
+        **por vía oral**. Individualice ciclos más largos en los casos complicados (absceso
+        grande, émbolos sépticos, fractura patológica).
+      - **Osteomielitis crónica:** suele requerirse una **secuestrectomía** (extirpación del hueso muerto)
+        además de los antibióticos.

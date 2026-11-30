@@ -1,0 +1,95 @@
+# translated-from-sha256: 57f11258e889007cb82916fa5dcba1f28550101b9860bf6a17267cfbeb7ad4c4
+topic:
+  id: "who-imci-12-6-immunization"
+  title: "Comprobar el estado de vacunación"
+  list_subtitle: "12.6 · calendario del PAI + paludismo/VPH/SRP2 · contraindicaciones"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["alta", "inmunización", "vacunación", "PAI", "pediátrico"]
+  aliases:
+  - "Comprobar el estado de vacunación"
+  - "Inmunización"
+  - "Calendario de vacunación"
+  category: "medical"
+  page_number: 325
+  blocks:
+  - type: "prose"
+    title: "Póngase al día antes del alta"
+    highlight: true
+    markdown: |
+      Pida ver el **carné de vacunación** del niño y determine si se le han administrado todas las
+      vacunas recomendadas para su edad. Anote las que el
+      niño aún necesita y explíqueselo a la madre. **Administre las vacunas
+      antes de que el niño salga del hospital**, y regístrelas en el carné.
+  - type: "table"
+    title: "Cuadro 33 · Calendario de vacunación primaria del PAI (lactantes)"
+    columns: ["Vacuna", "Nacimiento", "6 sem", "10 sem", "14 sem", "9 meses"]
+    column_flex: [6, 3, 3, 3, 3, 3]
+    rows:
+    - cells: ["BCG", "✓", "", "", "", ""]
+    - cells: ["Poliomielitis (VPO)", "✓", "✓", "✓", "✓", ""]
+    - cells: ["Con DTP", "", "✓", "✓", "✓", ""]
+    - cells: ["Hepatitis B", "✓", "✓", "✓", "✓", ""]
+    - cells: ["Hib", "", "✓", "✓", "✓", ""]
+    - cells: ["Neumocócica", "", "✓", "✓", "✓", ""]
+    - cells: ["Rotavirus", "", "✓", "✓", "✓", ""]
+    - cells: ["Fiebre amarilla", "", "", "", "", "✓"]
+    - cells: ["Sarampión", "", "", "", "", "✓"]
+    - cells: ["Rubéola", "", "", "", "", "✓"]
+  - type: "prose"
+    title: "Notas sobre el calendario"
+    markdown: |
+      El Cuadro 33 recoge las **recomendaciones internacionales de la OMS**; los calendarios nacionales
+      tienen en cuenta los patrones locales de enfermedad.
+      - **DTP, hepatitis B y Hib** suelen administrarse juntas en una única
+        inyección **pentavalente (DTP-HepB-Hib)**.
+      - **Poliomielitis:** **dosis de VPO al nacer** en los países **con poliomielitis endémica**; la OMS ahora
+        recomienda una pauta de **2 dosis de VPI** (primera dosis a las **14 semanas**, segunda
+        **≥ 4 meses después**), no solo una dosis única de VPI.
+      - **Hepatitis B — Opción 1** (nacimiento + 6/10/14 sem) donde la transmisión
+        perinatal es frecuente (p. ej., Asia Sudoriental); **Opción 2** (6/10/14 sem,
+        sin dosis al nacer) donde es menos frecuente (p. ej., África subsahariana).
+      - **Rotavirus:** Rotarix = 2 dosis; RotaTeq = 3 dosis.
+      - **Fiebre amarilla** donde la enfermedad supone un riesgo.
+      - **Sarampión: dos dosis de rutina.** MCV1 a los **9 meses**, **MCV2 a los 15–18
+        meses** como parte del calendario de rutina. Dé una **dosis adicional a los 6
+        meses** en situaciones de alto riesgo (brotes, campamentos de refugiados, lactantes
+        VIH positivos, alta mortalidad infantil por sarampión).
+  - type: "prose"
+    title: "Vacunas añadidas desde 2013"
+    callout: true
+    markdown: |
+      Desde este Libro de Bolsillo se han incorporado varias vacunas al calendario de la OMS:
+      - **Vacuna contra el paludismo** (**RTS,S/AS01**, recomendada en 2021; **R21/Matrix-M**,
+        2023) — para niños de zonas con **transmisión moderada a alta de P. falciparum**;
+        una pauta de **4 dosis** (hacia los **5, 6, 7 y ~18–24
+        meses**). Su introducción ha reducido el paludismo grave y la mortalidad infantil por todas las causas.
+      - **Vacuna contra el VPH** — una **dosis única** protege ahora a las **niñas de 9–14 años**
+        (una alternativa a la pauta de 2 dosis).
+      - **Antimeningocócica A conjugada (MenAfriVac)** en el **cinturón africano de la
+        meningitis**.
+      - **Hepatitis A** en los países de **endemicidad intermedia**.
+  - type: "prose"
+    title: "Contraindicaciones y precauciones"
+    callout: true
+    markdown: |
+      Vacune a **todos** los niños — incluidos los enfermos o desnutridos.
+      Las contraindicaciones verdaderas son pocas:
+      - **Anafilaxia** a una dosis previa o a un componente de la vacuna → no administre
+        **esa** vacuna.
+      - **BCG:** no la administre a un lactante con **infección por VIH confirmada**
+        (con o sin síntomas — riesgo de BCG diseminada). **Sí** adminístrela a un
+        lactante **expuesto** al VIH de estado desconocido en entornos con mucha TB (el beneficio
+        supera al riesgo).
+      - **Fiebre amarilla:** evítela en el **VIH sintomático/inmunodeprimido**; **puede**
+        administrarse a un niño ≥ 9 meses con VIH que esté **asintomático con CD4
+        ≥ 200 (o ≥ 15%)**.
+      - **DTP:** no la administre si se produjo una **encefalopatía en los 7 días** siguientes a una
+        dosis previa. Un **trastorno neurológico progresivo** es una **precaución**
+        — aplácela hasta que esté estable. (Las convulsiones o el choque tras una dosis son precauciones,
+        no impedimentos absolutos.)
+      - **Rotavirus:** no la administre con **IDCG** ni con **antecedente de
+        invaginación intestinal**.
+
+      A un niño con **diarrea** al que le toca la vacuna antipoliomielítica oral **debe dársele una
+      dosis, pero no se cuenta** — anote que coincidió con la diarrea para que se dé una
+      **dosis adicional** más adelante.

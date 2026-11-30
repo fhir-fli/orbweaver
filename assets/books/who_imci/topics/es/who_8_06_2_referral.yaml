@@ -1,0 +1,40 @@
+# translated-from-sha256: 823b1bb3021b62f51a05eaba909e638075aea571e6b80533e5d357eeb2da424b
+topic:
+  id: "who-imci-8-6-2-referral"
+  title: "Remisión"
+  list_subtitle: "8.6.2 · segunda línea · NAT-PDA · telemedicina · transición"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "remisión", "consejería", "comunidad", "pediátrico"]
+  aliases:
+  - "Remisión en el VIH"
+  category: "medical"
+  page_number: 249
+  blocks:
+  - type: "prose"
+    title: "Cuando no hay medios, remita"
+    highlight: true
+    markdown: |
+      Si no se dispone de los medios necesarios, considere remitir a un niño
+      con sospecha de VIH:
+      - para la **prueba del VIH** con consejería antes y después de la prueba.
+      - a otro centro/hospital para **más estudios o tratamiento de segunda
+        línea** si la respuesta ha sido escasa o nula.
+      - a un **consejero formado** sobre VIH y alimentación del lactante, donde el
+        personal sanitario local no pueda hacerlo.
+      - a un **programa comunitario o de atención domiciliaria**, un centro de consejería
+        y prueba voluntarias, o un programa comunitario de apoyo social para el
+        apoyo psicosocial continuado.
+  - type: "prose"
+    title: "Qué ha cambiado"
+    markdown: |
+      - La **NAT en el punto de atención** está ahora disponible en muchos entornos — **reduce
+        la necesidad de remitir solo para la prueba del VIH**.
+      - Use la **telemedicina** para consultar con un **especialista en VIH pediátrico**
+        donde la remisión física no sea factible.
+      - Planifique la **transición a la atención de adultos** de los adolescentes con VIH
+        adquirido por vía perinatal.
+  - type: "prose"
+    title: "Huérfanos"
+    markdown: |
+      Los huérfanos deben remitirse a los servicios esenciales, incluidos la **educación
+      sanitaria y el registro de nacimiento**.

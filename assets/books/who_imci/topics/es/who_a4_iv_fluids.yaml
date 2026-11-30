@@ -1,0 +1,71 @@
+# translated-from-sha256: 4072a54d6d954dc94905345df612f0bd729fcd06ea194d884bfbcb4b6545941d
+topic:
+  id: "who-imci-a4-iv-fluids"
+  title: "Líquidos intravenosos"
+  list_subtitle: "Anexo 4 · composición de los líquidos IV + elección del líquido"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013), pp.377–378"
+  tags: ["líquidos iv", "líquidos intravenosos", "composición de los líquidos", "ringer lactato", "hartmann", "solución salina normal", "solución de darrow", "líquidos de mantenimiento", "reanimación", "hiponatremia", "dextrosa", "glucosa", "anexo 4", "cuadro de referencia"]
+  aliases:
+  - "Líquidos IV"
+  - "Composición de los líquidos intravenosos"
+  - "Líquidos de mantenimiento"
+  - "Ringer lactato"
+  category: "medical"
+  palette:
+    accent: "0xFF5981BF"
+  page_number: 377
+  blocks:
+  - type: "prose"
+    highlight: true
+    markdown: |
+      Composición de los líquidos IV de uso frecuente en recién nacidos, lactantes y
+      niños. Para saber qué líquido usar en cada circunstancia, vea
+      los capítulos de cada enfermedad — **choque, el lactante pequeño enfermo,
+      la desnutrición aguda grave, los procedimientos quirúrgicos y los cuidados
+      de soporte**. Tenga en cuenta que **ninguno de estos líquidos contiene calorías
+      suficientes para el soporte nutricional a largo plazo** (algunos contienen menos
+      que otros). Cuando pueden darse alimentos y líquidos por boca o por
+      sonda nasogástrica, esa es la vía más segura y preferible.
+  - type: "table"
+    title: "Composición de los líquidos intravenosos"
+    layout: "scroll"
+    columns: ["Líquido IV", "Na+ (mmol/l)", "K+ (mmol/l)", "Cl− (mmol/l)", "Ca++ (mmol/l)", "Lactato (mmol/l)", "Glucosa (g/l)", "Calorías (cal/l)"]
+    column_widths: [204, 118, 112, 114, 120, 142, 120, 130]
+    rows:
+    - cells: ["Ringer lactato (Hartmann)", "130", "5.4", "112", "1.8", "27", "–", "–"]
+    - cells: ["Solución salina normal (NaCl al 0.9%)", "154", "–", "154", "–", "–", "–", "–"]
+    - cells: ["Glucosa al 10%", "–", "–", "–", "–", "–", "100", "400"]
+    - cells: ["NaCl 0.45 / glucosa al 5%", "77", "–", "77", "–", "–", "50", "200"]
+    - cells: ["Solución de Darrow", "121", "35", "103", "–", "53", "–", "–"]
+    - cells: ["Darrow a la mitad con glucosa al 5% (a)", "61", "17", "52", "–", "27", "50", "200"]
+    - cells: ["Ringer lactato a la mitad con glucosa al 5%", "65", "2.7", "56", "1", "14", "50", "200"]
+    - cells: ["NaCl al 0.18% / glucosa al 4% (b)", "31", "–", "31", "–", "–", "40", "160"]
+    - cells: ["Glucosa al 5% (b)", "–", "–", "–", "–", "–", "50", "200"]
+  - type: "prose"
+    title: "Notas del cuadro"
+    markdown: |
+      - **(a)** La solución de Darrow a la mitad a menudo viene sin
+        glucosa, y hay que añadirla antes de usarla.
+      - **(b)** Estos líquidos pueden usarse sobre todo en los primeros días de
+        vida, pero **no** en otros lactantes ni niños.
+  - type: "prose"
+    title: "A4.1 Elección de los líquidos intravenosos"
+    highlight: true
+    markdown: |
+      El riesgo de **hiponatremia** puede aumentar con las soluciones
+      de contenido muy bajo en sodio, en comparación con los líquidos con un contenido de sodio de
+      75–150 mmol/litro. Las soluciones bajas en sodio — como el **cloruro
+      sódico al 0.18% con glucosa al 4%**, o la **glucosa al 5% en agua** —
+      **no** deben usarse para la rehidratación ni el mantenimiento. Los líquidos IV
+      de mantenimiento adecuados con sodio deben contener glucosa, para
+      evitar la hipoglucemia y la cetosis de ayuno en los niños que no pueden
+      comer por boca ni por sonda nasogástrica.
+  - type: "prose"
+    markdown: |
+      - **Reanimación:** los niños con deshidratación grave o en
+        choque deben reanimarse con **soluciones IV isotónicas**
+        (solución salina normal al 0.9% o Ringer lactato).
+      - **Líquidos intravenosos de mantenimiento:** los niños que necesitan líquidos IV
+        de mantenimiento deben tratarse con **Ringer lactato con
+        dextrosa al 5%**, o **solución salina normal al 0.9% con glucosa al 5%**, o
+        **solución salina al medio (NaCl al 0.45%) con glucosa al 5%**.

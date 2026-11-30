@@ -1,0 +1,39 @@
+# translated-from-sha256: ee8388cedb9f1014a498a4c004a655e5cff0f16de8f45b00e0fe95bb28de3c30
+topic:
+  id: "who-imci-5-3-persistent"
+  title: "Diarrea persistente"
+  list_subtitle: "5.3 · diarrea ≥ 14 días"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["diarrea persistente", "diarrea crónica", "desnutrición", "VIH", "alimentación", "pediátrico"]
+  aliases:
+  - "Diarrea persistente"
+  category: "medical"
+  page_number: 137
+  blocks:
+  - type: "prose"
+    title: "Diarrea ≥ 14 días"
+    highlight: true
+    markdown: |
+      La **diarrea persistente** es la diarrea, con o sin sangre, que
+      **empieza de forma aguda y dura ≥ 14 días**. Cuando hay **algún grado de deshidratación o
+      deshidratación grave**, se clasifica como diarrea persistente **grave**.
+  - type: "prose"
+    title: "Dos vías"
+    markdown: |
+      - **Diarrea persistente grave** — signos de deshidratación, o un niño con desnutrición
+        grave: requiere tratamiento **hospitalario**
+        ([§5.3.1](topic:who-imci-5-3-1-severe-persistent)).
+      - **Diarrea persistente no grave** — sin deshidratación y sin desnutrición
+        grave: se maneja de forma **ambulatoria** con alimentación especial y
+        más líquidos ([§5.3.2](topic:who-imci-5-3-2-persistent-nonsevere)).
+
+      Los niños con desnutrición grave y diarrea persistente necesitan el
+      manejo específico del **Capítulo 7** (§7.5.4).
+  - type: "prose"
+    title: "Considere el VIH y los parásitos"
+    callout: true
+    markdown: |
+      **Donde la prevalencia del VIH es alta,** sospeche VIH si hay otros
+      signos clínicos sugestivos, evalúe la infección por VIH y **haga una prueba
+      del VIH** (Capítulo 8). Haga una **microscopía de heces** en busca de parásitos como
+      **Isospora** y **Cryptosporidium**.

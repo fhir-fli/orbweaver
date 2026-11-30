@@ -1,0 +1,74 @@
+# translated-from-sha256: 8218e599d29df3c4b741cd12ef9061c293a02c02ccf07d8a9aaf5f4a01ab9069
+topic:
+  id: "who-imci-3-6-danger-signs"
+  title: "Signos de peligro (recién nacido y lactante pequeño)"
+  list_subtitle: "3.6 · signos inespecíficos de enfermedad grave + atención de urgencia"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (WHO 2015/2019 PSBI)"
+  tags: ["signos de peligro", "recién nacido", "lactante pequeño", "sepsis", "urgencia", "hipoglucemia", "pediátrico"]
+  aliases:
+  - "Signos de peligro neonatales"
+  category: "medical"
+  page_number: 52
+  blocks:
+  - type: "prose"
+    title: "Reconozca precozmente la enfermedad grave"
+    highlight: true
+    markdown: |
+      Los recién nacidos y lactantes pequeños a menudo muestran signos **inespecíficos** de enfermedad
+      grave — presentes en el parto o después, o que aparecen durante la estancia
+      hospitalaria. El objetivo es **estabilizar** y **evitar el deterioro**.
+  - type: "prose"
+    title: "Signos de peligro"
+    markdown: |
+      - **no se alimenta bien**
+      - **convulsiones**
+      - **somnoliento o inconsciente**
+      - **se mueve solo al estimularlo**, o no se mueve en absoluto
+      - **respiración rápida (≥ 60/min)** — un signo de PSBI a los **0–6 días**; la respiración
+        rápida aislada a los **7–59 días** se clasifica como **neumonía grave**
+        (vea abajo)
+      - **quejido**
+      - **tiraje subcostal grave**
+      - **temperatura elevada > 38 °C**
+      - **hipotermia < 35.5 °C**
+      - **cianosis central**
+      - **llenado capilar prolongado**, o un **llanto débil, anormal o ausente**
+        — ambos muy asociados a la mortalidad
+  - type: "prose"
+    title: "Clasifique la gravedad (PSBI de la OMS)"
+    markdown: |
+      Cuando la referencia es posible, **cualquier** signo de peligro justifica el
+      ingreso urgente. Cuando **la referencia no es factible**, la OMS subclasifica la
+      **posible infección bacteriana grave (PSBI)** según la gravedad para orientar el
+      tratamiento
+      ([antibióticos · §3.8](topic:who-imci-3-8-bacterial-infection)):
+      - **Enfermedad crítica** — **convulsiones**, **no se alimenta en absoluto**, o
+        **no se mueve ni siquiera al estimularlo**. Mayor mortalidad → **remita**.
+      - **Infección grave clínica** — **no se alimenta bien**, **se mueve solo
+        al estimularlo**, **tiraje subcostal grave**, **temperatura ≥ 38 °C
+        o < 35.5 °C**, o **respiración rápida a los 0–6 días**.
+      - **Neumonía grave** — **respiración rápida aislada a los 7–59 días** sin
+        ningún otro signo. Menor mortalidad → antibióticos orales de forma ambulatoria.
+  - type: "prose"
+    title: "Manejo de urgencia"
+    markdown: |
+      - **Abra y mantenga la vía aérea.** Dé **oxígeno con cánulas nasales** si
+        está cianótico, con dificultad respiratoria grave o hipoxémico
+        (**SpO₂ ≤ 90%**).
+      - **Ventilación con bolsa y mascarilla**
+        ([§3.2](topic:who-imci-3-2-resuscitation)) con oxígeno (o aire ambiente
+        si no hay) ante **apnea, boqueo o FR < 20/min**.
+      - Coloque una **cánula venosa**.
+      - Dé **ampicilina (o penicilina) + gentamicina**.
+      - Si está **somnoliento, inconsciente o convulsionando, mida la glucemia.** Si es
+        **< 2.6 mmol/L (< 47 mg/dl)** — el umbral neonatal operativo;
+        los **2.2 mmol/L de la edición impresa de 2013 son inferiores a la guía actual** —
+        dé **glucosa al 10% 2 ml/kg IV**,
+        y luego una **infusión mantenida de 5 ml/kg/h** de glucosa al 10% durante los
+        días siguientes mientras se aumentan las tomas orales. Si no se puede medir la glucosa,
+        **suponga hipoglucemia** y dé glucosa IV; si no hay
+        vía IV, dé **leche materna extraída o glucosa por sonda nasogástrica**.
+      - Dé **fenobarbital** si convulsiona
+        ([§3.7](topic:who-imci-3-7-convulsions)).
+      - **Ingrese.** Dé **vitamina K** si no se ha dado aún. **Vigile
+        con frecuencia.**

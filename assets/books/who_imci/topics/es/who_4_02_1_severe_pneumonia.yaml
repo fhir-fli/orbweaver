@@ -1,0 +1,117 @@
+# translated-from-sha256: f9b9fc13fdc2623e49bf38401885efd61f8117f9f3475752c0a48f7fe50fea11
+topic:
+  id: "who-imci-4-2-1-severe-pneumonia"
+  title: "Neumonía grave"
+  list_subtitle: "4.2.1 · ingreso · oxígeno · antibióticos IV"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["neumonía grave", "oxígeno", "ampicilina", "gentamicina", "cloxacilina", "pcp", "cnaf", "respiratorio", "pediátrico"]
+  aliases:
+  - "Neumonía grave"
+  category: "medical"
+  page_number: 80
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Tos o dificultad para respirar **más al menos uno** de:
+      - **cianosis central** o **SpO₂ < 90%** en la pulsioximetría
+      - **dificultad respiratoria grave** (quejido, tiraje
+        muy intenso)
+      - un **signo general de peligro** — no puede mamar ni beber,
+        letargia o inconsciencia, convulsiones
+
+      También pueden estar presentes otros signos de neumonía: respiración rápida (≥ 50/min
+      a los 2–11 meses; ≥ 40/min a los 1–5 años), tiraje subcostal, ruidos respiratorios disminuidos o
+      bronquiales, crepitantes, resonancia vocal anormal, roce pleural.
+
+      **"Tiraje muy intenso" frente a tiraje habitual:** el tiraje subcostal
+      habitual **por sí solo** — sin hipoxemia, cianosis, quejido ni un
+      signo de peligro — es una neumonía **no grave**, tratada en casa con amoxicilina
+      oral ([§4.2.2](topic:who-imci-4-2-2-pneumonia)). Solo es
+      **grave** cuando el tiraje es **muy intenso** (toda la parte inferior de la pared torácica
+      se hunde profundamente, con el niño en evidente dificultad respiratoria) **o** se
+      acompaña de hipoxemia/cianosis/quejido o de un signo de peligro.
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      - **Pulsioximetría** en todos los niños con sospecha de neumonía.
+      - **Radiografía de tórax** si es posible — para detectar derrame pleural, empiema,
+        neumotórax, neumatocele, neumonía intersticial o derrame
+        pericárdico.
+  - type: "prose"
+    title: "Oxigenoterapia"
+    markdown: |
+      - **Ingrese en el hospital.** Asegure un suministro **continuo** de oxígeno.
+      - Dé **oxígeno a todos los niños con SpO₂ < 90%**.
+      - Se prefieren las **cánulas nasales** (un catéter nasal/nasofaríngeo es una
+        alternativa) — vea el [Cuadro 5](topic:who-imci-chart5-oxygen).
+      - Use la pulsioximetría para mantener la **SpO₂ > 90%**. Si no hay oxímetro, continúe
+        el oxígeno hasta que desaparezcan los signos de hipoxia (p. ej., no puede mamar, FR ≥ 70/min).
+      - Si la hipoxemia persiste con cánulas de flujo estándar, la **cánula nasal de
+        alto flujo (CNAF)** — donde la haya — es una escalada eficaz antes de la
+        CPAP o la ventilación, y puede reducir la necesidad de intubación.
+      - En los niños **estables**, pruebe a retirar el oxígeno cada día; **suspéndalo** si
+        la SpO₂ se mantiene **> 90%** con aire ambiente (compruébelo ≥ 15 min).
+      - El personal de enfermería debe comprobar **cada 3 h** que las cánulas no están obstruidas y que todas
+        las conexiones están firmes.
+  - type: "prose"
+    title: "Tratamiento antibiótico"
+    markdown: |
+      - **Ampicilina (o bencilpenicilina) IV + gentamicina:**
+        - **ampicilina 50 mg/kg** (o **bencilpenicilina 50 000 U/kg**) IM/IV
+          **cada 6 h** durante al menos **5 días**
+        - **gentamicina 7.5 mg/kg** IM/IV **una vez al día** durante al menos **5 días**
+      - Si **no mejora en 48 h** o se sospecha una neumonía **estafilocócica**
+        → cambie a **gentamicina 7.5 mg/kg** una vez al día +
+        **cloxacilina 50 mg/kg** IM/IV cada 6 h.
+      - Use **ceftriaxona 80 mg/kg** IM/IV una vez al día si fracasa el tratamiento de
+        primera línea.
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      - **Aspire con suavidad** las secreciones espesas de las fosas nasales/garganta.
+      - Fiebre **≥ 39 °C** que causa malestar → **paracetamol**.
+      - Si hay **sibilancias**, dé un **broncodilatador** de acción rápida
+        ([§4.5](topic:who-imci-4-5-wheeze)).
+      - Dé **líquidos de mantenimiento** para la edad — pero **evite la sobrehidratación**.
+        Fomente la lactancia materna y los líquidos orales. Si el niño no puede beber,
+        coloque una **sonda nasogástrica** y dé cantidades pequeñas y frecuentes; si el oxígeno
+        va por catéter nasal, pase ambas sondas por la **misma fosa nasal**.
+      - Fomente que coma en cuanto pueda tomar alimentos.
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      El personal de enfermería controla al menos **cada 3 h**; un médico al menos **dos veces al día**.
+      Sin complicaciones, espere **signos de mejoría en 2 días**:
+      respiración más lenta, menos tiraje, menos fiebre, mejor alimentación y mejor
+      saturación de oxígeno.
+  - type: "prose"
+    title: "Si no mejora — otros diagnósticos"
+    markdown: |
+      Si no ha mejorado a los 2 días o empeora, busque **complicaciones**
+      ([§4.3](topic:who-imci-4-3-complications)) o alternativas (radiografía de tórax):
+      - **Neumonía estafilocócica** (deterioro rápido, neumatocele o
+        neumotórax con derrame, pústulas cutáneas sépticas): **cloxacilina
+        50 mg/kg** IM/IV cada 6 h **+ gentamicina 7.5 mg/kg** una vez al día; cuando
+        mejore, cloxacilina oral 4 veces al día hasta completar **3 semanas**.
+      - **Tuberculosis:** tos y fiebre persistentes > 2 semanas pese a
+        antibióticos adecuados → evalúe la TB
+        ([§4.7.2](topic:who-imci-4-7-2-tuberculosis)).
+      - **VIH / PCP:** en los niños expuestos al VIH, la **neumonía por Pneumocystis
+        (PCP)**, a menudo a los **4–6 meses**, es una causa importante — trátela como
+        neumonía grave, y añada **cotrimoxazol a dosis altas — trimetoprima
+        15–20 mg/kg/día (con sulfametoxazol 75–100 mg/kg/día en la combinación
+        fija), en 3–4 dosis divididas, durante 3 semanas** (< 12 meses
+        de rutina; 12–59 meses solo si hay signos clínicos de PCP).
+        **No supere 20 mg/kg/día de trimetoprima** — los 8 mg/kg cada 8 h de la edición impresa
+        de 2013 son 24 mg/kg/día, por encima del techo.
+  - type: "prose"
+    title: "Alta y seguimiento"
+    markdown: |
+      **Dé el alta** cuando la dificultad respiratoria se haya resuelto, no haya
+      hipoxemia (SpO₂ > 90%), el niño se alimente bien y pueda tomar antibióticos
+      orales, y los padres entiendan los signos de peligro.
+      Los niños pueden **toser durante varias semanas**; su nutrición suele ser deficiente —
+      administre las vacunas pendientes, organice el **seguimiento a las 2 semanas**, y aborde los factores
+      de riesgo (desnutrición, contaminación del aire interior, tabaquismo de los padres).

@@ -1,0 +1,90 @@
+# translated-from-sha256: 7c2a9a8bab06e21b0532505d0148de11e57480fdfcfede0d36f851ce2686bcf3
+topic:
+  id: "who-imci-6-1-1-fever-7days"
+  title: "Fiebre de 7 días o menos"
+  list_subtitle: "6.1.1 · anamnesis · exploración · Cuadros 16–18"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["fiebre", "diagnóstico diferencial", "malaria", "septicemia", "meningitis", "dengue", "chikungunya", "exantema", "pediátrico"]
+  aliases:
+  - "Fiebre aguda"
+  category: "medical"
+  page_number: 150
+  blocks:
+  - type: "prose"
+    title: "Anamnesis"
+    highlight: true
+    markdown: |
+      Pregunte por:
+      - la **duración** de la fiebre
+      - **residencia en / viaje reciente a** una zona de transmisión de malaria
+      - **contacto reciente** con una enfermedad infecciosa
+      - **antecedentes de vacunación**
+      - **exantema**
+      - **rigidez de nuca o dolor de cuello**
+      - **cefalea**
+      - **convulsiones o crisis**
+      - **dolor al orinar**
+      - **dolor de oído**.
+  - type: "prose"
+    title: "Exploración"
+    markdown: |
+      - **General:** somnolencia o alteración de la conciencia; palidez o cianosis;
+        adenopatías.
+      - **Cabeza y cuello:** fontanela abombada; rigidez de nuca; supuración del oído / tímpano
+        rojo e inmóvil en la otoscopia; tumefacción o dolor a la palpación en la región
+        mastoidea.
+      - **Tórax:** respiración rápida (neumonía, septicemia o malaria).
+      - **Abdomen:** esplenomegalia (malaria) o hepatomegalia.
+      - **Extremidades:** dificultad para mover una articulación o un miembro (absceso, artritis séptica,
+        osteomielitis, fiebre reumática).
+      - **Exantema:** pústulas / zona roja, caliente, tumefacta y dolorosa (estafilocócica);
+        púrpura o petequias **hemorrágicas** (meningococo, dengue);
+        **maculopapular** (sarampión, otras virales).
+  - type: "prose"
+    title: "Pruebas de laboratorio"
+    markdown: |
+      - **saturación de oxígeno**
+      - **frotis de sangre** (malaria)
+      - **microscopía y cultivo de orina**
+      - **hemograma completo**
+      - **punción lumbar** si los signos sugieren meningitis
+      - **hemocultivo**.
+  - type: "table"
+    title: "Cuadro 16 · Fiebre sin signos de localización"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Malaria** (zona endémica)", "Frotis de sangre o prueba de diagnóstico rápido positivos; anemia; esplenomegalia"]
+    - cells: ["**Septicemia**", "Gravemente enfermo sin causa aparente; púrpura, petequias; choque; hipotermia en un lactante pequeño o un niño con desnutrición grave"]
+    - cells: ["**Fiebre tifoidea**", "Gravemente enfermo sin causa aparente; dolor abdominal a la palpación; choque; confusión"]
+    - cells: ["**Infección urinaria**", "Dolor abdominal; dolor a la palpación lumbar o suprapúbica; llanto al orinar; orina con más frecuencia de lo habitual; incontinencia nueva; leucocitos y/o bacterias en la microscopía, o tira reactiva positiva"]
+    - cells: ["**Dengue**", "Fiebre aguda en una zona endémica; cefalea, dolor retroorbitario, mialgias; leucopenia y trombocitopenia; **a menudo no hay exantema, sobre todo al principio**; signos de alarma — dolor abdominal, vómitos persistentes, sangrado de mucosas, hepatomegalia, hematocrito en aumento con plaquetas en descenso"]
+    - cells: ["**Fiebre con VIH**", "Signos de infección por VIH (Capítulo 8)"]
+  - type: "table"
+    title: "Cuadro 17 · Fiebre con signos de localización"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Meningitis**", "Convulsiones múltiples/complicadas; alteración de la conciencia; PL positiva; rigidez de nuca; fontanela abombada (lactantes); exantema meningocócico (petequial/purpúrico)"]
+    - cells: ["**Otitis media**", "Tímpano rojo e inmóvil en la otoscopia; supuración de pus por el oído; dolor de oído"]
+    - cells: ["**Mastoiditis**", "Tumefacción dolorosa detrás de la oreja"]
+    - cells: ["**Osteomielitis**", "Dolor local a la palpación; se niega a mover el miembro afectado; se niega a apoyar el peso sobre una pierna"]
+    - cells: ["**Artritis séptica**", "Articulación(es) caliente(s), dolorosa(s) y tumefacta(s)"]
+    - cells: ["**Fiebre reumática aguda**", "Dolores articulares migratorios; soplo(s) cardíaco(s)"]
+    - cells: ["**Infección de piel y partes blandas**", "Celulitis; forúnculos; pústulas; piomiositis (infección purulenta del músculo)"]
+    - cells: ["**Neumonía** (§4.2)", "Tos con respiración rápida; tiraje subcostal; quejido; aleteo nasal; crepitantes gruesos, consolidación, derrame"]
+    - cells: ["**Infección viral de vías respiratorias altas**", "Síntomas de tos o resfriado; sin afectación sistémica"]
+    - cells: ["**Absceso retrofaríngeo**", "Dolor de garganta en un niño mayor; dificultad para tragar, babeo; adenopatías cervicales dolorosas"]
+    - cells: ["**Sinusitis**", "Dolor facial a la percusión sobre el seno afectado; secreción nasal fétida"]
+    - cells: ["**Hepatitis**", "Anorexia intensa; dolor abdominal; ictericia con orina oscura"]
+  - type: "table"
+    title: "Cuadro 18 · Fiebre con exantema"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Sarampión**", "Exantema típico; tos, rinorrea, ojos rojos; úlceras bucales; opacidad corneal; exposición reciente a un caso de sarampión; sin vacunación antisarampionosa documentada"]
+    - cells: ["**Infecciones virales**", "Afectación sistémica leve; tos o resfriado; exantema inespecífico transitorio"]
+    - cells: ["**Fiebre recurrente**", "Exantema petequial, hemorragias cutáneas; ictericia; hepatoesplenomegalia dolorosa; antecedente de un episodio previo; frotis de sangre positivo para Borrelia"]
+    - cells: ["**Tifus**", "Epidemia de tifus en la región; exantema macular característico; dolores musculares (otras rickettsiosis también pueden ser frecuentes en la región)"]
+    - cells: ["**Dengue hemorrágico**", "Sangrado por la nariz/las encías o en el vómito; sangre en las heces o heces negras; petequias o púrpura cutáneas; hepatoesplenomegalia; choque; dolor abdominal a la palpación"]
+    - cells: ["**Chikungunya**", "Coendémica con el dengue en muchas regiones tropicales; fiebre y exantema con **dolor articular prominente, a menudo intenso**"]

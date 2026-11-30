@@ -1,0 +1,42 @@
+# translated-from-sha256: 2d75202035e0ca78f5fd0d4f56457dfa7696e6359676776ac55d8f56a737b1e7
+topic:
+  id: "who-imci-9-5-4-pyomyositis"
+  title: "Piomiositis"
+  list_subtitle: "9.5.4 · pus en el músculo · ecografía · cloxacilina · 3–4 sem"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "piomiositis", "infección muscular", "pediátrico"]
+  aliases:
+  - "Piomiositis"
+  category: "medical"
+  page_number: 291
+  blocks:
+  - type: "prose"
+    title: "Pus dentro de un músculo"
+    highlight: true
+    markdown: |
+      En la piomiositis hay **pus dentro de la sustancia de un músculo**.
+      - **Fiebre, dolor a la palpación y tumefacción** del músculo afectado. Una masa
+        fluctuante puede **no** detectarse si la inflamación es profunda en el músculo.
+      - La **localización más frecuente es la pelvis** (músculos iliopsoas / obturadores,
+        ~52–57%), seguida del **miembro inferior, incluido el muslo**. La piomiositis pélvica
+        puede simular un problema de cadera o abdominal.
+      - Microorganismos: predomina **S. aureus**; **Streptococcus pyogenes** es el
+        segundo más frecuente.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - La **ecografía** es la prueba de imagen principal a pie de cama — identifica
+        las colecciones intramusculares y guía la aspiración, y está muy disponible;
+        la **RM** es el patrón oro **donde la haya**. Use la imagen (o la radiografía)
+        para buscar una **osteomielitis** subyacente.
+      - **No todos los casos necesitan cirugía.** En la **fase precoz ("invasiva")
+        antes de que se forme un absceso franco**, los antibióticos solos suelen bastar. **Drene
+        (incisión o aspiración guiada por imagen) en la fase supurativa o si
+        no mejora** — deje un drenaje 2–3 días; las colecciones grandes pueden requerir
+        anestesia general.
+      - **Antibióticos: cloxacilina 50 mg/kg IV 4 veces al día** de primera línea (cubre
+        S. aureus y S. pyogenes); **clindamicina** donde el SARM es prevalente.
+      - **La duración es mayor que los antiguos 5–10 días:** dé **IV hasta la mejoría
+        clínica** (típicamente 1–2 semanas), y luego **por vía oral hasta completar ~3–4 semanas
+        en total**, guiándose por la respuesta clínica y la PCR.

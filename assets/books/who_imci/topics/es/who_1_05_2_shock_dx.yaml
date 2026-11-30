@@ -1,0 +1,96 @@
+# translated-from-sha256: f2d50294ecece62dcdc587179ae889cbbfc463869d37e36b4df8fa318bb21017
+topic:
+  id: "who-imci-1-5-2-shock-dx"
+  title: "Choque — Dx diferencial"
+  list_subtitle: "1.5.2 · anamnesis, exploración, Cuadro 2"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Phoenix/AAP/AHA"
+  tags: ["choque", "choque séptico", "dengue", "choque cardiogénico", "sangrado", "deshidratación", "diagnóstico diferencial", "aiepi"]
+  aliases:
+  - "Diferencial del choque"
+  category: "medical"
+  page_number: 21
+  blocks:
+  - type: "prose"
+    title: "Anamnesis"
+    markdown: |
+      - Inicio agudo o brusco
+      - Traumatismo
+      - Sangrado
+      - **Cardiopatía** congénita o reumática
+      - Antecedente de **diarrea**
+      - Cualquier enfermedad febril
+      - Brote conocido de **dengue**
+      - Brote conocido de **meningitis**
+      - Fiebre
+      - Puede alimentarse
+  - type: "prose"
+    title: "Exploración"
+    markdown: |
+      - Nivel de conciencia
+      - Cualquier sitio de sangrado
+      - Extremidades frías o calientes
+      - Venas del cuello (PVY elevada)
+      - Amplitud y frecuencia del pulso
+      - Presión arterial
+      - Aumento del tamaño del hígado
+      - Petequias
+      - Púrpura
+  - type: "prose"
+    title: "Reconocer el choque"
+    highlight: true
+    markdown: |
+      Los niños en choque están **letárgicos** con **respiración rápida, piel
+      fría, llenado capilar prolongado, pulso rápido y débil**, y pueden tener
+      **presión arterial baja como signo tardío**. Busque los signos de abajo para
+      encontrar la causa ([Cuadro 7](topic:who-imci-chart7-iv-fluids-shock) /
+      [Cuadro 8](topic:who-imci-chart8-iv-fluids-sam) para el tratamiento).
+  - type: "table"
+    title: "Cuadro 2 · Diagnóstico diferencial"
+    columns: ["Diagnóstico / causa", "A favor"]
+    column_flex: [2, 5]
+    rows:
+    - cells:
+      - "Choque hemorrágico"
+      - - "Antecedente de traumatismo"
+        - "Sitio de sangrado"
+    - cells:
+      - "Síndrome de choque por dengue"
+      - - "Brote o temporada de dengue conocidos"
+        - "Antecedente de fiebre alta"
+        - "Púrpura"
+        - "Signos de alarma en la defervescencia: dolor abdominal intenso, vómitos persistentes, acumulación de líquidos"
+        - "Hepatomegalia dolorosa (signo de alarma de la OMS; predice dengue grave)"
+        - "Hematocrito en aumento con plaquetas en descenso"
+        - "Presión de pulso que se estrecha (la diastólica sube antes de que baje la sistólica)"
+    - cells:
+      - "Choque cardiogénico"
+      - - "Antecedente de cardiopatía o soplo"
+        - "Miocarditis: insuficiencia cardíaca aguda, pródromos virales, previamente sano"
+        - "Taquicardia desproporcionada para la fiebre, o un nuevo ritmo de galope (pistas precoces de miocarditis)"
+        - "Venas del cuello e hígado aumentados"
+        - "Crepitantes en ambos campos pulmonares"
+    - cells:
+      - "Choque séptico"
+      - - "Antecedente de enfermedad febril"
+        - "Niño muy enfermo"
+        - "Piel caliente pero PA baja, o piel fría"
+        - "Púrpura que no blanquea o púrpura fulminante; brote meningocócico"
+    - cells:
+      - "Choque anafiláctico (no puede pasarse por alto)"
+      - - "Inicio rápido (minutos a horas) tras una probable exposición a un alérgeno"
+        - "Urticaria, angioedema, broncoespasmo"
+        - "Síntomas GI — vómitos, dolor abdominal (frecuentes con desencadenantes alimentarios)"
+        - "Hipotensión, o afectación de ≥ 2 órganos o sistemas"
+        - "**Trate de inmediato con adrenalina (epinefrina) IM 0.01 mg/kg** — la intervención más importante"
+    - cells:
+      - "Choque con deshidratación grave"
+      - - "Antecedente de diarrea profusa"
+        - "Brote de cólera conocido"
+  - type: "prose"
+    title: "Identificación estandarizada de la sepsis"
+    callout: true
+    markdown: |
+      La **puntuación de sepsis Phoenix** (JAMA 2024) supera a los criterios IPSCC
+      de 2005: **sepsis** = puntuación Phoenix ≥ 2 con sospecha de infección;
+      **choque séptico** = sepsis + ≥ 1 punto cardiovascular (hipotensión grave
+      para la edad, medicación vasoactiva o lactato ≥ 5 mmol/L).

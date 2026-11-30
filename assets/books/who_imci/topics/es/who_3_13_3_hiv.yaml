@@ -1,0 +1,53 @@
+# translated-from-sha256: 9eed33e1356de641cdbf0936582d86bdda24bafd32d69d3faf52f1b422585054
+topic:
+  id: "who-imci-3-13-3-hiv"
+  title: "Lactante de madre con VIH"
+  list_subtitle: "3.13.3 · NVP al lactante · alimentación · diagnóstico precoz"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (WHO 2016/2021 PMTCT)"
+  tags: ["vih", "ptmi", "nevirapina", "cotrimoxazol", "lactancia materna", "recién nacido", "lactante pequeño", "pediátrico"]
+  aliases:
+  - "VIH materno"
+  category: "medical"
+  page_number: 68
+  blocks:
+  - type: "prose"
+    title: "En el punto de atención"
+    highlight: true
+    markdown: |
+      Todo lactante nacido de una madre con VIH está **expuesto al VIH** y necesita
+      atención posnatal inmediata. La PTMI completa y el tratamiento antirretroviral están en el
+      **Capítulo 8 (VIH/sida)** — abajo figura lo esencial que necesita el clínico
+      que atiende el parto.
+  - type: "prose"
+    title: "Atención posnatal inmediata"
+    markdown: |
+      - Asegúrese de que la **madre recibe TAR de por vida**.
+      - Inicie la **profilaxis antirretroviral del lactante** lo antes posible tras
+        el nacimiento (idealmente en horas): **nevirapina (NVP) una vez al día**.
+        - **6 semanas** en la mayoría de los lactantes amamantados.
+        - **Prolónguela a 12 semanas** si el TAR de la madre empezó **tarde**, su
+          **adherencia es mala**, o su **carga viral es alta/desconocida**
+          (lactante de mayor riesgo).
+      - Inicie el **cotrimoxazol a las 4–6 semanas de edad** y
+        continúelo hasta que se **descarte** el VIH y el lactante **ya no
+        tome el pecho** — también protege frente a la neumonía, el paludismo y la
+        diarrea.
+  - type: "prose"
+    title: "Alimentación"
+    markdown: |
+      **Amamante con la madre en TAR.** Donde no se disponga de forma fiable de una
+      alimentación de sustitución segura, el beneficio de supervivencia de la lactancia materna
+      supera el pequeño riesgo residual de transmisión. Apoye la **lactancia materna
+      exclusiva durante los primeros 6 meses**. Suspéndala solo si la **carga viral de la madre
+      se vuelve detectable**.
+  - type: "prose"
+    title: "Diagnóstico precoz del lactante"
+    markdown: |
+      Use una **prueba virológica (NAT/PCR)** — las pruebas de anticuerpos **no pueden**
+      diagnosticar el VIH antes de los 18 meses.
+      - Primera **NAT a las 4–6 semanas** de edad (el riesgo de transmisión es máximo en las
+        primeras 6–14 semanas); haga la prueba al **nacer** en los lactantes de mayor riesgo.
+      - **Repítala** durante la lactancia y después.
+      - Confirme el estado final con una **prueba de anticuerpos a los ~18 meses** (o tras
+        el fin de la lactancia).
+      - Una prueba **positiva** → inicie el TAR y remita (**Capítulo 8**).

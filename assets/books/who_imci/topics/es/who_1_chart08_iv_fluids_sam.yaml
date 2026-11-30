@@ -1,0 +1,93 @@
+# translated-from-sha256: 771e4f7df808d68f2f9cc3e3e38db8b8a86a8a43a4b87b7b7d606670e4f59443
+topic:
+  id: "who-imci-chart8-iv-fluids-sam"
+  title: "Líquidos IV en el choque (con DAG)"
+  list_subtitle: "Cuadro 8 de AIEPI · solo si hay choque franco · 15 ml/kg en 1 h"
+  last_reviewed: "OpenEvidence review 2026-06-18 · GASTROSAM 2025/26 / SSC peds 2026 / PALS 2025"
+  tags: ["choque", "desnutrición grave", "dag", "líquidos iv", "resomal", "f-75", "aiepi", "pediátrico"]
+  aliases:
+  - "Choque en la desnutrición"
+  - "Choque en la DAG"
+  category: "medical"
+  palette:
+    alert: "0xFFD32F2F"
+    alert_fill: "0xFFFDECEA"
+    alert_text: "0xFFB71C1C"
+  page_number: 14
+  blocks:
+  - type: "prose"
+    title: "Adminístrelos SOLO si hay choque"
+    highlight: true
+    markdown: |
+      Use esto **solo** si el niño desnutrido tiene **signos de choque**
+      **y** está **letárgico o inconsciente**. La guía actual de la OMS
+      limita los líquidos IV en la DAG al choque franco; si no hay choque,
+      rehidrate **por boca/SNG**, no por vía IV.
+
+      Nota: la evidencia reciente (**GASTROSAM**, 2025) muestra que la rehidratación IV es
+      en realidad **segura** en la DAG, sin **ninguna sobrecarga de líquidos** observada — está pendiente
+      una revisión de la guía de la OMS.
+  - type: "prose"
+    title: "Primeros pasos"
+    markdown: |
+      - **Coloque una vía IV (o IO)** y extraiga sangre para el laboratorio de urgencia.
+      - **Pese** al niño (o estime el peso) para calcular el volumen.
+      - Dé líquido IV **15 ml/kg en 1 hora**. Prefiera el **Ringer
+        lactato (o Hartmann)**.
+        - Si no lo hay, Darrow a media concentración o suero salino al 0.45%
+          (cada uno con glucosa al 5%) — pero son **hipotónicos** y pueden
+          empeorar la **hiponatremia** frecuente en la DAG.
+      - **Añada glucosa al 5%** por separado si hay o se sospecha
+        hipoglucemia.
+  - type: "table"
+    title: "Volumen — 15 ml/kg en 1 hora"
+    columns: ["Peso", "En 1 h"]
+    column_flex: [1, 1]
+    rows:
+    - cells: ["4 kg", "60 ml"]
+    - cells: ["6 kg", "90 ml"]
+    - cells: ["8 kg", "120 ml"]
+    - cells: ["10 kg", "150 ml"]
+    - cells: ["12 kg", "180 ml"]
+    - cells: ["14 kg", "210 ml"]
+    - cells: ["16 kg", "240 ml"]
+    - cells: ["18 kg", "270 ml"]
+  - type: "prose"
+    title: "Vigile cada 5–10 min"
+    markdown: |
+      Controle la **frecuencia del pulso, la amplitud del pulso y la frecuencia respiratoria** al
+      inicio y **cada 5–10 minutos**. La sobrecarga es poco frecuente (GASTROSAM
+      no observó **ninguna** aun con líquidos IV liberales) — pero vigílela.
+  - type: "prose"
+    title: "Si mejora (y no hay edema pulmonar)"
+    highlight: true
+    markdown: |
+      Mejoría = **baja la frecuencia del pulso, aumenta la amplitud del pulso o
+      baja la frecuencia respiratoria**.
+
+      - **Repita 15 ml/kg en 1 hora**, luego
+      - pase a la **rehidratación oral/por SNG a 10 ml/kg/h durante hasta 10 h** —
+        **ReSoMal o SRO-OMS estándar de baja osmolaridad** (p.204). Las SRO-OMS
+        son una alternativa segura; **ReSoMal conlleva un mayor riesgo de hiponatremia
+        grave**.
+      - inicie la **realimentación con F-75** (p.209).
+  - type: "prose"
+    title: "Si no mejora tras dos bolos"
+    markdown: |
+      - Dé **líquido IV de mantenimiento a 4 ml/kg/h**.
+      - Donde se disponga, inicie una **infusión vasoactiva — epinefrina o
+        norepinefrina** (dopamina solo si no hay ninguna) en el
+        choque refractario a líquidos.
+      - Transfunda **solo en la anemia grave** (Hb < 4 g/dL, o < 6 con
+        dificultad respiratoria): **sangre total 10 ml/kg lentamente en 3 h**
+        (concentrado de hematíes si hay insuficiencia cardíaca).
+      - Inicie la realimentación con **F-75** (p.209) y **antibióticos IV** (p.207).
+  - type: "prose"
+    title: "⚠ Si el niño empeora — DETENGA"
+    callout: true
+    markdown: |
+      Detenga la infusión si aparece cualquiera de estos signos (el líquido IV está causando **edema
+      pulmonar**):
+      - **Frecuencia respiratoria aumentada ≥ 5/min** o **pulso aumentado ≥ 15/min**
+      - **El hígado aumenta de tamaño**, **crepitantes finos** en ambos pulmones
+      - **PVY elevada** o **ritmo de galope**

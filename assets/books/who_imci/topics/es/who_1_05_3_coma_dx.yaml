@@ -1,0 +1,179 @@
+# translated-from-sha256: 7b141326ceed3b1fc530771fe5b2e85cd21c2e321edeb8c596b3ede8047cc6b0
+topic:
+  id: "who-imci-1-5-3-coma-dx"
+  title: "Coma / convulsiones — Dx diferencial"
+  list_subtitle: "1.5.3 · anamnesis, exploración, laboratorio, Cuadros 3 y 4"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + malaria co-infection/DKA"
+  tags: ["coma", "inconsciencia", "letargia", "convulsiones", "meningitis", "paludismo cerebral", "hipoglucemia", "tétanos neonatal", "diagnóstico diferencial", "aiepi"]
+  aliases:
+  - "Inconsciencia"
+  - "Diferencial del coma"
+  category: "medical"
+  page_number: 23
+  blocks:
+  - type: "prose"
+    title: "Anamnesis"
+    markdown: |
+      - Fiebre
+      - Traumatismo craneal
+      - Sobredosis de fármacos o ingestión de tóxicos
+      - **Convulsiones:** ¿cuánto duran? ¿convulsiones febriles
+        previas? ¿epilepsia?
+      - **Lactante < 1 semana** — considere:
+        - asfixia perinatal
+        - lesión cerebral durante el parto
+  - type: "prose"
+    title: "Exploración"
+    markdown: |
+      **General**
+      - Ictericia
+      - Palidez palmar intensa
+      - Edema periférico o facial (sugiere insuficiencia renal)
+      - Nivel de conciencia
+      - Exantema petequial
+      - Presión arterial
+      - Determine la puntuación **AVPU** (vea
+        [§1.3 Evaluación](topic:who-imci-1-3-assessment))
+
+      **Cabeza y cuello**
+      - Rigidez de nuca
+      - Signos de traumatismo craneal u otras lesiones
+      - Tamaño de las pupilas y reacción a la luz
+      - Fontanela tensa o abombada
+      - Postura anormal, sobre todo **opistótonos** (espalda arqueada)
+
+      Vigile con regularidad la **escala de coma**. En los lactantes < 1 semana, anote el
+      tiempo entre el nacimiento y el inicio de la inconsciencia. Otras causas
+      regionales son el paludismo, la encefalitis japonesa, el dengue hemorrágico,
+      la encefalitis sarampionosa, la fiebre tifoidea y la fiebre recurrente.
+  - type: "prose"
+    title: "Pruebas de laboratorio"
+    markdown: |
+      - Si se sospecha **meningitis** y **no hay signos de hipertensión
+        intracraneal** (pupilas desiguales, postura rígida, parálisis de extremidades/tronco,
+        respiración irregular) → haga una **punción lumbar**.
+      - En una zona palúdica → **prueba rápida de paludismo** y frotis de sangre.
+      - Si está inconsciente → **mida la glucemia**; si no es posible, trate
+        como **hipoglucemia** ([Cuadro 10](topic:who-imci-chart10-glucose)).
+        Si la conciencia mejora, presuma hipoglucemia.
+      - **Microscopía de orina** si es posible.
+  - type: "prose"
+    title: "⚠ Antibióticos empíricos en TODO coma febril"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Dé **antibióticos empíricos a todo niño con coma febril —
+      aunque la prueba de paludismo sea positiva.** Una **proporción importante**
+      de los casos de paludismo cerebral tiene **coinfección bacteriana invasiva**
+      (a menudo salmonelas no tifoideas), que **aumenta notablemente la
+      mortalidad** — cúbrala con una cefalosporina de tercera generación.
+  - type: "table"
+    title: "Cuadro 3 · Diagnóstico diferencial"
+    columns: ["Diagnóstico / causa", "A favor"]
+    column_flex: [2, 5]
+    rows:
+    - cells:
+      - "Meningitis"
+      - - "Muy irritable"
+        - "Rigidez de nuca o fontanela abombada"
+        - "Exantema petequial (solo meningocócica)"
+        - "Opistótonos"
+    - cells:
+      - "Paludismo cerebral (P. falciparum; a menudo estacional)"
+      - - "Frotis / PDR positivos para paludismo"
+        - "Ictericia"
+        - "Anemia"
+        - "Convulsiones"
+        - "Hipoglucemia"
+        - "La coinfección bacteriana es frecuente (una proporción importante) y aumenta la mortalidad — trate de forma empírica (vea el recuadro)"
+    - cells:
+      - "Convulsiones febriles (no causan inconsciencia)"
+      - - "Convulsiones breves previas con fiebre"
+        - "Asociadas a fiebre"
+        - "Edad de 6 meses a 5 años"
+        - "Frotis de sangre normal"
+    - cells:
+      - "Hipoglucemia (busque siempre la causa)"
+      - - "Glucosa < 2.5 mmol/L (45 mg/dL), o < 3.0 mmol/L (54 mg/dL) en la DAG"
+        - "Responde al tratamiento con glucosa"
+    - cells:
+      - "Traumatismo craneal"
+      - - "Signos o antecedente de traumatismo craneal"
+    - cells:
+      - "Intoxicación"
+      - - "Antecedente de ingestión de tóxicos o sobredosis de fármacos"
+    - cells:
+      - "Choque (letargia/inconsciencia, convulsiones improbables)"
+      - - "Mala perfusión"
+        - "Pulso rápido y débil"
+    - cells:
+      - "Glomerulonefritis aguda con encefalopatía"
+      - - "Presión arterial elevada"
+        - "Edema periférico o facial"
+        - "Sangre y/o proteínas en la orina"
+        - "Orina disminuida o ausente"
+    - cells:
+      - "Cetoacidosis diabética"
+      - - "Glucemia alta"
+        - "Polidipsia y poliuria"
+        - "Respiración acidótica (profunda y trabajosa)"
+        - "Disminución de la conciencia DURANTE el tratamiento → sospeche edema cerebral (urgencia)"
+  - type: "prose"
+    title: "Meningitis y punción lumbar — notas"
+    callout: true
+    markdown: |
+      El diferencial de la meningitis incluye la **encefalitis, el absceso
+      cerebral y la meningitis tuberculosa** — consulte un texto de pediatría. **NO
+      haga una PL si hay signos de hipertensión intracraneal.** Una PL positiva puede mostrar
+      LCR turbio, leucocitos elevados (habitualmente > 100 polimorfonucleares/mL en la
+      meningitis bacteriana), **glucosa baja en el LCR** (< 1.5 mmol/L), **proteínas altas
+      en el LCR** (> 0.4 g/L), u organismos en la tinción de Gram/cultivo.
+  - type: "table"
+    title: "Cuadro 4 · Lactante pequeño (< 2 meses)"
+    columns: ["Diagnóstico / causa", "A favor"]
+    column_flex: [2, 5]
+    rows:
+    - cells:
+      - "Asfixia perinatal / EHI / traumatismo obstétrico"
+      - - "Inicio en los primeros 3 días de vida"
+        - "Antecedente de parto difícil"
+    - cells:
+      - "Hemorragia intracraneal"
+      - - "Inicio en los primeros 3 días en un lactante de bajo peso al nacer o prematuro"
+    - cells:
+      - "Enfermedad hemolítica del recién nacido / kernícterus"
+      - - "Inicio en los primeros 3 días de vida"
+        - "Ictericia"
+        - "Palidez"
+    - cells:
+      - "Sangrado por déficit de vitamina K (VKDB)"
+      - - "No recibió vitamina K al nacer"
+        - "Sangrado (p. ej., intracraneal, GI, umbilical)"
+    - cells:
+      - "Tétanos neonatal"
+      - - "Inicio a los 3–14 días de edad"
+        - "Irritabilidad"
+        - "Dificultad para mamar"
+        - "Trismo"
+        - "Espasmos musculares"
+        - "Convulsiones"
+    - cells:
+      - "Meningitis"
+      - - "Letargia"
+        - "Episodios de apnea"
+        - "Convulsiones"
+        - "Llanto agudo"
+        - "Fontanela tensa o abombada"
+    - cells:
+      - "Sepsis"
+      - - "Fiebre o hipotermia"
+        - "Choque (letargia, respiración rápida, piel fría, llenado capilar prolongado, pulso rápido y débil, a veces PA baja)"
+        - "Gravemente enfermo sin causa aparente"
+    - cells:
+      - "Error congénito del metabolismo"
+      - - "Deterioro tras un intervalo asintomático / una vez establecidas las tomas"
+        - "Acidosis metabólica o hipoglucemia"
+        - "Consanguinidad o antecedente familiar de muerte neonatal"

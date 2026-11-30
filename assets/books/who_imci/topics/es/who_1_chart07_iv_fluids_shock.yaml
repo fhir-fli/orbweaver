@@ -1,0 +1,116 @@
+# translated-from-sha256: f3cf28b7b3554de41f6ddff0df27695cde35d0e01367a466b1a8da3f5d4c58e7
+topic:
+  id: "who-imci-chart7-iv-fluids-shock"
+  title: "Líquidos IV en el choque (sin DAG)"
+  list_subtitle: "Cuadro 7 de AIEPI · según hipotensión y recursos (FEAST)"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · FEAST / SSC peds 2026 / PALS 2025 / PRoMPT BOLUS 2026"
+  tags: ["choque", "líquidos iv", "bolo", "feast", "ringer lactato", "choque séptico", "reanimación", "aiepi", "pediátrico"]
+  aliases:
+  - "Reanimación con líquidos"
+  - "Choque séptico"
+  - "FEAST"
+  category: "medical"
+  palette:
+    alert: "0xFFD32F2F"
+    alert_fill: "0xFFFDECEA"
+    alert_text: "0xFFB71C1C"
+  page_number: 13
+  blocks:
+  - type: "prose"
+    title: "⚠ FEAST — no dé bolos de forma refleja"
+    callout: true
+    markdown: |
+      Los bolos rápidos de líquidos **aumentan la mortalidad** en los niños con enfermedad
+      febril grave (ensayo FEAST). **NO dé un bolo** a un niño
+      en **choque compensado** ([sin hipotensión](#hypotension)) donde
+      no haya cuidados intensivos — dé **líquidos de mantenimiento** y
+      revalore.
+  - type: "prose"
+    title: "Primeros pasos"
+    highlight: true
+    markdown: |
+      - **Confirme que el niño no tiene desnutrición grave** — el choque con
+        DAG usa otro volumen/velocidad →
+        [Cuadro 8](topic:who-imci-chart8-iv-fluids-sam).
+      - **Coloque una vía IV (o IO)** y extraiga sangre para el laboratorio de urgencia.
+      - Use **Ringer lactato o suero salino normal** — PRoMPT BOLUS (2026,
+        n≈8500) **no halló diferencias en los resultados**, así que ambos son aceptables;
+        **la SSC 2026 sigue prefiriendo de forma condicional el Ringer lactato** (menos
+        LRA, Sankar 2023), así que úselo donde lo haya.
+  - type: "prose"
+    title: "¿Qué se considera hipotensión?"
+    anchor: "hypotension"
+    markdown: |
+      PA sistólica por debajo de (según la edad):
+      - **< 1 mes:** < 60 mmHg
+      - **1–12 meses:** < 70 mmHg
+      - **1–10 años:** < 70 + (2 × edad en años) mmHg
+      - **> 10 años:** < 90 mmHg
+
+      La hipotensión es un signo **tardío**. Sin PA, trate las **extremidades
+      frías + llenado capilar > 3 s + pulso débil y rápido** como
+      choque descompensado.
+  - type: "table"
+    title: "Elija el enfoque de los líquidos"
+    columns: ["Situación", "Qué hacer"]
+    column_flex: [2, 3]
+    rows:
+    - cells:
+      - "Choque **compensado** (sin hipotensión), **sin UCI**"
+      - "**Sin bolo.** Solo líquidos de mantenimiento. Revalore con frecuencia."
+    - cells:
+      - "**Hipotenso** (descompensado), **sin UCI**"
+      - "**10–20 ml/kg por bolo** (cada uno en 30–60 min); **hasta 40 ml/kg en total en la primera hora**. Revalore tras cada uno; repita solo si mejora y no hay sobrecarga."
+    - cells:
+      - "**Hay UCI**"
+      - "Alícuotas de **10–20 ml/kg**, hasta **40–60 ml/kg** en la primera hora. Revalore tras cada una."
+    - cells:
+      - "**Anemia grave** con choque"
+      - "**Transfusión de sangre — no un bolo de líquidos.**"
+    - cells:
+      - "**Paludismo** con mala perfusión"
+      - "**Precaución extrema** — el bolo aumentó la mortalidad (FEAST **RR 1.51**)."
+  - type: "table"
+    title: "Volumen del bolo según el peso (si está indicado)"
+    columns: ["Edad (peso)", "10 ml/kg", "20 ml/kg"]
+    column_flex: [3, 1, 1]
+    rows:
+    - cells: ["2 meses (< 4 kg)", "25 ml", "50 ml"]
+    - cells: ["2–< 4 meses (4–< 6 kg)", "50 ml", "100 ml"]
+    - cells: ["4–< 12 meses (6–< 10 kg)", "75 ml", "150 ml"]
+    - cells: ["1–< 3 años (10–< 14 kg)", "125 ml", "250 ml"]
+    - cells: ["3–< 5 años (14–19 kg)", "175 ml", "350 ml"]
+  - type: "prose"
+    title: "Revalore tras CADA bolo"
+    highlight: true
+    markdown: |
+      - **¿Mejora?** La frecuencia cardíaca baja, el llenado capilar es < 2 s, la presión
+        arterial sube, mejora la conciencia, hay diuresis, baja el
+        lactato → pase al **Cuadro 11 (p.17)**.
+      - **DETENGA los bolos si aparece sobrecarga de líquidos:** empeoramiento
+        respiratorio, **hígado nuevo o que aumenta de tamaño**, edema
+        pulmonar. **Los crepitantes pueden faltar** aun con edema importante en
+        los niños pequeños.
+  - type: "prose"
+    title: "Si el choque persiste (refractario a líquidos)"
+    markdown: |
+      - Inicie **epinefrina o norepinefrina** — **puede preferirse la
+        norepinefrina** en los niños **sin** disfunción miocárdica.
+      - Adminístrela por una **vía IV periférica o IO** en lugar de esperar
+        a una vía central (menor mortalidad; bajo riesgo de extravasación).
+      - Use **dopamina solo si** no hay epinefrina/norepinefrina.
+      - **Considere hidrocortisona a dosis de estrés** si el choque persiste
+        pese a los líquidos y los vasopresores, sobre todo si se sospecha
+        **insuficiencia suprarrenal**.
+  - type: "prose"
+    title: "⚠ Paludismo y anemia grave"
+    callout: true
+    markdown: |
+      - **Paludismo con mala perfusión:** los signos físicos sobreestiman la
+        necesidad de líquidos — **el bolo aumentó la mortalidad (RR 1.51)**. Dé los líquidos
+        con **precaución extrema**.
+      - **Anemia grave:** dé una **transfusión de sangre, no un bolo**
+        — umbrales de la OMS: **Hb < 4 g/dL**, o **4–6 g/dL con una
+        complicación** (dificultad respiratoria, choque, alteración de la
+        conciencia, insuficiencia cardíaca). Si hay sangrado activo, sangre
+        20 ml/kg.

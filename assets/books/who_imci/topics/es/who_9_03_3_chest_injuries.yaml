@@ -1,0 +1,65 @@
+# translated-from-sha256: 17f4762ec59e2ff9eefa39a17c2e9226b4e0a21efb82a90ebe92884b0e2c33e9
+topic:
+  id: "who-imci-9-3-3-chest-injuries"
+  title: "Traumatismos torácicos"
+  list_subtitle: "9.3.3 · descompresión con aguja · toracostomía · hemotórax"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "traumatismo torácico", "neumotórax", "hemotórax", "traumatismo", "pediátrico"]
+  aliases:
+  - "Traumatismo torácico"
+  - "Neumotórax a tensión"
+  category: "medical"
+  page_number: 273
+  blocks:
+  - type: "prose"
+    title: "Pueden ser potencialmente mortales"
+    highlight: true
+    markdown: |
+      Los traumatismos torácicos (cerrados o penetrantes) pueden ser potencialmente mortales. Como la
+      caja torácica del niño es **más flexible**, puede haber **lesiones extensas
+      sin fracturas costales**. Toda sospecha de traumatismo torácico requiere una **valoración
+      urgente** por un cirujano con experiencia en cirugía pediátrica. Las lesiones incluyen
+      fracturas costales, contusión pulmonar, neumotórax y hemotórax.
+  - type: "prose"
+    title: "Neumotórax a tensión"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      El aire entra en el espacio pleural pero no puede salir. **Disnea intensa,
+      cianosis, disminución del movimiento torácico, ausencia de entrada de aire en el lado afectado,
+      hiperresonancia a la percusión.** Es un **diagnóstico clínico** — trátelo
+      de inmediato, no espere a la radiografía.
+      - **Descompresión con aguja** en el **4.º–5.º espacio intercostal en la
+        línea axilar anterior o media** (más fiable en los niños que el antiguo sitio del
+        2.º espacio en la línea medioclavicular — la pared torácica es más fina ahí).
+      - Si no hay aguja o fracasa, haga una **toracostomía digital (simple)**
+        — disección roma abierta hasta el espacio pleural.
+      - Dé **oxígeno** cercano al 100% (mascarilla con reservorio).
+      - **Coloque un drenaje torácico** — una guía del tamaño es **≈ 4 × el diámetro
+        interno del TET del niño** (en French).
+      - **Pida consejo quirúrgico urgente.**
+  - type: "prose"
+    title: "Hemotórax"
+    markdown: |
+      Más frecuente en las lesiones penetrantes — sangre en el espacio pleural. Si es grave:
+      **choque hipovolémico** más dificultad respiratoria con **cianosis, disminución del
+      movimiento torácico, matidez a la percusión**.
+      - **Coloque un tubo torácico grueso** para el drenaje.
+      - **Pida consejo quirúrgico urgente** — una hemorragia continuada puede requerir
+        toracotomía.
+      - **Líquidos IV 10–20 ml/kg** de solución salina normal al principio, y **transfunda
+        sangre total fresca a 20 ml/kg** lo antes posible.
+      - Dé **oxígeno** cercano al 100%.
+  - type: "prose"
+    title: "Contusión pulmonar y fracturas costales"
+    markdown: |
+      - La **contusión pulmonar** es frecuente tras un traumatismo torácico y
+        potencialmente mortal; su inicio puede ser lento, progresando durante 24 h
+        (disnea, hipoxemia, fracturas costales). Dé **oxígeno** y **pida
+        consejo quirúrgico urgente**.
+      - **Fracturas costales:** en el punto de impacto, con posible contusión/perforación
+        del pulmón subyacente. Suelen estabilizarse en 10 días–2 semanas; consolidación firme
+        con callo a las 4–6 semanas en los niños.

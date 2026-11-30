@@ -1,0 +1,67 @@
+# translated-from-sha256: 7dcb959ee292542ea1449e222584b468e9b0b3825f5801771e5b83c8ac577085
+topic:
+  id: "who-imci-10-2-fluids"
+  title: "Manejo de líquidos"
+  list_subtitle: "10.2 · fórmula de mantenimiento · Cuadro 32 · IV isotónico"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "líquidos", "mantenimiento", "hidratación", "pediátrico"]
+  aliases:
+  - "Manejo de líquidos"
+  - "Líquidos de mantenimiento"
+  category: "medical"
+  page_number: 304
+  blocks:
+  - type: "prose"
+    title: "La fórmula de los líquidos de mantenimiento"
+    highlight: true
+    markdown: |
+      Las necesidades diarias totales de líquidos se calculan así: **100 ml/kg para los
+      primeros 10 kg**, luego **50 ml/kg para los 10 kg siguientes**, y luego **25 ml/kg por
+      cada kg adicional**.
+
+      Por ejemplo, un lactante de **8 kg** necesita **8 × 100 = 800 ml/día**; un niño de **15 kg**
+      necesita **(10 × 100) + (5 × 50) = 1250 ml/día**.
+
+      Dé al niño enfermo **más** de estas cantidades si tiene **fiebre**
+      (**aumente un 10% por cada 1 °C** de fiebre).
+  - type: "table"
+    title: "Cuadro 32 · Necesidades de líquidos de mantenimiento"
+    columns: ["Peso corporal (kg)", "Líquidos (ml/día)"]
+    column_flex: [4, 4]
+    rows:
+    - cells: ["2", "200"]
+    - cells: ["4", "400"]
+    - cells: ["6", "600"]
+    - cells: ["8", "800"]
+    - cells: ["10", "1000"]
+    - cells: ["12", "1100"]
+    - cells: ["14", "1200"]
+    - cells: ["16", "1300"]
+    - cells: ["18", "1400"]
+    - cells: ["20", "1500"]
+    - cells: ["22", "1550"]
+    - cells: ["24", "1600"]
+    - cells: ["26", "1650"]
+  - type: "prose"
+    title: "Vigilancia del aporte de líquidos"
+    callout: true
+    markdown: |
+      Preste mucha atención a la hidratación de los niños muy enfermos que llevan tiempo sin
+      ingesta oral. **Los líquidos deben darse preferiblemente por vía oral (por
+      boca o por sonda nasogástrica).**
+
+      Si hay que dar líquidos **IV**, **vigile de cerca la infusión** por
+      el riesgo de **sobrecarga de líquidos**, que puede causar **insuficiencia cardíaca o edema
+      cerebral**. Si no es posible una vigilancia estrecha, use la vía IV **solo** en la
+      deshidratación grave, el choque séptico o cuando los líquidos orales estén contraindicados
+      (perforación, abdomen quirúrgico).
+
+      **Use un líquido de mantenimiento isotónico** — **suero salino al 0.9% o un cristaloide
+      equilibrado (Ringer lactato)**, con **glucosa añadida (5%)** y
+      **potasio** cuando el niño orine. **Los líquidos hipotónicos como
+      el suero salino al medio ya no se recomiendan para el mantenimiento rutinario** —
+      causan **hiponatremia iatrogénica**, que ha provocado muertes y
+      lesiones cerebrales permanentes. Reserve los líquidos hipotónicos para situaciones concretas
+      (corregir la **hipernatremia**, reponer una **diarrea acuosa profusa**).
+      **No dé glucosa al 5% sola** — también causa hiponatremia. Los líquidos isotónicos
+      figuran en la **Lista de Medicamentos Esenciales de la OMS** y están ampliamente disponibles.

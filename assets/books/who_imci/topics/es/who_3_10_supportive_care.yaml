@@ -1,0 +1,93 @@
+# translated-from-sha256: a586fb38e03206dcc28db52c03890d69cb4f37e5fc7fdeec94043e748a5ddb72
+topic:
+  id: "who-imci-3-10-supportive-care"
+  title: "Cuidados de soporte del recién nacido enfermo"
+  list_subtitle: "3.10 · temperatura · líquidos · oxígeno · fiebre"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (neonatal SpO₂ 90–95% retained)"
+  tags: ["cuidados de soporte", "recién nacido", "temperatura", "manejo de líquidos", "oxígeno", "fiebre", "pediátrico"]
+  aliases:
+  - "Cuidados de soporte neonatales"
+  category: "medical"
+  page_number: 56
+  blocks:
+  - type: "prose"
+    title: "Ambiente térmico (3.10.1)"
+    highlight: true
+    markdown: |
+      - Mantenga al lactante pequeño **seco y bien envuelto**; un **gorro** reduce
+        la pérdida de calor. Mantenga la habitación **caliente (≥ 25 °C)**.
+      - El **método madre canguro** ([§3.11](topic:who-imci-3-11-2-lbw-small))
+        24 h/día es una forma eficaz de mantener caliente al lactante; puede necesitarse un
+        **dispositivo de calor externo** cuando la madre duerme o está demasiado enferma.
+      - Evite el **enfriamiento** durante la exploración o las pruebas.
+      - **Controle la temperatura con regularidad** — mantenga **36.5–37.5 °C
+        rectal** (36.0–37.0 °C axilar); use un **termómetro de baja lectura**
+        para detectar la hipotermia.
+  - type: "prose"
+    title: "Manejo de líquidos (3.10.2)"
+    markdown: |
+      - Anime a la madre a **dar el pecho con frecuencia** para prevenir la
+        hipoglucemia. Si el lactante no puede alimentarse, dé **leche materna
+        extraída por sonda nasogástrica**.
+      - **Suspenda la alimentación oral** si hay obstrucción intestinal, enterocolitis
+        necrosante, o si no tolera las tomas (distensión abdominal creciente
+        o vómitos), y en los lactantes **letárgicos,
+        inconscientes o con convulsiones frecuentes**.
+      - Si se dan líquidos IV, **reduzca la velocidad** a medida que aumentan las tomas
+        de leche orales/gástricas; administre los líquidos IV mediante una **bureta en línea**.
+  - type: "table"
+    title: "Líquido total en los primeros días (oral + IV)"
+    columns: ["Día", "Líquido"]
+    column_flex: [2, 3]
+    rows:
+    - cells: ["Día 1", "60 ml/kg/día"]
+    - cells: ["Día 2", "90 ml/kg/día"]
+    - cells: ["Día 3", "120 ml/kg/día"]
+    - cells: ["Después aumente a", "150 ml/kg/día"]
+  - type: "prose"
+    title: "Líquidos — precauciones"
+    markdown: |
+      - Los volúmenes de arriba son para lactantes **a término / de bajo peso al nacer**. Los **muy
+        prematuros / de muy bajo peso al nacer** necesitan **más** — a menudo
+        empezando con **80–90 ml/kg el día 1** y subiendo hacia
+        **150–180 ml/kg/día** — ajustados al peso, la diuresis y los
+        electrolitos.
+      - Cuando las tomas orales se toleran bien, el líquido puede subir a **180 ml/kg/día**
+        al cabo de unos días.
+      - Tenga cuidado con los **líquidos IV parenterales** (pueden sobrehidratar rápidamente
+        a un niño): **no supere 100 ml/kg/día IV** salvo que el lactante esté
+        deshidratado o en fototerapia / bajo una cuna radiante. Esto es el aporte
+        **total** — cuente el aporte oral al calcular la velocidad IV.
+      - Dé **más** líquido bajo una cuna radiante (**1.2–1.5×**).
+      - Durante los **primeros 2 días**, use una infusión de **glucosa al 10%**; **no**
+        use glucosa IV sin sodio **después** de los primeros 2 días (use
+        suero salino al medio normal + dextrosa al 5%).
+      - Vigile la infusión con cuidado — hoja de control, calcule la velocidad
+        del goteo y **compruebe la velocidad y el volumen cada hora**.
+  - type: "prose"
+    title: "Oxigenoterapia (3.10.3)"
+    markdown: |
+      Dé oxígeno a un recién nacido o lactante pequeño que tenga cualquiera de estos signos:
+      - **cianosis central o boqueo**
+      - **quejido con cada respiración**
+      - **dificultad para alimentarse por la dificultad respiratoria**
+      - **tiraje subcostal grave**
+      - **cabeceo** (sincrónico con la respiración — dificultad grave)
+
+      Use un **pulsioxímetro** para guiar el tratamiento: dé oxígeno si la **SpO₂ ≤ 90%**,
+      regule el flujo para mantener **90–95%**, y retírelo cuando el lactante mantenga
+      **> 90% con aire ambiente**. Se prefieren las **cánulas nasales** — **0.5–1 L/min**
+      (hasta **2 L/min** en la dificultad grave). Retire las secreciones espesas mediante
+      aspiración intermitente bajo visión directa si obstruyen la vía aérea.
+
+      **Busque 90–95% — ni más ni menos.** A diferencia de los niños mayores (en los que
+      los ensayos respaldan un umbral más permisivo de 88%), en los **recién nacidos
+      prematuros** se demostró que un objetivo más bajo de **85–89%** **aumenta la muerte
+      y la enterocolitis necrosante**; **evite también la hiperoxia**, ya que provoca la
+      **retinopatía del prematuro**.
+  - type: "prose"
+    title: "Fiebre alta (3.10.4)"
+    markdown: |
+      **No** use antipiréticos como el paracetamol para controlar la fiebre en
+      los lactantes pequeños. **Controle el ambiente** y, si es necesario, **desvista
+      al niño**.

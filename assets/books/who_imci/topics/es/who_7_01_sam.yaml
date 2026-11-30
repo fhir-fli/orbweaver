@@ -1,0 +1,58 @@
+# translated-from-sha256: 65deac76e4ed7ff63030d6e6b89dfc945a173f67f6ede0890da28003d3a62696
+topic:
+  id: "who-imci-7-1-sam"
+  title: "Desnutrición aguda grave"
+  list_subtitle: "7.1 · edema / emaciación grave / PB < 115"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["desnutrición aguda grave", "DAG", "marasmo", "kwashiorkor", "PB", "emaciación", "edema", "pediátrico"]
+  aliases:
+  - "DAG"
+  - "Desnutrición"
+  category: "medical"
+  page_number: 198
+  blocks:
+  - type: "prose"
+    title: "Definición"
+    highlight: true
+    markdown: |
+      La **desnutrición aguda grave (DAG)** en niños de **6–59 meses** es la
+      presencia de **edema de ambos pies** O **emaciación grave**
+      (peso para la talla/longitud **< −3 DE**, o **perímetro braquial (PB)
+      < 115 mm**). **No se distingue** entre los cuadros clínicos
+      de **kwashiorkor** y **marasmo** porque su tratamiento es similar.
+      (Los **lactantes < 6 meses** se evalúan y manejan aparte —
+      [§7.4.10](topic:who-imci-7-4-10-infants-under6m).)
+
+      Los niños con **peso para la edad < −3 DE** pueden tener **retraso del crecimiento** (talla
+      baja) sin emaciación grave — los niños con retraso del crecimiento sin emaciación
+      grave **no requieren ingreso hospitalario** salvo que tengan una enfermedad
+      grave.
+
+      **Terminología:** la **guía de la OMS de 2023** denomina este cuadro
+      **emaciación grave y/o edema nutricional** (parte de un continuo de
+      "emaciación"), en lugar del término antiguo "DAG" — los umbrales diagnósticos
+      no cambian.
+  - type: "prose"
+    title: "Diagnóstico — características principales"
+    markdown: |
+      - **peso para la longitud/talla < −3 DE** (emaciado), O
+      - **perímetro braquial (PB) < 115 mm**, O
+      - **edema de ambos pies** (kwashiorkor, con o sin emaciación grave).
+
+      Evalúe a todo niño con DAG con una **exploración clínica completa** para
+      confirmar si tiene algún **signo general de peligro, complicación
+      médica o pérdida del apetito**.
+  - type: "prose"
+    title: "DAG complicada frente a no complicada"
+    callout: true
+    markdown: |
+      - **DAG complicada** — DAG **con pérdida del apetito** O **cualquier complicación
+        médica**. **Ingrese para atención hospitalaria.**
+      - **DAG no complicada** — un niño con **buen apetito y sin complicación
+        médica** puede **manejarse de forma ambulatoria** con alimento terapéutico
+        listo para el consumo (ATLC).
+
+      Vea el [§7.3 organización de la atención](topic:who-imci-7-3-organization-of-care)
+      para la prueba del apetito y los criterios de ingreso, y los
+      [§7.6.2 criterios de alta](topic:who-imci-7-6-2-discharge-criteria)
+      (recuperación = **WHZ ≥ −2 Y PB ≥ 125 mm** con **ausencia de edema durante 2 semanas**).

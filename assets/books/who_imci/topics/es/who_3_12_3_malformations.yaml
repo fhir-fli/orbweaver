@@ -1,0 +1,22 @@
+# translated-from-sha256: 36c16d7aecc7de37f7ce311a975f36977a0dbf1f1fb55a3d807d85e0a412b112
+topic:
+  id: "who-imci-3-12-3-malformations"
+  title: "Malformaciones congénitas"
+  list_subtitle: "3.12.3 · quirúrgicas y ortopédicas — vea §9.2"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["malformaciones congénitas", "paladar hendido", "pie zambo", "mielomeningocele", "recién nacido", "pediátrico"]
+  aliases:
+  - "Defectos congénitos"
+  category: "medical"
+  page_number: 67
+  blocks:
+  - type: "prose"
+    title: "Vea el §9.2 (Problemas quirúrgicos) para:"
+    highlight: true
+    markdown: |
+      - [labio y paladar hendidos](topic:who-imci-9-2-1-cleft)
+      - [obstrucción intestinal](topic:who-imci-9-2-2-bowel-obstruction)
+      - [defectos de la pared abdominal](topic:who-imci-9-2-3-wall-defects)
+      - [mielomeningocele](topic:who-imci-9-2-4-myelomeningocoele)
+      - [luxación congénita de cadera](topic:who-imci-9-2-5-hip-dislocation)
+      - [pie equinovaro](topic:who-imci-9-2-6-talipes) (pie zambo)

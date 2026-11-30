@@ -1,0 +1,42 @@
+# translated-from-sha256: 5c7fee5f7429a6ac098108af7304ef9a26caa3cd7d64be9814ea585cdbf975a7
+topic:
+  id: "who-imci-12-5-mothers-health"
+  title: "Comprobar la salud de la madre"
+  list_subtitle: "12.5 · trate · vacune · planificación familiar · contactos de TB + TPT"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["alta", "salud materna", "planificación familiar", "tétanos", "tuberculosis", "pediátrico"]
+  aliases:
+  - "Comprobar la salud de la madre"
+  category: "medical"
+  page_number: 324
+  blocks:
+  - type: "prose"
+    title: "Atienda también a la madre"
+    highlight: true
+    markdown: |
+      - Si la **madre está enferma**, trátela y ayude a organizar
+        el seguimiento en un establecimiento de primer nivel cercano a su casa.
+      - Compruebe el **estado nutricional** de la madre y dé la consejería apropiada.
+      - Compruebe su **estado de vacunación** y, si es necesario, administre **toxoide tetánico**.
+      - Asegúrese de que tiene acceso a la **planificación familiar y el espaciamiento de los nacimientos**, y
+        a consejería para prevenir las **infecciones de transmisión sexual y el VIH**.
+  - type: "prose"
+    title: "Si el niño tiene TB — evalúe a los convivientes"
+    callout: true
+    markdown: |
+      Si el niño tiene **TB**, evalúe sistemáticamente a la **madre y a los demás
+      convivientes** en busca **tanto de enfermedad tuberculosa como de infección tuberculosa**:
+      - **Cribado de enfermedad** — cribado de síntomas y **radiografía de tórax**; amplíe
+        el estudio (esputo, prueba molecular rápida) si hay alteraciones.
+      - **Prueba de infección** — la **prueba de la tuberculina (Mantoux, TST)** es
+        apropiada en la mayoría de los entornos; un **prueba de liberación de interferón gamma (IGRA)**
+        es una alternativa y se prefiere en personas **vacunadas con BCG** o cuando
+        no es seguro que vuelvan para la lectura de la TST.
+      - **Ofrezca tratamiento preventivo de la TB (TPT)** a los contactos que reúnan los requisitos una vez
+        descartada la enfermedad activa — sobre todo a los **niños < 5 años** y a las personas que viven
+        con el VIH. Las opciones incluyen la **isoniazida** y **pautas más cortas basadas en
+        rifamicinas** (**3HP** = 3 meses de isoniazida + rifapentina semanal; **1HP**;
+        **4R** = 4 meses de rifampicina).
+
+      Asegúrese de que la madre sabe **dónde** hacerse estas pruebas y **por qué** son
+      necesarias.

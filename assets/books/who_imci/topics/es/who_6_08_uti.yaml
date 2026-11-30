@@ -1,0 +1,90 @@
+# translated-from-sha256: 314120a9661c62c70693607ac0f6cf4c726cbc19f19de5f40e22041c4bfe8249
+topic:
+  id: "who-imci-6-8-uti"
+  title: "Infección urinaria"
+  list_subtitle: "6.8 · examine la orina · amoxi-clav / cefalexina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 · amox-clav dose, schedule, ceiling and duration 2026-08-31"
+  tags: ["infección urinaria", "IVU", "pielonefritis", "amoxicilina-clavulánico", "cefalexina", "cotrimoxazol", "ecografía", "pediátrico"]
+  aliases:
+  - "IVU"
+  category: "medical"
+  page_number: 184
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Frecuente en los **varones en la primera infancia** (válvulas de uretra posterior) y en
+      las **lactantes mayores y niñas**. Cuando no es posible el cultivo, el
+      diagnóstico se basa en los **signos clínicos más la microscopía de orina** en busca de bacterias
+      y leucocitos.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      A menudo **inespecífica** en los niños pequeños. Considere una IVU ante:
+      - **fiebre ≥ 38 °C durante ≥ 24 h** sin causa evidente
+      - vómitos o rechazo de la alimentación
+      - irritabilidad, letargia, retraso del crecimiento, dolor abdominal, ictericia
+        (recién nacidos)
+      - niños mayores — aumento de la frecuencia miccional, dolor al orinar, dolor
+        lumbar (abdominal).
+
+      La mitad de los lactantes con IVU tienen **fiebre y ningún otro signo** — la única
+      forma de hacer el diagnóstico es **examinar la orina**.
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      - Examine al microscopio una muestra de orina **limpia, fresca y sin centrifugar**:
+        **> 5 leucocitos por campo de gran aumento**, o una **tira reactiva positiva
+        para leucocitos**. Si la microscopía no muestra bacteriuria ni
+        piuria y la tira reactiva es negativa, **descarte la IVU**.
+      - Obtenga una **muestra de orina limpia para cultivo** siempre que sea posible. En los lactantes
+        enfermos, puede ser necesaria una muestra obtenida por **sondaje vesical o punción
+        suprapúbica**.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      Trate de forma **ambulatoria**, **salvo** — ingrese — cuando haya **fiebre
+      alta / afectación sistémica** (vómitos o no puede beber/mamar),
+      signos de **pielonefritis** (dolor lumbar espontáneo o a la palpación), o el niño sea un
+      **lactante**. **Base la elección en la sensibilidad local de E. coli** donde
+      se conozca:
+      - **De elección: amoxicilina-clavulánico oral** — **40–50 mg/kg/día del
+        componente amoxicilina, cada 8 horas**. Prescríbalo según el
+        componente amoxicilina, nunca según la cifra combinada, y use una
+        **presentación de proporción alta (7:1 o 14:1)** para que el clavulánico se mantenga en
+        unos 10 mg/kg/día o menos. Cuando el niño llegue a 40 kg, el
+        **componente amoxicilina no debe superar los 1750 mg/día del adulto**. **O una cefalosporina
+        de primera generación** — cefalexina 50 mg/kg/día en 3–4 dosis divididas.
+      - El **cotrimoxazol** (TMP 8 mg/kg/día + SMX 40 mg/kg/día en 2 dosis) ya
+        no es fiable como tratamiento empírico — la resistencia de E. coli supera el
+        20–30% en muchos entornos — así que úselo **solo donde la sensibilidad local
+        supere el 80%**. **Ajústelo según el cultivo** cuando esté disponible.
+      - **Duración: 7 días** en la **IVU febril / pielonefritis**. Un **ciclo de
+        5 días no es inferior a uno de 10 días** en un niño de buen aspecto de
+        3 meses a 5 años, así que 5–7 días es defendible; prolónguelo solo en un
+        caso complicado o si la respuesta es lenta. **3–5 días** bastan en la
+        **IVU baja afebril (cistitis)** en niños ≥ 2 años.
+      - **La vía oral equivale a la IV.** En la **pielonefritis no complicada** de un
+        niño que tolera la vía oral y **no tiene aspecto tóxico**, los antibióticos
+        orales solos son tan eficaces como un ciclo IV seguido de vía oral. **Reserve el
+        tratamiento parenteral** para los niños de aspecto tóxico, los que no
+        toleran la medicación oral y los **lactantes pequeños**.
+      - **Opción parenteral** (cuando esté indicada): **gentamicina 7.5 mg/kg IM/IV
+        una vez al día ± ampicilina 50 mg/kg IM/IV cada 6 h**, o una
+        cefalosporina parenteral (**ceftriaxona**).
+      - **Lactantes < 2 meses:** tratamiento parenteral (**gentamicina 7.5 mg/kg
+        IM/IV una vez al día ± ampicilina**) hasta que ceda la fiebre, luego revise
+        y pase al tratamiento oral como arriba.
+  - type: "prose"
+    title: "Cuidados de soporte y seguimiento"
+    markdown: |
+      - Anime al niño a **beber o mamar** con regularidad para ayudar a eliminar
+        la infección y prevenir la deshidratación.
+      - Para el dolor, dé **paracetamol**; **evite los AINE**.
+      - **Imagen:** haga una **ecografía renal y vesical tras la primera
+        IVU febril** en los niños pequeños (para detectar una obstrucción o una anomalía
+        estructural importante). Reserve la **cistouretrografía miccional
+        seriada (CUMS)** para una ecografía anormal, una IVU **atípica** o una
+        IVU **febril recurrente**. Estudie a todo niño con **más de un
+        episodio** en busca de una causa anatómica.

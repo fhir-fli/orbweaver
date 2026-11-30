@@ -1,0 +1,85 @@
+# translated-from-sha256: 23da1df42a2c910d00120d98da189ac6556e0aef7f69878fd707826738df4276
+topic:
+  id: "who-imci-a1-4-lumbar-puncture"
+  title: "Punción lumbar"
+  list_subtitle: "A1.4 · contraindicaciones, posición, técnica"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + IDSA / Neo-LP 2020"
+  tags: ["procedimientos", "punción lumbar", "pl", "lcr", "meningitis", "anexo 1", "pediátrico"]
+  aliases:
+  - "Punción lumbar"
+  - "PL"
+  category: "medical"
+  page_number: 345
+  blocks:
+  - type: "prose"
+    title: "⚠ Contraindicaciones — compruébelas primero"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **NO haga una PL (o haga antes una prueba de imagen craneal) si hay:**
+      - **Signos de hipertensión intracraneal** — pupilas desiguales, postura
+        rígida, parálisis de cualquier miembro o del tronco, respiración irregular, o
+        **papiledema**.
+      - **Déficit neurológico focal** o **convulsiones de nueva aparición**.
+      - **Disminución moderada a grave del nivel de conciencia** (GCS ≤ 12).
+      - **Coagulopatía** — trombocitopenia grave, un trastorno hemorrágico, o
+        uso de anticoagulantes.
+      - **Inmunodepresión** (umbral más bajo para hacer antes una prueba de imagen).
+      - **Infección cutánea** en la zona por la que pasaría la aguja.
+
+      Si hay contraindicaciones, sopese el valor de la información
+      frente al riesgo. **Ante la duda, inicie el tratamiento de la sospecha de
+      meningitis y retrase la PL.**
+  - type: "prose"
+    title: "Coloque al niño"
+    highlight: true
+    markdown: |
+      Dos posiciones posibles:
+      - **Tumbado sobre el lado izquierdo** — sobre todo en los **lactantes pequeños**.
+      - **Sentado** — sobre todo en los **niños mayores** (y puede dar una
+        **mayor tasa de éxito en los recién nacidos**).
+
+      **Tumbado de lado:** use una superficie dura; coloque al niño de lado
+      de forma que la columna vertebral quede **paralela** a la superficie y el
+      eje transversal de la espalda quede **vertical**. El ayudante flexiona la
+      espalda (rodillas al pecho) y sujeta por la parte alta de la espalda y las nalgas para que la
+      espalda quede curvada. **Mantenga la vía aérea abierta y la respiración normal** — **no
+      sujete a un lactante pequeño por el cuello ni le flexione el cuello** (obstrucción de la
+      vía aérea).
+  - type: "prose"
+    title: "Referencias y preparación"
+    markdown: |
+      - Localice el espacio entre la **3.ª y la 4.ª** o la **4.ª y la 5.ª**
+        vértebras lumbares. (La 3.ª vértebra lumbar está en la intersección de
+        la línea entre las **crestas ilíacas** y la columna vertebral.)
+      - Use una **técnica aséptica** — lavado quirúrgico, guantes estériles; prepare la piel
+        con antiséptico; paños estériles.
+      - En los **niños mayores que están alerta**, dé un **anestésico local
+        (lidocaína al 1%)** infiltrado en la piel sobre el sitio.
+  - type: "prose"
+    title: "Haga la punción"
+    markdown: |
+      - Use una aguja de punción lumbar con estilete — **calibre 25** en un
+        **recién nacido / lactante pequeño** (reduce a la mitad la tasa de
+        'punción traumática' hemática), **calibre 22** en un lactante mayor o un niño (**calibre
+        20** como alternativa en los niños mayores; si no las hay,
+        pueden usarse agujas hipodérmicas). Introdúzcala en el **centro del
+        espacio intervertebral**, apuntando **hacia el ombligo**.
+      - **Avance despacio** — la aguja pasa con facilidad hasta que llega al
+        ligamento entre las apófisis vertebrales; con más presión lo atraviesa,
+        y la resistencia disminuye al perforar la duramadre. En los lactantes pequeños
+        esta disminución no siempre se nota, así que avance con cuidado.
+      - **Retire el estilete** — el LCR debe gotear. Si no sale, vuelva a introducir el
+        estilete y avance un poco.
+      - Obtenga **0.5–1 ml de LCR** (son **preferibles 1–2 ml** si se necesitan pruebas
+        adicionales como PCR, glucosa o proteínas) en **frasco(s)
+        estéril(es)** — frascos distintos para los distintos análisis.
+      - Retire por completo la aguja y el estilete, presione sobre el sitio unos
+        segundos, y aplique un apósito estéril.
+      - Si la aguja avanza demasiado puede perforar una **vena lumbar**
+        (**'punción traumática'**, LCR hemático) — retírela y **repita en
+        otro espacio intervertebral**. Si no es posible repetirla, **envíe igualmente la
+        muestra para cultivo y tinción de Gram.**

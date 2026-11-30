@@ -1,0 +1,96 @@
+# translated-from-sha256: 0dc26af6ee5fa694c1e5690b872583bdf68e6a7c3ec1748f0d350083fa64c8f0
+topic:
+  id: "who-imci-1-4-sam-emergency"
+  title: "DAG — tratamiento de urgencia"
+  list_subtitle: "1.4 · rehidratación oral/por SNG · novedades de GASTROSAM · líquidos prudentes en el choque"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · GASTROSAM (NEJM 2025 / Lancet CAH 2026)"
+  tags: ["desnutrición grave", "dag", "resomal", "sro-oms", "deshidratación", "choque", "gastrosam", "hiponatremia", "aiepi", "pediátrico"]
+  aliases:
+  - "Desnutrición grave"
+  - "Desnutrición"
+  - "ReSoMal"
+  category: "medical"
+  page_number: 19
+  blocks:
+  - type: "prose"
+    title: "Todo niño con DAG es prioritario"
+    highlight: true
+    markdown: |
+      - **Todos** los niños con desnutrición grave se marcan en el triaje
+        como **prioridad** — evaluación y tratamiento rápidos.
+      - **Unos pocos** tendrán **signos de urgencia**. Trate la
+        **vía aérea / respiración** o el **coma / convulsiones** según los
+        cuadros de urgencia ([Cuadro 4](topic:who-imci-chart4-airway),
+        [Cuadro 9](topic:who-imci-chart9-diazepam); pp.5–17).
+  - type: "prose"
+    title: "Deshidratación grave sin choque"
+    highlight: true
+    markdown: |
+      La OMS 2013 limita los líquidos IV en la DAG al **choque franco** y
+      rehidrata a todos los demás por boca:
+      - **Rehidrate por vía oral o por sonda nasogástrica (SNG)** con **ReSoMal o SRO-OMS estándar
+        de baja osmolaridad** — vea el Capítulo 7 (p.204).
+      - **La deshidratación es difícil de diagnosticar en la DAG** — los signos (ojos hundidos,
+        pliegue cutáneo lento) se solapan con la propia desnutrición. El algoritmo
+        de AIEPI tiene una **alta tasa de falsos positivos** para la deshidratación
+        grave en este caso, así que **no la sobrediagnostique**.
+  - type: "prose"
+    title: "Actualización de la evidencia — los líquidos IV parecen seguros en la DAG"
+    highlight: true
+    palette:
+      accent: "0xFF1565C0"
+    markdown: |
+      El antiguo temor de que los líquidos IV causen **insuficiencia cardíaca mortal** en la DAG
+      **nunca se basó en la evidencia** y ahora está refutado:
+      - **GASTROSAM** (NEJM 2025) administró **100 ml/kg IV en 3–8 h** con
+        **ningún** caso de edema pulmonar, insuficiencia cardíaca o sobrecarga; la mortalidad
+        no difirió (tendencia a favor de la vía IV).
+      - La rehidratación oral **fracasa** a menudo — el 93% del grupo oral de GASTROSAM
+        necesitó una SNG y el **9% evolucionó a choque**.
+
+      Hasta que la OMS actualice su guía, **la vía oral/SNG sigue siendo la opción por defecto**,
+      pero **la rehidratación IV parece segura** cuando la oral fracasa.
+  - type: "prose"
+    title: "⚠ ReSoMal — vigile la hiponatremia"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **ReSoMal conlleva un mayor riesgo de hiponatremia grave** (convulsiones en un ECA
+      con Na 108). **Las SRO-OMS estándar de baja osmolaridad son una alternativa
+      equivalente y más segura** (GASTROSAM, Lancet CAH 2026; la OMS
+      ya las permite cuando no hay ReSoMal). **Controle el sodio.**
+  - type: "prose"
+    title: "Choque en la DAG"
+    markdown: |
+      - Los **signos aislados de choque pueden aparecer aunque no haya
+        choque**.
+      - **Choque = letargia o disminución de la conciencia MÁS extremidades
+        frías, llenado capilar > 3 s Y pulso rápido y débil.** Un
+        **signo aislado** (p. ej., solo taquicardia) **no** es choque.
+      - En el choque verdadero, dé los líquidos específicos de la DAG para el choque
+        ([Cuadro 8](topic:who-imci-chart8-iv-fluids-sam)).
+  - type: "prose"
+    title: "Por qué el tratamiento del choque en la DAG es distinto"
+    markdown: |
+      - El choque por **deshidratación y el séptico coexisten a menudo** y son difíciles
+        de distinguir clínicamente.
+      - La enseñanza antigua sostenía que los niños con DAG **toleran mal los líquidos**;
+        los ECA recientes muestran **función cardíaca normal y respuesta a
+        los líquidos**. Aun así, **guíe la cantidad por la respuesta del
+        niño** y vigile la sobrecarga.
+      - **Vigile el pulso y la respiración al inicio y cada 5–10 min.**
+      - El **tipo de líquido IV es distinto** en la DAG y la **velocidad es
+        más lenta** (vea el [Cuadro 8](topic:who-imci-chart8-iv-fluids-sam)).
+  - type: "prose"
+    title: "Busque y trate también en todo niño con DAG"
+    markdown: |
+      Evalúe y trate con prontitud — y **prevenga** donde aún no estén presentes:
+      - **Hipoglucemia** ([Cuadro 10](topic:who-imci-chart10-glucose))
+      - **Hipotermia**
+      - **Infección grave**
+      - **Anemia grave**
+      - **Hiponatremia grave** (sobre todo si se usa ReSoMal)
+      - **Problemas oculares que pueden causar ceguera**

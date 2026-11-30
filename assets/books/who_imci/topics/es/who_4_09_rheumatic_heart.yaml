@@ -1,0 +1,92 @@
+# translated-from-sha256: 0a8b1f509862b22804e2b11ca8b6b6c6e9e14b3e87b8f4bd81c1e192fd9b0d7e
+topic:
+  id: "who-imci-4-9-rheumatic-heart"
+  title: "Cardiopatía reumática"
+  list_subtitle: "4.9 · lesión valvular · profilaxis con penicilina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cardiopatía reumática", "fiebre reumática", "válvula", "penicilina", "penicilina benzatínica", "profilaxis secundaria", "endocarditis", "cardíaco", "pediátrico"]
+  aliases:
+  - "CR"
+  - "Cardiopatía reumática"
+  category: "medical"
+  page_number: 122
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      La cardiopatía reumática crónica es una complicación de la **fiebre reumática
+      aguda** que deja una **lesión valvular permanente** — los anticuerpos frente al estreptococo
+      β-hemolítico del grupo A causan una pancarditis con insuficiencia valvular.
+      El riesgo aumenta con los **episodios repetidos** de fiebre reumática, que llevan a
+      estenosis/insuficiencia valvular, dilatación auricular, arritmias y
+      disfunción ventricular. Es una causa importante de **estenosis mitral** en
+      los niños.
+  - type: "prose"
+    title: "Cuándo sospecharla"
+    markdown: |
+      Sospéchela en todo niño con **antecedente de fiebre reumática**
+      que se presente con **insuficiencia cardíaca o un soplo cardíaco**. El diagnóstico importa
+      porque la **profilaxis con penicilina** previene nuevos episodios de fiebre
+      reumática y el empeoramiento de la lesión valvular. La enfermedad leve puede causar solo un soplo en un
+      niño por lo demás sano; la grave refleja la extensión de la lesión cardíaca
+      o una endocarditis infecciosa.
+  - type: "prose"
+    title: "Anamnesis y exploración"
+    markdown: |
+      - **Anamnesis:** dolor torácico; palpitaciones; síntomas de insuficiencia cardíaca
+        (ortopnea, disnea paroxística nocturna, edema); fiebre o ictus
+        (endocarditis de las válvulas lesionadas); disnea de esfuerzo; síncope.
+      - **Exploración:** signos de insuficiencia cardíaca; **cardiomegalia con
+        soplo**; signos de **endocarditis infecciosa** — hemorragias conjuntivales/retinianas,
+        hemiparesia, **nódulos de Osler, manchas de Roth**, esplenomegalia.
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      - **Radiografía de tórax:** cardiomegalia con congestión pulmonar.
+      - **Ecocardiograma** (si lo hay) — confirma el diagnóstico, la extensión
+        de la lesión valvular y la evidencia de endocarditis infecciosa.
+      - **Hemograma completo** y **hemocultivo**.
+  - type: "prose"
+    title: "Manejo"
+    markdown: |
+      - **Ingrese** si hay insuficiencia cardíaca o sospecha de endocarditis
+        bacteriana.
+      - El tratamiento depende del tipo y la extensión de la lesión valvular; **trate la
+        insuficiencia cardíaca** si la hay ([§4.8](topic:who-imci-4-8-heart-failure)).
+      - **Diuréticos y vasodilatadores** para aliviar la congestión pulmonar cuando
+        sea necesario.
+      - En la **endocarditis infecciosa:** **penicilina o ampicilina — o
+        ceftriaxona — más gentamicina IV/IM durante 4–6 semanas**.
+      - **Remita** para una evaluación ecocardiográfica y un plan a largo plazo;
+        la estenosis o insuficiencia valvular grave puede requerir **cirugía**.
+  - type: "prose"
+    title: "Profilaxis secundaria — la clave para evitar la progresión"
+    highlight: true
+    markdown: |
+      La penicilina periódica previene la fiebre reumática recurrente, que es lo que
+      empeora la lesión valvular. Iníciela en **todo** niño con fiebre
+      reumática o CR:
+      - **Penicilina G benzatínica (PGB) 1.2 millones de U IM cada 4 semanas** —
+        **de elección** (use **cada 3 semanas** en entornos de alto riesgo/alta incidencia).
+        Use **600 000 U** si el peso corporal es **< 30 kg**.
+      - **Penicilina V oral 250 mg dos veces al día** — alternativa, pero menos
+        eficaz (depende de la adherencia diaria).
+      - **Alergia a la penicilina:** **sulfadiazina** (0.5 g/día si < 30 kg, 1 g/día
+        si ≥ 30 kg) **o un macrólido** (p. ej., eritromicina).
+  - type: "table"
+    title: "Cuánto tiempo mantener la profilaxis"
+    column_flex: [5, 4]
+    columns: ["Situación", "Duración"]
+    rows:
+    - cells: ["FR **sin** carditis", "**≥ 5 años** o hasta los **21 años de edad** — lo que sea más largo"]
+    - cells: ["FR **con** carditis, **sin** valvulopatía residual", "**≥ 10 años** o hasta los **21 años de edad** — lo que sea más largo"]
+    - cells: ["CR con valvulopatía **persistente**", "**≥ 10 años** o hasta los **40 años de edad** — lo que sea más largo; **de por vida** si la exposición estreptocócica sigue siendo alta o la enfermedad es grave"]
+  - type: "prose"
+    title: "Cribado ecocardiográfico en entornos endémicos"
+    markdown: |
+      En las poblaciones endémicas, el **cribado ecocardiográfico** detecta la
+      **CR latente/subclínica** antes de que aparezcan los síntomas. Iniciar la profilaxis
+      secundaria en los niños con CR latente detectada por ecografía **frena o detiene la
+      progresión** (evidencia de ECA, Uganda 2022) — considere el cribado donde la
+      carga de enfermedad y los recursos lo permitan.

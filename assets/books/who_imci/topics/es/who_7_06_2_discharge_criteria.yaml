@@ -1,0 +1,47 @@
+# translated-from-sha256: f2798c9802d85ac4892ee32b1ad9115faa722bacaa67632543299c4abc5d13fb
+topic:
+  id: "who-imci-7-6-2-discharge-criteria"
+  title: "Alta del tratamiento nutricional"
+  list_subtitle: "7.6.2 · WHZ ≥ −2 Y PB ≥ 125 · sin edema 2 sem"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["criterios de alta", "DAG", "peso para la talla", "PB", "recaída", "pediátrico"]
+  aliases:
+  - "Criterios de alta de la DAG"
+  category: "medical"
+  page_number: 220
+  blocks:
+  - type: "prose"
+    title: "Alta solo cuando se cumplen AMBOS criterios"
+    highlight: true
+    markdown: |
+      La **guía de la OMS de 2023** exige **AMBOS** criterios antropométricos
+      (con independencia de cuál se usó para el ingreso):
+      - **peso para la talla/longitud ≥ −2 puntuaciones z**, **Y**
+      - **perímetro braquial ≥ 125 mm**, **Y**
+      - **ausencia de edema durante al menos 2 semanas**.
+
+      Esto **sustituye** a la antigua regla de uno u otro. **El porcentaje de ganancia de peso
+      NO debe usarse** como criterio de alta.
+  - type: "prose"
+    title: "Por qué ambos — la emaciación residual impulsa la recaída"
+    callout: true
+    markdown: |
+      Dar el alta con un **solo** criterio deja a muchos niños con
+      **emaciación moderada residual**: un análisis agrupado de **21 estudios
+      (15 394 niños)** halló que ~**un tercio** seguía con DAM residual, y
+      el alta con un solo criterio no detectó **> 60%** de los casos de recaída —
+      **2–3 veces más recaídas**. Los puntos de corte actuales son un **mínimo**, no un
+      óptimo (algunos datos sugieren que umbrales aún más altos minimizan la recaída), así que
+      acompañe el alta de una **vigilancia tras el alta**
+      ([§7.6.3](topic:who-imci-7-6-3-followup)).
+  - type: "prose"
+    title: "Alimentación al alta"
+    markdown: |
+      Alimente al niño **al menos 5 veces al día** con alimentos que contengan unas
+      **100 kcal y 2–3 g de proteínas por 100 g**. Aconseje a la madre que:
+      - dé **comidas adecuadas** (cantidad correcta) al menos **5 veces al día**
+      - dé **tentempiés de alto valor energético** entre comidas (leche, plátano, pan,
+        galletas)
+      - **ayude y anime** al niño a terminar cada comida
+      - **le sirva la comida aparte** para poder comprobar lo que toma
+      - **le dé el pecho** tan a menudo como el niño quiera.

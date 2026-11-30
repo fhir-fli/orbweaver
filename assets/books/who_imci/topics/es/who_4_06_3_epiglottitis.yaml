@@ -1,0 +1,48 @@
+# translated-from-sha256: 44c1f57e3739ffda325e2005e119953fd812759b3212057478a6e391d492a5fd
+topic:
+  id: "who-imci-4-6-3-epiglottitis"
+  title: "Epiglotitis"
+  list_subtitle: "4.6.3 · urgencia de la vía aérea · Hib · ceftriaxona"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["epiglotitis", "haemophilus influenzae", "urgencia de la vía aérea", "ceftriaxona", "babeo", "pediátrico"]
+  aliases:
+  - "Epiglotitis"
+  category: "medical"
+  page_number: 107
+  blocks:
+  - type: "prose"
+    title: "Urgencia de la vía aérea"
+    highlight: true
+    callout: true
+    markdown: |
+      Una **urgencia médica que puede causar la muerte** si no se trata con rapidez.
+      Clásicamente causada por **Haemophilus influenzae tipo b (Hib)** — pero
+      donde se usa la **vacuna contra Hib**, la epiglotitis se ha vuelto **rara en
+      los niños**, y los organismos que se ven ahora son con más frecuencia **Streptococcus
+      pneumoniae, estreptococo del grupo A y Staphylococcus aureus** (y Hib
+      todavía en los niños no vacunados). La inflamación y la tumefacción entre la
+      base de la lengua y la epiglotis pueden **obstruir la vía aérea**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **dolor de garganta** con dificultad para hablar
+      - dificultad para respirar
+      - **estridor suave**
+      - fiebre
+      - **babeo** de saliva
+      - dificultad para tragar o incapacidad para beber
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      Dirigido a **aliviar la obstrucción de la vía aérea** y erradicar la
+      infección.
+      - Mantenga al niño **tranquilo**; dé **oxígeno humidificado**, con vigilancia
+        estrecha.
+      - **No explore la garganta** si los signos son típicos — puede
+        precipitar la obstrucción.
+      - **Pida ayuda y asegure la vía aérea de urgencia** (obstrucción brusca e
+        imprevisible). La **intubación electiva** es la mejor opción;
+        si la obstrucción es grave puede ser muy difícil — considere una vía aérea
+        quirúrgica.
+      - **Ceftriaxona IV 80 mg/kg una vez al día durante 5 días** una vez que la vía aérea
+        esté segura.

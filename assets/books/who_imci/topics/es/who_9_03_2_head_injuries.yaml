@@ -1,0 +1,68 @@
+# translated-from-sha256: 341407c007901b7f13f28a73d16ef2d80c56d57ef50bada6234075b4e34dfb46
+topic:
+  id: "who-imci-9-3-2-head-injuries"
+  title: "Traumatismos craneoencefálicos"
+  list_subtitle: "9.3.2 · GCS · PECARN/TC · euvolemia · solución salina hipertónica"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "traumatismo craneoencefálico", "traumatismo", "fractura de cráneo", "pediátrico"]
+  aliases:
+  - "Traumatismo craneoencefálico"
+  category: "medical"
+  page_number: 272
+  blocks:
+  - type: "prose"
+    title: "Prevenga el daño cerebral secundario"
+    highlight: true
+    markdown: |
+      Los traumatismos craneoencefálicos son una causa frecuente de muerte por traumatismo en los niños. El objetivo es
+      **prevenir el daño cerebral secundario** por **hipoxia, hipotensión o
+      hipoglucemia**. Clasifique la gravedad con la **escala de coma de Glasgow**: **leve
+      13–15, moderado 9–12, grave ≤ 8**. Puede haber una **fractura de cráneo**
+      (cerrada, abierta o con hundimiento) o una **lesión cerebral** — un esquema simplificado son
+      las **tres C**: **conmoción** (pérdida temporal de la función),
+      **contusión** (hematoma, afectación durante horas–semanas), **compresión**
+      (edema o un coágulo creciente — hematoma epidural/subdural — puede requerir una
+      operación urgente). Los niños sufren con más frecuencia **edema cerebral agudo**
+      tras un traumatismo grave.
+  - type: "prose"
+    title: "Diagnóstico y pruebas de imagen"
+    markdown: |
+      - Antecedente de traumatismo craneal.
+      - Busque laceraciones, hemorragia, hematomas; palpe en busca de fracturas /
+        deformidad.
+      - **Fractura de la base del cráneo:** equimosis periorbitaria, sangre detrás del
+        tímpano, salida de LCR o sangrado por la nariz o los oídos.
+      - **Donde hay TC**, es la prueba de imagen de elección; use la
+        **regla PECARN** para decidir quién la necesita — haga la prueba si **GCS < 15**, alteración
+        del estado mental, fractura de cráneo palpable/de la base, o (según la edad) hematoma del cuero
+        cabelludo, mecanismo grave, pérdida de conciencia, vómitos, cefalea intensa. Los niños de **muy
+        bajo riesgo** pueden **observarse sin TC** con seguridad.
+      - **Donde no hay TC**, la piedra angular es el **ingreso para observación neurológica
+        seriada** (**GCS**, pupilas y constantes vitales repetidos) y la
+        **remisión inmediata** si el niño empeora. La **radiografía de cráneo** sigue teniendo
+        un papel aquí — puede mostrar una **fractura con hundimiento o abierta** — pero una radiografía
+        normal **no** descarta una lesión intracraneal.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      Valore el ABC y reanime. La mejor forma de conservar la función cerebral es
+      **mantener la vía aérea abierta**, asegurar una respiración adecuada, corregir el choque y
+      **prevenir la hipotensión**. Si el niño no responde al dolor o está
+      inconsciente (**P o U** en la escala AVPU), pida ayuda urgente a un anestesista para
+      proteger la vía aérea. En un niño pequeño, compruebe si hay **hipoglucemia**.
+      - **No dé nada por vía oral;** use una sonda **orogástrica** (no nasogástrica) si
+        puede haber fractura de la base del cráneo.
+      - **Mantenga la euvolemia con líquidos isotónicos — NO restrinja los líquidos.**
+        La hipotensión empeora el pronóstico; el antiguo consejo de "dos tercios del mantenimiento" es
+        perjudicial. Mantenga una presión arterial normal y un sodio/una glucemia normales.
+      - **Hipertensión intracraneal / herniación:** lo esencial — **vía aérea, oxigenación,
+        euvolemia, elevación de la cabeza** — es lo que más importa y no requiere equipo especial.
+        **Donde sea posible**, dé tratamiento hiperosmolar: **solución salina hipertónica (3%)
+        2–5 ml/kg** (de elección) o **manitol** (alternativa, pero con riesgo de
+        hipovolemia). Ventilación controlada breve solo en la herniación aguda;
+        evite la hiperventilación profiláctica sistemática.
+      - **Eleve la cabecera de la cama a 30°** (posición de recuperación si
+        el nivel de conciencia está disminuido).
+      - Diagnostique y trate otras lesiones.
+      - **Valoración urgente** por un cirujano con experiencia en cirugía pediátrica.

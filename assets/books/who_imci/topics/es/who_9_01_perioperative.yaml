@@ -1,0 +1,30 @@
+# translated-from-sha256: 89fe5846969179c6fe40ce961db2b25a80378c09893db806e5b4440f18ed3124
+topic:
+  id: "who-imci-9-1-perioperative"
+  title: "Cuidados antes, durante y después de la cirugía"
+  list_subtitle: "9.1 · preoperatorio · intraoperatorio · posoperatorio"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["cirugía", "perioperatorio", "anestesia", "pediátrico"]
+  aliases:
+  - "Cuidados perioperatorios"
+  category: "medical"
+  page_number: 256
+  blocks:
+  - type: "prose"
+    title: "Una buena cirugía es más que la operación"
+    highlight: true
+    markdown: |
+      Los lactantes y los niños tienen **enfermedades quirúrgicas propias y necesidades
+      perioperatorias especiales**. Una buena atención quirúrgica ni empieza ni termina con el
+      procedimiento — en la mayoría de los casos son **la preparación, la anestesia y
+      los cuidados posoperatorios** los que aseguran un buen resultado. (Orientación detallada:
+      OMS **Surgical care at the district hospital**.)
+  - type: "prose"
+    title: "Tres fases"
+    markdown: |
+      - [Cuidados preoperatorios](topic:who-imci-9-1-1-preoperative) — consentimiento,
+        aptitud médica, ayuno, antibióticos.
+      - [Cuidados intraoperatorios](topic:who-imci-9-1-2-intraoperative) — anestesia,
+        vía aérea (tamaños de TET del Cuadro 28), hipotermia, hipoglucemia, pérdida de sangre.
+      - [Cuidados posoperatorios](topic:who-imci-9-1-3-postoperative) — vigilancia
+        (Cuadro 30), líquidos, dolor, nutrición, complicaciones.

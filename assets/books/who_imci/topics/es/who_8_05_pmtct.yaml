@@ -1,0 +1,26 @@
+# translated-from-sha256: e6742bd014469186d722d8c0dd5c5527c04aee22fd7c29696dc51c57824fc24d
+topic:
+  id: "who-imci-8-5-pmtct"
+  title: "PTMI y alimentación del lactante"
+  list_subtitle: "8.5 · prevención · alimentación del lactante"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "PTMI", "maternoinfantil", "alimentación del lactante", "pediátrico"]
+  aliases:
+  - "Prevención de la transmisión maternoinfantil"
+  - "PTMI"
+  category: "medical"
+  page_number: 247
+  blocks:
+  - type: "prose"
+    title: "Dos temas relacionados"
+    highlight: true
+    markdown: |
+      El VIH puede transmitirse durante el **embarazo, el trabajo de parto, el parto o la
+      lactancia materna**. Con una supresión viral materna mantenida, la TMI baja al
+      **0.1–0.5%**. Esta sección abarca:
+      - [Prevención de la TMI](topic:who-imci-8-5-1-prevention-mtct) — **TAR de por
+        vida para toda embarazada** (la antigua distinción Opción B/B+ está
+        obsoleta), DTG de elección, profilaxis del lactante estratificada por riesgo.
+      - [Alimentación del lactante](topic:who-imci-8-5-2-infant-feeding) — lactancia materna
+        **12–24 meses con TAR** frente a alimentación de sustitución, mediante **toma de
+        decisiones compartida**.

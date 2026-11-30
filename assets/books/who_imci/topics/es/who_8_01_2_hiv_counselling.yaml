@@ -1,0 +1,53 @@
+# translated-from-sha256: 523afdae5f60d1da3796be47722cf71610b6a93c8c46ea78823ab176a22f0213
+topic:
+  id: "who-imci-8-1-2-hiv-counselling"
+  title: "Consejería sobre el VIH"
+  list_subtitle: "8.1.2 · iniciada por el proveedor · consentimiento informado"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "consejería", "consentimiento", "prueba", "pediátrico"]
+  aliases:
+  - "Consejería y prueba del VIH"
+  category: "medical"
+  page_number: 228
+  blocks:
+  - type: "prose"
+    title: "Ofrezca la prueba iniciada por el proveedor"
+    highlight: true
+    markdown: |
+      La **prueba y consejería del VIH iniciadas por el proveedor** deben ofrecerse a
+      **todos los niños** atendidos en los servicios clínicos en las **epidemias generalizadas
+      de VIH** (prevalencia > 1% en las embarazadas). Si no se conoce el estado serológico del niño,
+      aconseje a la familia y ofrezca la prueba diagnóstica.
+  - type: "prose"
+    title: "Trate al niño como parte de la familia"
+    markdown: |
+      La mayoría de los niños se infectan por **transmisión vertical** de la madre,
+      que a menudo (como el padre) puede no conocer su propio estado serológico. El VIH sigue siendo
+      **muy estigmatizante**, y los padres pueden ser reacios a hacerse la prueba.
+
+      En la consejería, trate al niño como **parte de la familia**, teniendo en cuenta las
+      implicaciones psicológicas para el niño, la madre, el padre y los demás miembros.
+      Recalque que, aunque **no tiene cura**, el TAR precoz y los cuidados de soporte
+      pueden mejorar mucho la calidad de vida y la supervivencia.
+  - type: "prose"
+    title: "Consentimiento y confidencialidad"
+    callout: true
+    markdown: |
+      La consejería lleva tiempo y debe hacerla **personal formado** — si no lo hay,
+      busque ayuda en las organizaciones locales de apoyo frente al sida. La prueba del VIH
+      debe ser **voluntaria, sin coacción**, y debe obtenerse el **consentimiento informado**
+      antes de la prueba.
+
+      En la mayoría de los entornos el estándar es ahora la **prueba con exclusión voluntaria (opt-out)** — la prueba se
+      hace **salvo que el paciente/el cuidador la rechace**. Esto aumenta la aceptación
+      de la prueba y preserva el **derecho a negarse**.
+  - type: "prose"
+    title: "Cuándo ofrecer consejería y prueba"
+    markdown: |
+      Ofrezca consejería y prueba a:
+      - **todos los lactantes y niños** en los entornos de epidemia generalizada
+        (prevalencia > 1% en las embarazadas).
+      - **todos los lactantes expuestos al VIH** al nacer o en la primera oportunidad.
+      - **todo lactante o niño** con signos, síntomas o enfermedades que puedan
+        indicar VIH.
+      - **todas las embarazadas y sus parejas** en las epidemias generalizadas.

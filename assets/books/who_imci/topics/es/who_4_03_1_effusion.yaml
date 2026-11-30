@@ -1,0 +1,60 @@
+# translated-from-sha256: 855891d6fd87a924b18a68e9ec96c2ba58390972873829396ab0b96a70c07895
+topic:
+  id: "who-imci-4-3-1-effusion"
+  title: "Derrame pleural y empiema"
+  list_subtitle: "4.3.1 · drenaje + antibióticos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["derrame pleural", "empiema", "drenaje torácico", "fibrinolíticos", "tpa", "vats", "cloxacilina", "respiratorio", "pediátrico"]
+  aliases:
+  - "Empiema"
+  - "Derrame pleural"
+  category: "medical"
+  page_number: 88
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Un niño con neumonía puede presentar un derrame pleural o un empiema.
+      - Tórax **mate a la percusión**, ruidos respiratorios **disminuidos o ausentes** sobre
+        la zona afectada.
+      - Puede oírse un **roce pleural** al principio, antes de que el derrame se haya
+        desarrollado del todo.
+      - La **radiografía de tórax** muestra líquido en uno o ambos lados.
+      - **Empiema** — la fiebre persiste pese a los antibióticos y el líquido pleural
+        es **turbio o francamente purulento**.
+  - type: "prose"
+    title: "Tratamiento — drenaje"
+    markdown: |
+      - **Drene** los derrames pleurales salvo que sean muy pequeños. Si hay líquido en **ambos**
+        lados, drene los dos. Puede ser necesario **repetir el drenaje 2–3 veces**
+        si el líquido reaparece (vea el Anexo A1.5 para las pautas del drenaje torácico).
+      - Analice el líquido donde sea posible: **proteínas y glucosa**, recuento
+        y fórmula celular, tinciones de Gram y de **Ziehl–Neelsen**, y cultivo bacteriano
+        + de **Mycobacterium tuberculosis**.
+      - En el **empiema / líquido tabicado (organizado)**, la práctica actual
+        (IDSA/PIDS 2026) favorece un **tubo torácico de calibre fino (≤ 12 Fr)** más
+        **fibrinolíticos intrapleurales** — p. ej., **tPA (alteplasa)** instilado
+        en el espacio pleural — que rompe los tabiques y limpia el
+        espacio al menos tan bien como un tubo de calibre grueso, con menos dolor.
+      - Si el drenaje más los fibrinolíticos **fracasan**, remita para **VATS**
+        (cirugía torácica videoasistida) para desbridar la pleura — la
+        intervención de segunda línea preferida donde existan servicios quirúrgicos.
+  - type: "prose"
+    title: "Tratamiento — antibióticos"
+    markdown: |
+      - **Ampicilina** — o **cloxacilina / flucloxacilina 50 mg/kg** IM/IV
+        cada 6 h — **+ gentamicina 7.5 mg/kg** IM/IV una vez al día. Cuando el niño
+        mejore (tras ≥ 7 días IV/IM), continúe con **cloxacilina oral** 4 veces al día
+        hasta un ciclo total de **3 semanas**.
+      - **Se prefiere la cloxacilina** si se sospecha una infección estafilocócica
+        (más probable si hay neumatoceles); puede sustituirse por
+        otro fármaco antiestafilocócico (oxacilina, flucloxacilina,
+        dicloxacilina).
+  - type: "prose"
+    title: "Falta de mejoría"
+    markdown: |
+      Si la fiebre y la enfermedad continúan pese a un drenaje y unos
+      antibióticos adecuados, **haga la prueba del VIH** y **evalúe una posible TB** — puede
+      ser necesaria una prueba con **tratamiento antituberculoso**
+      ([§4.7.2](topic:who-imci-4-7-2-tuberculosis)).

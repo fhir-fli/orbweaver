@@ -1,0 +1,56 @@
+# translated-from-sha256: 4218058476a8eff3da06188a62a64317054a1b82641ed4a66f156e3caef2320e
+topic:
+  id: "who-imci-7-7-2-weight-gain"
+  title: "Ganancia de peso durante la rehabilitación"
+  list_subtitle: "7.7.2 · hospitalaria escasa <5 / moderada 5–10 / buena >10"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["ganancia de peso", "DAG", "rehabilitación", "alimentación insuficiente", "pediátrico"]
+  aliases:
+  - "Ganancia de peso en la DAG"
+  category: "medical"
+  page_number: 222
+  blocks:
+  - type: "prose"
+    title: "Estandarice el pesaje"
+    highlight: true
+    markdown: |
+      **Calibre las básculas cada día.** Pese a los niños a la **misma hora
+      cada día** (p. ej., por la mañana) tras quitarles la ropa (pero evite la hipotermia).
+      La ganancia de peso se clasifica (rehabilitación **hospitalaria**):
+      - **escasa: < 5 g/kg al día**
+      - **moderada: 5–10 g/kg al día**
+      - **buena: > 10 g/kg al día**.
+
+      La ganancia de peso **ambulatoria** es normalmente mucho menor — media agrupada ≈
+      **3.0 g/kg/día (2–4)** — así que **no** juzgue la evolución ambulatoria con
+      los umbrales hospitalarios.
+  - type: "prose"
+    title: "Si la ganancia de peso es escasa (< 5 g/kg/día)"
+    markdown: |
+      Determine si ocurre en **todos los niños** (→ se requiere una revisión
+      a fondo del manejo de los casos) o en **niños concretos** (revalórelos como
+      si fueran ingresos nuevos). Aspectos generales que comprobar:
+
+      **Alimentación insuficiente** — compruebe que:
+      - se dan las **tomas nocturnas**
+      - se alcanzan los **objetivos de ingesta de energía y proteínas** (recalcule la ingesta
+        real = ofrecido menos sobrante; ¿el niño vomita/rumia?)
+      - **técnica de alimentación** — ¿tomas frecuentes en cantidad ilimitada?
+      - **calidad de la atención** — ¿personal motivado, amable y paciente?
+      - **preparación de las tomas** — básculas, medida de los ingredientes, mezcla, sabor,
+        almacenamiento higiénico, agitación adecuada
+      - los **alimentos complementarios** tienen suficiente densidad energética
+      - la **composición y la caducidad de las multivitaminas** son adecuadas
+      - la **mezcla de minerales** se prepara y se da correctamente (en las regiones con bocio endémico,
+        compruebe que se **añade yoduro potásico** a la mezcla de electrolitos/minerales
+        (12 mg/2500 ml), o dé **yodo de Lugol 5–10 gotas/día**).
+  - type: "prose"
+    title: "Otras causas de escasa ganancia"
+    markdown: |
+      - **Por la noche:** considere una **hipotermia** por abrigo insuficiente o falta de
+        tomas nocturnas.
+      - **Al empezar la F-100 o el ATLC:** considere una **transición demasiado rápida**
+        de las tomas de inicio a las de recuperación, y un **síndrome de realimentación**
+        (hipofosfatemia — [§7.4.4](topic:who-imci-7-4-4-electrolytes)).
+      - Reconsidere también una **infección no tratada** (incluidas la TB, la IVU, la otitis media,
+        el VIH) y los **problemas psicológicos**.

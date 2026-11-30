@@ -1,0 +1,57 @@
+# translated-from-sha256: 2f49df32cf0221cc2e7c47e0e8f0175152b39a2e873593db92918c689b4e8575
+topic:
+  id: "who-imci-7-4-4-electrolytes"
+  title: "Paso 4 · Desequilibrio electrolítico"
+  list_subtitle: "7.4.4 · K + Mg adicionales · sin diurético · sin sal añadida"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["desequilibrio electrolítico", "DAG", "potasio", "magnesio", "sodio", "fosfato", "hiponatremia", "síndrome de realimentación", "edema", "pediátrico"]
+  aliases:
+  - "Electrolitos en la DAG"
+  category: "medical"
+  page_number: 206
+  blocks:
+  - type: "prose"
+    title: "🛑 NO dé un diurético para el edema"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Todos los niños con DAG tienen **déficit de potasio y magnesio** (puede
+      tardar **≥ 2 semanas** en corregirse). El edema se debe en parte al **déficit de
+      potasio y a la retención de sodio** — hay **exceso de sodio corporal aunque
+      el sodio plasmático esté bajo**. **NO trate el edema con un
+      diurético**, y **no añada sal** — **dar cargas altas de sodio podría
+      matar al niño**.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Potasio adicional 3–4 mmol/kg al día.**
+      - **Magnesio adicional 0.4–0.6 mmol/kg al día.**
+      - Añada el potasio y el magnesio adicionales a la toma **durante la
+        preparación** (no premezclados): añada **20 ml de la solución de electrolitos/minerales
+        a 1 litro de toma**. Como alternativa, use los **sobres premezclados**
+        comerciales formulados para niños desnutridos.
+      - Al rehidratar, use un **líquido bajo en sodio** (ReSoMal o SRO-OMS de osmolaridad
+        reducida — [§7.4.3](topic:who-imci-7-4-3-dehydration)).
+      - **Prepare la comida sin sal añadida.**
+  - type: "prose"
+    title: "Hiponatremia — un riesgo importante de mortalidad"
+    markdown: |
+      La **hiponatremia** es frecuente en la DAG (se encuentra en **~la mitad** de los niños al
+      ingreso en cohortes recientes) y es uno de los **predictores de muerte más
+      potentes**. Refleja un **exceso de sodio corporal total con desplazamiento de agua**, NO una
+      necesidad de sodio — **no dé sodio para corregirla**. Manéjela tratando
+      la enfermedad de base, usando **líquidos de rehidratación bajos en sodio** y
+      **evitando la sobrehidratación** (vea la alerta roja de deshidratación).
+  - type: "prose"
+    title: "Fosfato y síndrome de realimentación"
+    markdown: |
+      La **hipofosfatemia** es frecuente al ingreso y puede empeorar al iniciar
+      la alimentación — un rasgo del **síndrome de realimentación** (desplazamiento intracelular de
+      fosfato, potasio y magnesio). Por eso la realimentación es **gradual**
+      ([§7.4.7](topic:who-imci-7-4-7-initial-refeeding)) y por eso **se suplementan el potasio y
+      el magnesio**. Donde sea posible, **vigile el fosfato** (y el
+      K/Mg) en los primeros días de alimentación; esté atento al síndrome de realimentación,
+      sobre todo al pasar a las tomas de recuperación.

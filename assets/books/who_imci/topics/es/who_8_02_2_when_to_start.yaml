@@ -1,0 +1,55 @@
+# translated-from-sha256: 9699f9ae587f48c7d554c8837715d66dc69be3f67c1e9e39b3ddcfb427f402d5
+topic:
+  id: "who-imci-8-2-2-when-to-start"
+  title: "Cuándo iniciar el TAR"
+  list_subtitle: "8.2.2 · tratar a todos · iniciar en días · con TB"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "TAR", "tratar a todos", "TB", "pediátrico"]
+  aliases:
+  - "Cuándo iniciar el tratamiento antirretroviral"
+  category: "medical"
+  page_number: 235
+  blocks:
+  - type: "prose"
+    title: "Tratar a todos — inícielo en todos"
+    highlight: true
+    markdown: |
+      **Inicie el TAR en todo lactante, niño y adolescente infectado por el VIH** —
+      **con independencia de la edad, el estadio clínico o el recuento de CD4**. Los antiguos umbrales
+      de CD4 (p. ej., CD4 < 500 en los niños mayores) **ya no son criterios
+      de indicación**; los CD4 informan ahora del pronóstico y de la profilaxis de las IO, no de la decisión
+      de tratar.
+      - Donde no haya prueba virológica, en los lactantes **< 18 meses** con
+        **VIH grave presuntivo** diagnosticado clínicamente → inicie el TAR, y confirme la
+        infección lo antes posible.
+  - type: "prose"
+    title: "Inícielo rápido — en cuestión de días"
+    callout: true
+    markdown: |
+      Inicie el TAR **de inmediato o en los días siguientes** al diagnóstico (**inicio
+      rápido**), sobre todo en los **lactantes pequeños**, en los que la enfermedad progresa
+      deprisa. Identifique a un **cuidador** claramente definido que entienda el
+      pronóstico y las exigencias del TAR.
+  - type: "prose"
+    title: "Excepciones — retrase el inicio en ciertas IO"
+    markdown: |
+      Retrase el TAR **2–8 semanas** — tratando primero la infección oportunista —
+      en la:
+      - **meningitis criptocócica**
+      - **meningitis tuberculosa**
+      - enfermedad diseminada por el **complejo Mycobacterium avium (MAC)**.
+
+      Retrasarlo reduce el riesgo de un **SIRI (IRIS)** grave/mortal.
+  - type: "prose"
+    title: "Inicio del TAR con TB activa"
+    callout: true
+    markdown: |
+      Con **TB** confirmada o presuntiva, **el tratamiento de la TB es la prioridad**.
+      Inicie de inmediato el tratamiento antituberculoso, y luego el TAR **en cuanto lo tolere,
+      dentro de las primeras 8 semanas** del tratamiento antituberculoso — **con independencia** de los CD4 y
+      del estadio. Con rifampicina:
+      - **El DTG puede usarse con rifampicina** **duplicando la dosis de DTG**
+        (ajustada al peso; dos veces al día) — ahora el enfoque **preferido** dada
+        la superioridad del DTG.
+      - Las opciones basadas en EFV o LPV/r son alternativas donde no haya DTG
+        (el LPV/r necesita RTV adicional para contrarrestar la rifampicina).

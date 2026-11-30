@@ -1,0 +1,115 @@
+# translated-from-sha256: 195dff4b2793fdd3aa545d65f5390e6bf3d51489275034ca338b1a356ae11601
+topic:
+  id: "who-imci-3-12-1-jaundice"
+  title: "Ictericia neonatal"
+  list_subtitle: "3.12.1 · normal frente a anormal · umbrales de fototerapia"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2022 AAP context, biliary-atresia flag)"
+  tags: ["ictericia", "hiperbilirrubinemia", "fototerapia", "exanguinotransfusión", "atresia biliar", "recién nacido", "pediátrico"]
+  aliases:
+  - "Hiperbilirrubinemia"
+  category: "medical"
+  page_number: 64
+  blocks:
+  - type: "prose"
+    title: "¿Normal o anormal?"
+    highlight: true
+    markdown: |
+      Más del **50% de los recién nacidos normales** y el **80% de los prematuros**
+      tienen algo de ictericia. Puede ser **normal** o **anormal**.
+  - type: "prose"
+    title: "Normal (fisiológica)"
+    markdown: |
+      - Piel y ojos amarillos, pero **ninguno de los signos anormales** de abajo.
+  - type: "prose"
+    title: "Anormal (no fisiológica)"
+    markdown: |
+      - **comienza el primer día de vida**
+      - dura **> 14 días** (a término) o **> 21 días** (prematuro)
+      - **con fiebre**
+      - **ictericia intensa** — palmas y plantas de color amarillo intenso
+
+      La ictericia anormal puede deberse a:
+      - **infección bacteriana grave**
+      - **enfermedad hemolítica** (incompatibilidad de grupo sanguíneo o **déficit de
+        G6PD**)
+      - **sífilis congénita**
+        ([§3.13](topic:who-imci-3-13-1-syphilis)) u otra infección
+        intrauterina
+      - **enfermedad hepática** (hepatitis o atresia biliar — heces pálidas, orina
+        oscura)
+      - **hipotiroidismo**
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      Vigile la ictericia en todos los recién nacidos; confírmela midiendo la **bilirrubina**
+      cuando sea posible en:
+      - los lactantes si la ictericia aparece el **día 1**
+      - los **prematuros (< 35 sem)** si aparece el **día 2**
+      - los lactantes con **palmas y plantas** amarillas a cualquier edad
+
+      Las pruebas dependen del diagnóstico probable: **Hb/hematocrito**; **hemograma** (infección
+      bacteriana grave — neutrófilos altos/bajos, > 20% de cayados — y
+      hemólisis); **grupo sanguíneo del lactante y de la madre + prueba de Coombs**;
+      **serología de sífilis (VDRL)**; **cribado de G6PD, función tiroidea,
+      ecografía hepática**. Donde lo haya, un **bilirrubinómetro transcutáneo
+      (TcB)** es un cribado no invasivo útil (confirme con bilirrubina sérica
+      antes de la fototerapia).
+
+      **Mida siempre la fracción conjugada (directa).** Una bilirrubina
+      conjugada **> 1 mg/dL (17 µmol/L)** a **cualquier edad** es anormal y requiere una
+      **evaluación urgente de atresia biliar** — una **portoenterostomía de Kasai
+      antes de los 60 días** mejora mucho los resultados.
+  - type: "prose"
+    title: "Tratamiento — fototerapia si…"
+    markdown: |
+      - ictericia el **día 1**
+      - **ictericia intensa** que afecta a las palmas y las plantas de los pies
+      - **prematuridad** e ictericia
+      - ictericia por **hemólisis**
+  - type: "table"
+    title: "Umbral de fototerapia — bilirrubina sérica"
+    columns: ["Edad", "Sano ≥ 35 sem", "Prematuro < 35 sem / con riesgo"]
+    column_flex: [2, 3, 3]
+    rows:
+    - cells: ["Día 1", "Cualquier ictericia visible", "Cualquier ictericia visible"]
+    - cells: ["Día 2", "260 µmol/L (15 mg/dl)", "170 µmol/L (10 mg/dl)"]
+    - cells: ["Día ≥ 3", "310 µmol/L (18 mg/dl)", "250 µmol/L (15 mg/dl)"]
+  - type: "table"
+    title: "Umbral de exanguinotransfusión — bilirrubina sérica"
+    columns: ["Edad", "Sano ≥ 35 sem", "Prematuro < 35 sem / con riesgo"]
+    column_flex: [2, 3, 3]
+    rows:
+    - cells: ["Día 1", "260 µmol/L (15 mg/dl)", "220 µmol/L (10 mg/dl)"]
+    - cells: ["Día 2", "425 µmol/L (25 mg/dl)", "260 µmol/L (15 mg/dl)"]
+    - cells: ["Día ≥ 3", "425 µmol/L (25 mg/dl)", "340 µmol/L (20 mg/dl)"]
+  - type: "prose"
+    title: "Sobre los umbrales"
+    markdown: |
+      - **Factores de riesgo:** tamaño pequeño (**< 2.5 kg** o **< 37 sem**),
+        **hemólisis**, **sepsis**.
+      - Fototerapia el día 1 = **cualquier ictericia visible** en cualquier parte del cuerpo.
+      - La **exanguinotransfusión** no se describe en el Libro de Bolsillo — los
+        umbrales se dan por si es posible hacerla, o si el lactante puede
+        trasladarse con rapidez y seguridad a un centro donde pueda hacerse.
+      - Continúe la fototerapia hasta que la bilirrubina esté **por debajo del umbral**, o
+        el lactante esté bien sin ictericia de palmas/plantas. Si la bilirrubina es
+        muy alta y la exanguinotransfusión puede hacerse con seguridad, **considérela**.
+      - Estos umbrales de la OMS son **intencionadamente conservadores** (más bajos que
+        los nomogramas de la AAP de 2022, que **no** se diseñaron para entornos con
+        cribado, seguimiento o calidad de la fototerapia limitados) — adecuados
+        donde el seguimiento es incierto.
+      - A medida que la bilirrubina **se acerca al nivel de exanguinotransfusión**, trátelo como una
+        **escalada de la atención**: intensifique la fototerapia, repita la bilirrubina
+        **cada 2 h**, y organice el traslado. En la **enfermedad hemolítica
+        isoinmune** (Coombs positivo) donde no haya exanguinotransfusión, la **IGIV
+        0.5–1 g/kg** puede ayudar.
+  - type: "prose"
+    title: "Otros tratamientos"
+    markdown: |
+      - **Antibióticos:** si se sospecha infección o sífilis, trate como
+        infección bacteriana grave
+        ([§3.8](topic:who-imci-3-8-bacterial-infection) ·
+        [§3.13](topic:who-imci-3-13-1-syphilis)).
+      - **Antipalúdicos:** si hay fiebre y el lactante procede de una zona palúdica,
+        haga frotis de sangre y dé antipalúdicos si son positivos.
+      - **Fomente la lactancia materna.**

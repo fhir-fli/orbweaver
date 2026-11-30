@@ -1,0 +1,27 @@
+# translated-from-sha256: 45c40b022fb357dd5a6c0742f1a2604592d93ce22ed3e39a3bdbe3fc106a625d
+topic:
+  id: "who-imci-8-7-3-pressure-sores"
+  title: "Úlceras por presión"
+  list_subtitle: "8.7.3 · cambios de postura cada 2 h · limpias y secas · LET"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "úlceras por presión", "paliativo", "pediátrico"]
+  aliases:
+  - "Úlceras por presión"
+  category: "medical"
+  page_number: 252
+  blocks:
+  - type: "prose"
+    title: "Cambie de postura a menudo; mantenga la piel seca"
+    highlight: true
+    markdown: |
+      Enseñe a los cuidadores a **cambiar de postura al niño al menos una vez cada 2 h**. Si aparecen
+      úlceras por presión, **manténgalas limpias y secas**. Para el dolor de la herida use **LET
+      (lidocaína + epinefrina + tetracaína)** — el sustituto sin cocaína del
+      antiguo TAC.
+  - type: "prose"
+    title: "Prevenga y favorezca la cicatrización"
+    markdown: |
+      - Use **superficies de redistribución de la presión** (colchones de espuma) donde
+        las haya.
+      - **Optimice la nutrición** — una ingesta adecuada de proteínas y calorías acelera la cicatrización.
+      - **Valore las heridas** con una herramienta estandarizada si la hay.

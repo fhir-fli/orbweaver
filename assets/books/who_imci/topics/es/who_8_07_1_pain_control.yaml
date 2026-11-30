@@ -1,0 +1,69 @@
+# translated-from-sha256: 609cb3070e07d2a451fa10fa374d808c68202f05cabd1a6a4708e37530563f1f
+topic:
+  id: "who-imci-8-7-1-pain-control"
+  title: "Control del dolor"
+  list_subtitle: "8.7.1 · escalera de dos peldaños · dosis de morfina · sin codeína"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "dolor", "paliativo", "analgesia", "morfina", "pediátrico"]
+  aliases:
+  - "Control del dolor en el VIH"
+  category: "medical"
+  page_number: 250
+  blocks:
+  - type: "prose"
+    title: "Los mismos principios que en otras enfermedades crónicas"
+    highlight: true
+    markdown: |
+      Trate el dolor como en el **cáncer o la drepanocitosis**. Dé los analgésicos:
+      - según la **escalera de dos peldaños** (leve → moderado a grave; la OMS eliminó en 2012 el antiguo
+        peldaño intermedio de "opioide débil / codeína").
+      - **de forma regular ('según el reloj')** — no espere a que reaparezca el dolor intenso.
+      - por la **vía más sencilla y menos dolorosa** (evite la IM).
+      - **ajustando la dosis** en cada niño para asegurar un alivio adecuado.
+  - type: "prose"
+    title: "NO use codeína ni tramadol"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **La codeína y el tramadol están contraindicados en los niños** (FDA 2017; AAP
+      2024). El ~**30%** de las personas no responde (CYP2D6), mientras que los **metabolizadores
+      ultrarrápidos** tienen riesgo de depresión respiratoria mortal. Use en su lugar **paracetamol/
+      ibuprofeno** para el dolor leve y **morfina** para el dolor intenso.
+  - type: "prose"
+    title: "Dolor leve — combine paracetamol + ibuprofeno"
+    markdown: |
+      Combinarlos (a la vez o alternándolos) es más eficaz que cualquiera de ellos solo:
+      - **Paracetamol 10–15 mg/kg cada 4–6 h**, y/o
+      - **Ibuprofeno 5–10 mg/kg cada 6–8 h** (niños > 3 meses). En los niños
+        < 3 meses, use **solo paracetamol**.
+  - type: "prose"
+    title: "Dolor moderado a intenso — morfina"
+    callout: true
+    markdown: |
+      - **Morfina oral 0.15–0.3 mg/kg cada 4 h**, ajustando según sea necesario.
+      - **Morfina IV 0.05–0.1 mg/kg cada 2–4 h**, o en infusión continua.
+      - Si la morfina no alivia, cambie a **fentanilo o hidromorfona**.
+
+      **Nota:** vigile la **depresión respiratoria**. Si aparece tolerancia,
+      aumente la dosis para mantener el alivio.
+  - type: "prose"
+    title: "Medicamentos adyuvantes"
+    markdown: |
+      - **Dolor neuropático:** **gabapentina/pregabalina**, o **amitriptilina
+        0.2–0.5 mg/kg/día** (a menudo más disponible que la carbamazepina, que
+        sigue siendo una opción).
+      - **Espasmo muscular:** **diazepam**.
+      - **Compresión nerviosa por tumefacción:** **corticoides** (p. ej.,
+        dexametasona).
+  - type: "prose"
+    title: "Anestésicos locales para las lesiones dolorosas"
+    markdown: |
+      - **Lidocaína:** aplíquela (con guantes) en una gasa sobre las úlceras bucales dolorosas
+        antes de las tomas; actúa en 2–5 min.
+      - **LET (lidocaína al 4% + epinefrina al 0.1% + tetracaína al 0.5%):** aplíquelo en una
+        gasa sobre las heridas abiertas; útil durante la sutura (~20 min para el efecto
+        completo). **El LET sustituye al antiguo TAC** (que contenía cocaína) —
+        igual de eficaz, más barato y sin la toxicidad de la cocaína.

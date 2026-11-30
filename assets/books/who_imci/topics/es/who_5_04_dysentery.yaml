@@ -1,0 +1,120 @@
+# translated-from-sha256: f67fca39c48be7d900f26c3180ccc73807f7cc5460a270fbde03fbfeb13d971c
+topic:
+  id: "who-imci-5-4-dysentery"
+  title: "Disentería"
+  list_subtitle: "5.4 · diarrea con sangre · Shigella · ciprofloxacino"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["disentería", "shigella", "diarrea con sangre", "ciprofloxacino", "azitromicina", "ceftriaxona", "amebiasis", "megacolon tóxico", "SHU", "XDR", "pediátrico"]
+  aliases:
+  - "Diarrea con sangre"
+  - "Shigelosis"
+  category: "medical"
+  page_number: 143
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      La **disentería** es la diarrea con **deposiciones blandas frecuentes mezcladas con
+      sangre** (no solo unas pocas estrías en la superficie). La mayoría de los episodios se deben a
+      **Shigella**, y casi todos necesitan **tratamiento antibiótico**. La shigelosis
+      puede causar complicaciones potencialmente mortales — **perforación intestinal,
+      megacolon tóxico y síndrome hemolítico urémico (SHU)**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Deposiciones blandas frecuentes con **sangre roja visible**. Otros hallazgos pueden
+      incluir: **dolor abdominal**, fiebre, convulsiones, letargia, **deshidratación**
+      (evalúela como en el [§5.2](topic:who-imci-5-2-acute)) y **prolapso rectal**.
+  - type: "prose"
+    title: "Tratamiento — antibióticos"
+    markdown: |
+      La mayoría de los niños pueden tratarse **en casa**. **Ingrese** si: es un lactante pequeño
+      **< 2 meses**; está gravemente enfermo (letárgico, distensión y dolor
+      abdominal, convulsiones); o tiene otra enfermedad que requiere atención hospitalaria.
+      - Dé un antibiótico al que sean sensibles las **Shigella** locales —
+        **el tratamiento guiado por la sensibilidad importa** a medida que aumenta la resistencia. Dos
+        opciones orales de primera línea equivalentes:
+        - **Ciprofloxacino 15 mg/kg dos veces al día durante 3 días**, **o**
+        - **Azitromicina 12 mg/kg el día 1, luego 6 mg/kg los días 2–5**.
+
+        Elija según la **sensibilidad local**; evite el ciprofloxacino donde se
+        conozca o sea probable la resistencia a las fluoroquinolonas.
+      - **Niños gravemente enfermos, lactantes pequeños o segunda línea:** **ceftriaxona
+        IV o IM 50–80 mg/kg/día durante 3 días** (se prefiere la ceftriaxona empírica
+        en los **lactantes** con diarrea con sangre).
+      - Dé **zinc** como en los niños con diarrea acuosa.
+  - type: "prose"
+    title: "Cuidado con la resistencia a los antibióticos"
+    callout: true
+    markdown: |
+      Hay **resistencia generalizada de Shigella** a la **ampicilina,
+      el cotrimoxazol, el cloranfenicol, el ácido nalidíxico, la tetraciclina,
+      la gentamicina y las cefalosporinas de 1.ª y 2.ª generación** — **ya no
+      son eficaces**. **Está surgiendo resistencia al ciprofloxacino** y
+      **la resistencia a la azitromicina va en aumento**. Ha aparecido **Shigella extensamente
+      resistente (XDR)** — resistente a azitromicina, ciprofloxacino, ceftriaxona,
+      cotrimoxazol y ampicilina. Por eso la **vigilancia local de la
+      sensibilidad** debe guiar el tratamiento siempre que sea posible.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Revalore a los **2 días**; busque mejoría (sin fiebre, menos deposiciones
+      con menos sangre, mejor apetito). **Si no mejora a los 2 días:**
+      - busque **otras enfermedades** (Capítulo 2)
+      - **suspenda** el primer antibiótico y dé uno de **segunda línea** que se sepa
+        eficaz frente a las Shigella locales (Anexo 2).
+
+      Si se han dado **dos** antibióticos habitualmente eficaces durante 2 días cada uno
+      sin mejoría, busque otras enfermedades; si es posible una **amebiasis**,
+      dé **metronidazol 10 mg/kg tres veces al día durante 5 días**.
+      Ingrese si hay cualquier indicación de atención hospitalaria.
+  - type: "prose"
+    title: "Lactantes y niños pequeños"
+    markdown: |
+      Considere causas **quirúrgicas** de sangre en las heces (p. ej.,
+      invaginación intestinal; §9.4) y remita al cirujano si procede. La disentería
+      es **poco habitual en los recién nacidos y lactantes pequeños** — considere una **sepsis
+      bacteriana potencialmente mortal**: ante la sospecha de sepsis dé **ceftriaxona IM o IV
+      100 mg/kg una vez al día durante 5 días**.
+  - type: "prose"
+    title: "Niños con desnutrición grave"
+    markdown: |
+      Vea el Capítulo 7 para el manejo general. Trate primero la **Shigella**, y
+      la **amebiasis** por criterios clínicos si no es posible el examen de laboratorio. Si
+      es posible la microscopía de heces frescas, busque **trofozoítos de Entamoeba histolytica
+      con hematíes en su interior** (trate si los hay) y **Giardia lamblia**
+      (trate si la hay).
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      Los cuidados de soporte son la **prevención/corrección de la deshidratación** y la
+      **alimentación continuada**. **Nunca dé fármacos** para el alivio sintomático del
+      dolor abdominal o rectal, ni para reducir la frecuencia de las deposiciones — pueden
+      **empeorar** la enfermedad.
+      - **Deshidratación:** evalúela y dé líquidos según el **Plan A, B o C**, según
+        corresponda.
+      - **Alimentación:** la disentería perjudica mucho la nutrición — **continúe la
+        lactancia materna** todo el tiempo, con más frecuencia de lo habitual; los niños
+        **≥ 6 meses** deben tomar sus alimentos normales, dejando que el niño elija
+        sus alimentos preferidos. La vuelta del apetito es un signo importante de
+        mejoría.
+  - type: "prose"
+    title: "Complicaciones"
+    callout: true
+    markdown: |
+      - **Deshidratación** — la más frecuente; manéjela con el Plan A/B/C.
+      - **Depleción de potasio** — prevéngala con SRO o alimentos ricos en potasio
+        (plátanos, agua de coco, verduras de hoja verde oscuro).
+      - **Fiebre alta (≥ 39 °C)** — paracetamol; considere una infección bacteriana
+        grave.
+      - **Prolapso rectal** — reintrodúzcalo con suavidad con una mano enguantada o un paño húmedo;
+        o aplique compresas de sulfato de magnesio saturado para reducir el edema.
+      - **Convulsiones** — habitualmente únicas; si son prolongadas/repetidas dé diazepam
+        ([Cuadro 9](topic:who-imci-chart9-diazepam)); descarte siempre una
+        hipoglucemia.
+      - **Síndrome hemolítico urémico (SHU)** — sospéchelo ante hematomas fáciles,
+        palidez, alteración de la conciencia, diuresis escasa o nula.
+      - **Megacolon tóxico** — fiebre, distensión/dolor abdominal, ausencia de
+        ruidos intestinales, taquicardia, deshidratación; dé líquidos IV, coloque una
+        SNG, inicie los antibióticos.

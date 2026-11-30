@@ -1,0 +1,105 @@
+# translated-from-sha256: b71e8be48f473c031f1248b04dfc00aa6b824a68dd1f4579eff9b5ff0bf6e361
+topic:
+  id: "who-imci-9-1-3-postoperative"
+  title: "Cuidados posoperatorios"
+  list_subtitle: "9.1.3 · vigilancia · líquidos isotónicos · analgesia multimodal"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "posoperatorio", "líquidos", "dolor", "vigilancia", "pediátrico"]
+  aliases:
+  - "Cuidados posoperatorios"
+  category: "medical"
+  page_number: 260
+  blocks:
+  - type: "prose"
+    title: "Inmediatamente después de la cirugía"
+    highlight: true
+    markdown: |
+      Comunique el resultado a la familia. Recupere al niño de la anestesia de forma segura
+      en una sala/zona de recuperación vigilada:
+      - **vigile** la vía aérea, la respiración y la circulación.
+      - controle las **constantes vitales** — temperatura, pulso (Cuadro 30), frecuencia
+        respiratoria, PA (manguito del tamaño correcto); con más frecuencia si un valor pasa de normal
+        a anormal.
+      - vigile la **saturación de oxígeno** (objetivo **≥ 95%**; > 94% aceptable en
+        entornos con recursos limitados) tras una anestesia general; dé oxígeno si
+        es necesario.
+      - observe de cerca hasta que haya pasado el efecto de la anestesia.
+  - type: "table"
+    title: "Cuadro 30 · Pulso y PA normales en los niños"
+    columns: ["Edad (años)", "Pulso (intervalo)", "PA sistólica (mmHg)"]
+    column_flex: [3, 4, 4]
+    rows:
+    - cells: ["0–1", "100–160", "> 60"]
+    - cells: ["1–3", "90–150", "> 70"]
+    - cells: ["3–6", "80–140", "> 75"]
+  - type: "prose"
+    title: "Nota sobre el pulso / los pulsos"
+    markdown: |
+      La frecuencia del pulso normal es un **10% más lenta en los niños dormidos**. En los lactantes y
+      los niños, la **presencia o ausencia de un pulso central fuerte** es una guía
+      más útil del choque que una medición de la PA.
+  - type: "prose"
+    title: "Manejo de los líquidos"
+    markdown: |
+      En el posoperatorio los niños suelen necesitar **más que los líquidos de mantenimiento**. Tras
+      las operaciones abdominales, típicamente el **150% del basal**, más si hay peritonitis.
+      Use **líquidos isotónicos** con **glucosa (1–2.5%)** y **KCl** añadidos —
+      **cristaloide isotónico balanceado + glucosa** (o Ringer lactato / solución salina
+      normal + glucosa al 5%). **NO use líquidos hipotónicos (p. ej., solución salina al medio
+      normal)** como mantenimiento — causan una **hiponatremia** peligrosa (AAP
+      2018). El Ringer/la solución salina normal solos carecen de glucosa (riesgo de hipoglucemia);
+      los grandes volúmenes de **glucosa al 5% sola** carecen de sodio (riesgo de hiponatremia / edema
+      cerebral).
+
+      Registre los ingresos/las pérdidas (IV, drenaje nasogástrico, vómitos, drenaje urinario) cada
+      **4–6 h**. La **diuresis** es el indicador más sensible: **lactantes
+      1–2 ml/kg/h; niños 1 ml/kg/h**. Si se sospecha retención (vejiga
+      palpable o incapacidad para orinar), coloque una **sonda urinaria**.
+  - type: "prose"
+    title: "Control del dolor — multimodal, ahorrador de opioides"
+    callout: true
+    markdown: |
+      Combine fármacos para ahorrar opioides:
+      - **Paracetamol 10–15 mg/kg cada 4–6 h** (por vía oral/rectal — puede darse antes de
+        la cirugía), **más**
+      - un **AINE** — **ibuprofeno 10 mg/kg cada 6–8 h**, o **ketorolaco
+        0.5 mg/kg IV** — un componente clave para ahorrar opioides.
+      - **Dolor intenso:** opioide IV (las inyecciones IM son dolorosas) — **sulfato de
+        morfina 0.05–0.1 mg/kg IV cada 2–4 h** (o en infusión continua).
+      - Use la **anestesia regional / los bloqueos nerviosos** donde los haya.
+  - type: "prose"
+    title: "Nutrición y movilización"
+    markdown: |
+      Alimente a los niños **lo antes posible** tras la cirugía; dé una
+      **dieta hipercalórica con suplementos de proteínas y vitaminas**; alimentación por SNG si la ingesta
+      oral es escasa; vigile el peso. Fomente la **movilización precoz** (respiraciones
+      profundas/tos, ejercicio, movilización pasiva de las articulaciones, ayudas para caminar),
+      prevenga las **úlceras por presión** (cambios de postura frecuentes, mantenga la orina/las heces lejos de la piel).
+  - type: "table"
+    title: "Cuadro 29 · Volumen sanguíneo según la edad"
+    columns: ["Grupo", "ml/kg de peso corporal"]
+    column_flex: [5, 5]
+    rows:
+    - cells: ["Recién nacido", "85–90"]
+    - cells: ["Niños", "80"]
+    - cells: ["Adultos", "70"]
+  - type: "prose"
+    title: "Problemas posoperatorios frecuentes"
+    markdown: |
+      - **Taquicardia** (Cuadro 30) — dolor, hipovolemia, anemia, fiebre,
+        hipoglucemia o infección. Explore; revise los cuidados preoperatorios e intraoperatorios;
+        responda con analgesia, bolos de líquidos, oxígeno, transfusión.
+        **Bradicardia = hipoxia mientras no se demuestre lo contrario.**
+      - **Fiebre** — lesión tisular, infección de la herida, neumonía, absceso, IVU
+        (sonda), flebitis (vía IV), malaria. Vea el cuidado de las heridas
+        ([§9.3.6](topic:who-imci-9-3-6-wound-care)).
+      - **Diuresis baja** — hipovolemia, retención o insuficiencia renal (normalmente
+        por una reposición insuficiente). Dé solución salina normal 10–20 ml/kg y repítala una vez
+        (máx. 40 ml/kg; vigile la sobrecarga); sonde si hay retención.
+      - **Hipoglucemia** — use infusiones de glucosa durante la anestesia; mida la glucemia
+        con regularidad (los signos pueden quedar enmascarados por la anestesia).
+      - **Pérdida de sangre** — mida la pérdida. La transfusión se guía mejor por la
+        **hemoglobina** (un umbral de **~7 g/dl** en el niño estable; más alto si hay
+        hemorragia activa o inestabilidad); la regla del **10% del volumen sanguíneo**
+        (Cuadro 29) sigue siendo una **guía útil a pie de cama** donde no hay Hb
+        rápida. Tenga sangre preparada si se prevé una pérdida.

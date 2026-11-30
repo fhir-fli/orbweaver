@@ -1,0 +1,71 @@
+# translated-from-sha256: b1ed98da8298423076f33ac5b5f1110433d17a3ee9d13cd54c1ea71c63ce1492
+topic:
+  id: "who-imci-4-6-2-diphtheria"
+  title: "Difteria"
+  list_subtitle: "4.6.2 · membrana grisácea · antitoxina · penicilina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["difteria", "antitoxina", "penicilina procaína", "eritromicina", "cuello de toro", "miocarditis", "vía aérea", "pediátrico"]
+  aliases:
+  - "Difteria"
+  category: "medical"
+  page_number: 105
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una **infección bacteriana prevenible mediante vacunación**. La infección de la
+      vía aérea alta/nasofaringe produce una **membrana grisácea** que, en la
+      laringe o la tráquea, causa estridor y obstrucción. La afectación nasal
+      produce una **secreción sanguinolenta**. La toxina diftérica causa **parálisis
+      muscular y miocarditis** — las causas de muerte.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Examine con cuidado la nariz y la garganta en busca de una **membrana grisácea y adherente**
+      — se necesita **mucho cuidado**, ya que la exploración puede precipitar una obstrucción
+      completa de la vía aérea. La difteria faríngea puede mostrar un **cuello
+      claramente tumefacto («cuello de toro»)** por adenopatías cervicales.
+  - type: "prose"
+    title: "Tratamiento — antitoxina y antibióticos"
+    markdown: |
+      - **Antitoxina diftérica (DAT) — adminístrela lo antes posible**, sin
+        esperar al cultivo; cada hora de retraso aumenta la mortalidad. Dosifíquela según
+        la **localización y la gravedad de la enfermedad** (la toxina ya fijada a los tejidos
+        no puede neutralizarse, así que la enfermedad más extensa/tardía necesita más):
+        - enfermedad **nasal o amigdalar**: **20 000–40 000 U**
+        - enfermedad **nasofaríngea**: **40 000–60 000 U**
+        - **enfermedad extensa (≥ 3 días) o «cuello de toro»**: **80 000–120 000 U**
+
+        Adminístrela IM o (en la enfermedad grave) IV. Hay un pequeño riesgo de reacción
+        alérgica grave al suero equino, así que haga primero una **prueba intradérmica/de
+        sensibilidad** y tenga preparado el tratamiento de la anafilaxia
+        ([§4.6.4](topic:who-imci-4-6-4-anaphylaxis)).
+      - **Antibiótico** (para detener la producción de toxina y la transmisión):
+        **bencilpenicilina procaína 50 mg/kg** (máx. 1.2 g) **IM una vez al día**,
+        **o eritromicina 40–50 mg/kg/día** (máx. 2 g/día) en 4 dosis divididas,
+        durante **14 días** — no administre la penicilina procaína IV. Los antibióticos
+        **no** sustituyen a la antitoxina.
+  - type: "prose"
+    title: "Vía aérea, oxígeno y cuidados de soporte"
+    markdown: |
+      - **Evite el oxígeno salvo que haya una obstrucción inminente de la vía aérea** (un
+        catéter nasal/nasofaríngeo puede alterar al niño y precipitar la
+        obstrucción).
+      - **Traqueostomía** (solo por personal con experiencia) ante signos de obstrucción
+        completa inminente (tiraje grave, inquietud). La intubación orotraqueal
+        es una alternativa, pero puede desprender la membrana.
+      - Paracetamol para la fiebre que causa malestar; si tiene dificultad para tragar, coloque una
+        **sonda nasogástrica** (por un clínico con experiencia). Evite las exploraciones
+        frecuentes y molestar al niño innecesariamente. Valoración de enfermería
+        cada 3 h, del médico dos veces al día.
+  - type: "prose"
+    title: "Complicaciones y medidas de salud pública"
+    markdown: |
+      - La **miocarditis y la parálisis** pueden aparecer **2–7 semanas** tras el inicio —
+        pulso débil e irregular e insuficiencia cardíaca; consulte los textos de referencia.
+      - **Aísle** al niño; que lo atienda solo personal **con la vacunación completa**.
+      - Contactos domésticos **vacunados** → una **dosis de refuerzo de toxoide** diftérico.
+      - Contactos **no vacunados** → **una dosis de penicilina benzatínica**
+        (600 000 U si ≤ 5 años; 1 200 000 U si > 5 años), toxoide diftérico, y
+        controles diarios durante 5 días en busca de signos de difteria.

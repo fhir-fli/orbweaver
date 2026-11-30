@@ -1,0 +1,38 @@
+# translated-from-sha256: 23c51d4eda108b2790ab0b002b937eea4402c7f4d4e436b308e5f58ebb8544de
+topic:
+  id: "who-imci-8-3-3-nutrition"
+  title: "Nutrición"
+  list_subtitle: "8.3.3 · LM 12–24 meses con TAR · objetivos energéticos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "nutrición", "lactancia materna", "desnutrición", "pediátrico"]
+  aliases:
+  - "Nutrición en el VIH"
+  category: "medical"
+  page_number: 243
+  blocks:
+  - type: "prose"
+    title: "Alimente bien desde el principio"
+    highlight: true
+    markdown: |
+      A las madres de lactantes que se sabe que están infectados por el VIH se les **anima encarecidamente a
+      dar lactancia materna exclusiva durante 6 meses**, y luego continuar con alimentos
+      complementarios. Desde **2016**, la OMS recomienda la lactancia materna durante **12–24 meses (o
+      más)** cuando la madre está **con TAR y supresión viral mantenida**.
+      En los entornos de ingresos altos el enfoque es la **toma de decisiones compartida** (vea el
+      [§8.5.2](topic:who-imci-8-5-2-infant-feeding)). Los niños mayores deben seguir una
+      **dieta variada y rica en energía**.
+  - type: "prose"
+    title: "Valore la nutrición de forma sistemática"
+    markdown: |
+      Valore el estado nutricional (peso y talla) en cada visita programada.
+      Aumente la ingesta energética en:
+      - un **~10%** en los niños infectados por el VIH **asintomáticos**.
+      - un **20–30%** en los niños **sintomáticos** o con pérdida de peso.
+  - type: "prose"
+    title: "VIH con desnutrición aguda grave"
+    markdown: |
+      Maneje a los niños infectados por el VIH con **desnutrición aguda grave** con el
+      **mismo** protocolo y los **mismos objetivos calóricos** que a los niños no infectados
+      ([Capítulo 7](topic:who-imci-7-1-sam)) — no hay un aumento energético del 50–100%
+      específico del VIH. Esté atento a las mayores tasas de fracaso terapéutico y de infecciones
+      concomitantes.

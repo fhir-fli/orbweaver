@@ -1,0 +1,21 @@
+# translated-from-sha256: c44194e13328765604b3e3970dc2062a3766401caa34b3036b783d1266b07064
+topic:
+  id: "who-imci-3-12-other-problems"
+  title: "Otros problemas neonatales frecuentes"
+  list_subtitle: "3.12 · ictericia · conjuntivitis · malformaciones"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["recién nacido", "ictericia", "conjuntivitis", "malformaciones congénitas", "pediátrico"]
+  aliases:
+  - "Otros problemas neonatales"
+  category: "medical"
+  page_number: 64
+  blocks:
+  - type: "prose"
+    title: "Otros problemas frecuentes"
+    highlight: true
+    markdown: |
+      Otros problemas frecuentes del recién nacido y el lactante pequeño:
+      - **Ictericia** ([§3.12.1](topic:who-imci-3-12-1-jaundice))
+      - **Conjuntivitis** ([§3.12.2](topic:who-imci-3-12-2-conjunctivitis))
+      - **Malformaciones congénitas**
+        ([§3.12.3](topic:who-imci-3-12-3-malformations))

@@ -2,9 +2,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:orbweaver/screens/credits_screen.dart';
 
 /// The Spanish credits translate the prose only. Everything that identifies
-/// a work, a person or a licence must match the English exactly, and the WHO
-/// entry stays English: WHO licence 202610340 (WHO-LICENCE.md) says
-/// "Translating: No", and its clause 3 disclaimer is required as granted.
+/// a work, a person or a licence must match the English exactly. The WHO entry
+/// keeps WHO's required wording verbatim in English (licence 202610340 clause 3,
+/// and the AI-translation notice of licence 202611859, WHO-LICENCE.md), followed
+/// by a Spanish rendering for readers of the Spanish.
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -29,8 +30,17 @@ void main() {
       final whoEs = es.sources.firstWhere(
         (s) => s.by == 'World Health Organization',
       );
-      expect(whoEs.note, whoEn.note);
+      expect(whoEs.note, startsWith(whoEn.note));
       expect(whoEs.note, contains('202610340'));
+      expect(whoEn.note, contains('202611859'));
+      expect(
+        whoEn.note,
+        contains(
+          'This translation was prepared with the assistance of artificial '
+          'intelligence.',
+        ),
+      );
+      expect(whoEs.note, contains('(En español:'));
 
       expect(es.images.length, en.images.length);
       for (var i = 0; i < en.images.length; i++) {

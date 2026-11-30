@@ -1,0 +1,42 @@
+# translated-from-sha256: 94117ad332b1e1fac43556baedd4df901fe93ff0a2ca1b5ac369c0431d6d6200
+topic:
+  id: "who-imci-9-2-6-talipes"
+  title: "Pie equinovaro (pie zambo)"
+  list_subtitle: "9.2.6 · método de Ponseti · yeso → tenotomía → férula"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "pie equinovaro", "pie zambo", "Ponseti", "ortopédico", "pediátrico"]
+  aliases:
+  - "Pie zambo"
+  - "Pie equinovaro"
+  - "Método de Ponseti"
+  category: "medical"
+  page_number: 268
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      El pie no puede colocarse en la posición normal. La forma más frecuente tiene
+      **tres deformidades**: **flexión plantar** del pie, **inversión**
+      (giro hacia dentro del talón), y **aducción del antepié**.
+  - type: "prose"
+    title: "Método de Ponseti — el patrón oro"
+    callout: true
+    markdown: |
+      El **método de Ponseti** es el **estándar universal** en todo el mundo, incluidos los
+      entornos con recursos limitados, y es eficaz incluso en el pie zambo **grave y
+      sindrómico**. Tres fases:
+      - **1 · Yesos seriados** — **yesos por encima de la rodilla** semanales con manipulación
+        suave alrededor de la cabeza del astrágalo; típicamente **5–8 yesos**. Empiece en las
+        **primeras 1–3 semanas** de vida.
+      - **2 · Tenotomía percutánea del Aquiles** — necesaria en el **~90%** para corregir
+        el equino residual; se hace con **anestesia local**, y luego un último yeso durante
+        **3 semanas**.
+      - **3 · Férula de abducción del pie** — la fase **más crítica**: **23 h/día
+        durante 3 meses**, y luego por la noche/en la siesta (12–14 h/día) hasta los **4–5 años**.
+        **La falta de adherencia a la férula es la principal causa de recaída.**
+  - type: "prose"
+    title: "Ahora rara vez se necesita cirugía"
+    markdown: |
+      Las **liberaciones quirúrgicas extensas se han abandonado en gran medida** (malos resultados
+      a largo plazo). Reserve la cirugía para los pocos pies en que fracasa el método de Ponseti.

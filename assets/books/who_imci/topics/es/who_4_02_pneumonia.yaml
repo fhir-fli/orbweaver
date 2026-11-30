@@ -1,0 +1,41 @@
+# translated-from-sha256: 0abf050ce2d3ece4d7aaeaf5115d645cc0a0a2bea48d6a17309a3e1f68eb5d9e
+topic:
+  id: "who-imci-4-2-pneumonia"
+  title: "Neumonía"
+  list_subtitle: "4.2 · clasifique la gravedad (Cuadro 7)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["neumonía", "clasificación de la gravedad", "respiración rápida", "antibióticos", "respiratorio", "pediátrico"]
+  aliases:
+  - "Clasificación de la neumonía"
+  category: "medical"
+  page_number: 80
+  blocks:
+  - type: "prose"
+    title: "Clasifique, luego trate"
+    highlight: true
+    markdown: |
+      La neumonía la causan **virus o bacterias** — la causa concreta
+      habitualmente no puede deducirse de los datos clínicos ni de la radiografía. Clasifíquela como
+      **grave** o **no grave** según criterios clínicos; la clasificación
+      determina el manejo. **La mayoría** de los casos necesitan un antibiótico. La neumonía
+      **grave** necesita además atención hospitalaria y soporte como el **oxígeno**.
+  - type: "table"
+    title: "Cuadro 7 · Clasificación de la gravedad de la neumonía"
+    column_flex: [4, 2, 4]
+    columns: ["Signo", "Clasificación", "Tratamiento"]
+    rows:
+    - cells: ["Tos/dificultad respiratoria **con** SpO₂ < 90% o cianosis central, **o** dificultad respiratoria grave (quejido, tiraje muy intenso), **o** un signo general de peligro (no puede alimentarse/beber, letargia, convulsiones)", "**Neumonía grave**", "**Ingrese.** Oxígeno si SpO₂ < 90%; maneje la vía aérea; antibiótico recomendado; trate la fiebre alta."]
+    - cells: ["**Respiración rápida** (≥ 50/min a los 2–11 meses; ≥ 40/min a los 1–5 años) **o** tiraje subcostal, sin ningún signo de gravedad", "**Neumonía**", "**Cuidados en casa.** Antibiótico oral adecuado; aconseje volver si empeora; seguimiento a los 3 días."]
+    - cells: ["Sin signos de neumonía ni de neumonía grave", "**No es neumonía: tos o resfriado** ([§4.4](topic:who-imci-4-4-cough-cold))", "**Cuidados en casa.** Alivie la garganta, remedio seguro para la tos; aconseje volver; seguimiento a los 5 días si no mejora; si la tos dura > 14 días → [tos crónica §4.7](topic:who-imci-4-7-chronic-cough)."]
+  - type: "prose"
+    title: "La clasificación en dos niveles (revisión de 2014)"
+    callout: true
+    markdown: |
+      El esquema antiguo de tres niveles (neumonía / neumonía grave / neumonía muy
+      grave) fue simplificado por la OMS en **2014** a los **dos niveles** que se muestran
+      arriba. El cambio clave: el **tiraje subcostal por sí solo** — sin hipoxemia
+      (SpO₂ < 90%), cianosis central ni un signo general de peligro — se
+      clasifica ahora como **neumonía no grave** y se trata en casa con **amoxicilina
+      oral**, no con ingreso y antibióticos inyectables. Solo la hipoxemia,
+      la cianosis central, el quejido/tiraje muy intenso o un signo de peligro la convierten en
+      **neumonía grave** ([§4.2.1](topic:who-imci-4-2-1-severe-pneumonia)).

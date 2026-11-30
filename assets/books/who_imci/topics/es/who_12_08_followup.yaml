@@ -1,0 +1,55 @@
+# translated-from-sha256: ef02d26a5eda45b42f78072f599fcbdb822c5fe3c8acbbacc4771cec0fe6fa3b
+topic:
+  id: "who-imci-12-8-followup"
+  title: "Atención de seguimiento"
+  list_subtitle: "12.8 · cuándo volver · signos de urgencia"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["alta", "seguimiento", "cuándo volver", "signos de peligro", "pediátrico"]
+  aliases:
+  - "Atención de seguimiento"
+  - "Cuándo volver"
+  category: "medical"
+  page_number: 327
+  blocks:
+  - type: "prose"
+    title: "Aconseje cuándo regresar"
+    highlight: true
+    markdown: |
+      Aconseje a toda madre que se lleva a su hijo a casa cuándo acudir a un profesional de salud para
+      el seguimiento. Un niño puede necesitar volver al hospital:
+      - para una **visita de control en un número de días determinado** (p. ej., para comprobar
+        la evolución o la respuesta a un antibiótico),
+      - si hay **signos de que la enfermedad o la lesión empeora** (p. ej., traumatismo craneal),
+      - para la **próxima vacuna** del niño.
+
+      Es especialmente importante enseñar a la madre los signos que indican que debe
+      **volver de inmediato**.
+  - type: "prose"
+    title: "Seguimiento de la alimentación y la nutrición"
+    markdown: |
+      - **Problema de alimentación** con cambios recomendados — control a los **5 días** para
+        ver si la madre hizo los cambios.
+      - **Anemia** — control a los **14 días** para **revalorar y continuar el hierro
+        oral durante el ciclo completo de 3 meses** (no una sola dosis de refuerzo).
+      - **Peso muy bajo** — control adicional a los **30 días** (pese al niño,
+        revalore la alimentación, dé más consejería nutricional).
+  - type: "prose"
+    title: "Vuelva DE INMEDIATO si"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Aconseje a la madre que **vuelva de inmediato** si el niño:
+      - **no puede beber ni mamar**,
+      - **empeora**,
+      - **tiene fiebre**,
+      - muestra **signos de que la enfermedad vuelve** tras un tratamiento eficaz,
+      - tiene **tos o resfriado con respiración rápida o dificultosa**,
+      - tiene **diarrea con sangre en las heces** o **bebe mal**.
+  - type: "prose"
+    title: "Próxima visita del «niño sano»"
+    markdown: |
+      Recuerde a la madre la **próxima visita de vacunación** del niño, y
+      anote la fecha en la **tarjeta para la madre** o en el registro de vacunación del niño.

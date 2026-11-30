@@ -1,0 +1,30 @@
+# translated-from-sha256: ec3bd6f20d29e23dd6f73f0f95efbf98d7031fe70cee1aa910712611721c4138
+topic:
+  id: "who-imci-6-2-malaria"
+  title: "Malaria"
+  list_subtitle: "6.2 · grave frente a no complicada"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["malaria", "plasmodium falciparum", "artesunato", "TCA", "probar y tratar", "PDR", "pediátrico"]
+  aliases:
+  - "Paludismo"
+  category: "medical"
+  page_number: 156
+  blocks:
+  - type: "prose"
+    title: "Sospéchela, confírmela, clasifíquela"
+    highlight: true
+    markdown: |
+      En una zona endémica, sospeche malaria en **todo** niño febril. Confírmela
+      con un **frotis de sangre o una prueba de diagnóstico rápido (PDR)** y luego clasifíquela:
+      - **Malaria grave** — un signo general de peligro u otra característica de enfermedad
+        grave; una urgencia médica que requiere tratamiento **parenteral**
+        ([§6.2.1](topic:who-imci-6-2-1-severe-malaria)).
+      - **Malaria no complicada** — prueba positiva, fiebre, pero **sin** signos de
+        malaria grave; trátela con un **tratamiento combinado con artemisinina
+        (TCA)** oral ([§6.2.2](topic:who-imci-6-2-2-uncomplicated-malaria)).
+
+      **Probar y tratar:** confirme la malaria con un **frotis de sangre o una PDR antes del
+      tratamiento** en todo entorno donde haya pruebas disponibles. Trate **sin**
+      confirmación **solo** cuando las pruebas realmente no estén disponibles y el niño tenga
+      fiebre sin otra causa evidente — el tratamiento presuntivo malgasta
+      antimaláricos y pasa por alto otras enfermedades febriles.

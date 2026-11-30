@@ -1,0 +1,150 @@
+# translated-from-sha256: 0d56c8470eab42062094a0819247b531a92f0da22759f4186cf055c88ecfffaf
+topic:
+  id: "who-imci-1-6-4-specific"
+  title: "Tóxicos específicos"
+  list_subtitle: "1.6.4 · corrosivos, derivados del petróleo, OF, paracetamol, ácido acetilsalicílico, hierro, opiáceos, CO"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + 2025 AHA / FDA labels"
+  tags: ["intoxicación", "corrosivo", "organofosforado", "paracetamol", "acetilcisteína", "ácido acetilsalicílico", "salicilato", "hierro", "deferoxamina", "opiáceo", "naloxona", "monóxido de carbono", "atropina", "aiepi"]
+  aliases:
+  - "Antídotos"
+  - "Organofosforado"
+  - "Intoxicación por paracetamol"
+  category: "medical"
+  page_number: 29
+  blocks:
+  - type: "prose"
+    title: "Corrosivos"
+    highlight: true
+    markdown: |
+      Ejemplos: hidróxido de sodio/potasio, ácidos, lejías, desinfectantes.
+      - **NO provoque el vómito ni dé carbón activado** — más
+        daño en boca, garganta, vía aérea, pulmones, esófago y estómago.
+      - Dé **leche o agua** lo antes posible para diluir.
+      - Después, **nada por boca**; organice una **valoración quirúrgica** por
+        lesión/rotura esofágica si es grave.
+  - type: "prose"
+    title: "Derivados del petróleo"
+    highlight: true
+    markdown: |
+      Ejemplos: queroseno, sustitutos de la trementina, gasolina.
+      - **NO provoque el vómito ni dé carbón activado** — la aspiración causa
+        dificultad respiratoria con hipoxemia (edema pulmonar, neumonía
+        lipoidea); la ingestión puede causar encefalopatía.
+      - Dé **oxígeno** si hay dificultad respiratoria.
+  - type: "prose"
+    title: "Organofosforados y carbamatos"
+    markdown: |
+      Ejemplos: malatión, paratión, mevinfós; carbamatos (carbaril).
+      Se absorben por **piel, ingestión o inhalación**. El niño puede tener
+      vómitos, diarrea, visión borrosa o debilidad.
+
+      **Signos = exceso de activación parasimpática:** secreciones bronquiales,
+      salivación, sudoración, lagrimeo, **pulso lento, pupilas pequeñas**,
+      convulsiones, debilidad/fasciculaciones musculares → parálisis, pérdida del control
+      vesical, **edema pulmonar y depresión respiratoria**.
+  - type: "prose"
+    title: "Organofosforados — tratamiento"
+    highlight: true
+    palette:
+      accent: "0xFFD32F2F"
+    markdown: |
+      - **Descontamine:** irrigue los ojos / lave la piel.
+      - **Carbón activado** en las 4 h si fue ingerido. **NO provoque el
+        vómito** (disolventes derivados del petróleo).
+      - **Atropina 0.02 mg/kg (20 µg/kg) IV — sin máximo en la intoxicación
+        grave — DUPLICANDO cada 5 min** hasta la atropinización (**tórax
+        limpio, FC > 80, PAS > 80**). Luego infunda **el 10–20% de la dosis
+        de carga total por hora**. Pueden necesitarse dosis mucho mayores de lo
+        habitual.
+      - **Pralidoxima 20–50 mg/kg** diluida en suero salino **IV en
+        15–30 min** si hay debilidad muscular, **luego infusión de 10–20 mg/kg/h**
+        (máx. ~0.5–1 g/h en niños).
+      - **Vigile la SpO₂** (la atropina puede causar arritmia ventricular en
+        niños hipóxicos); dé oxígeno si la SpO₂ ≤ 90%.
+  - type: "prose"
+    title: "Paracetamol"
+    markdown: |
+      - **En las 4 h:** carbón activado — salvo que se necesite un antídoto
+        oral/IV. (**NO provoque el vómito** — vea §1.6.1.)
+      - **Se necesita antídoto si** la ingestión es **≥ 150 mg/kg** o hay una concentración tóxica
+        a las 4 h (más a menudo en niños mayores con sobredosis deliberada).
+      - **En las 8 h:** **metionina** oral (consciente, sin vómitos —
+        < 6 años: 1 g cada 4 h ×4; ≥ 6 años: 2.5 g cada 4 h ×4) **o**
+        **acetilcisteína** IV.
+      - **> 8 h, o si no puede tomar por boca:** **acetilcisteína** IV.
+  - type: "prose"
+    title: "Acetilcisteína — dos bolsas a cualquier peso"
+    highlight: true
+    palette:
+      accent: "0xFF1565C0"
+    markdown: |
+      **Dos bolsas, a todos los pesos hasta 5 kg** — 300 mg/kg en 20 h:
+      - **Bolsa 1: 200 mg/kg en 4 h**
+      - **Bolsa 2: 100 mg/kg en 16 h**
+      - En un niño pequeño **ajuste el diluyente al peso** — **7 ml/kg**
+        (bolsa 1) y **14 ml/kg** (bolsa 2) en glucosa al 5% — las bolsas fijas del adulto
+        de 500 ml / 1000 ml causan sobrecarga de líquidos e hiponatremia.
+      - **Menos de 5 kg:** pida consejo a toxicología / al especialista.
+
+      La pauta de **tres bolsas** (150 mg/kg en 15 min, luego 50 mg/kg en 4 h, luego
+      100 mg/kg en 16 h) sigue prefiriéndose cuando se quiere más fármaco en
+      las primeras 3 h: **presentación tardía con hepatotoxicidad establecida,
+      ingestión masiva o de liberación modificada, o signos precoces de lesión
+      hepática grave**.
+
+      **El "no establecido por debajo de 41 kg" de la FDA es ausencia de datos de ensayos, no
+      evidencia de inferioridad.** La pauta de dos bolsas es no inferior en hepatotoxicidad
+      y causa muchas menos reacciones anafilactoides (OR 0.24), con menos
+      errores de medicación en niños.
+
+      **No pare a las 20–21 h solo porque las bolsas se hayan terminado.** Continúe
+      hasta que el **paracetamol sea indetectable, el INR y las pruebas hepáticas sean normales o
+      estén mejorando, y no haya encefalopatía**.
+  - type: "prose"
+    title: "Ácido acetilsalicílico y otros salicilatos"
+    markdown: |
+      Grave en niños pequeños — se vuelven **acidóticos rápidamente** y
+      sufren una toxicidad grave del SNC. Signos: **respiración acidótica, vómitos,
+      acúfenos**.
+      - **Carbón activado** — dé **varias dosis** (los salicilatos forman
+        una concreción gástrica → absorción retardada). Si no lo hay y la
+        dosis es muy tóxica, lavado gástrico o vómito provocado.
+      - **Bicarbonato sódico IV 1 mmol/kg en 4 h** para corregir la acidosis
+        y elevar el **pH urinario > 7.5** (aumenta la excreción); añada **potasio
+        oral 2–5 mmol/kg/día**; vigile el pH urinario cada hora.
+      - **Líquidos IV** de mantenimiento (más si está deshidratado); vigile la glucosa
+        cada 6 h; dé **vitamina K 10 mg IM/IV**.
+  - type: "prose"
+    title: "Hierro"
+    markdown: |
+      Características: náuseas, vómitos, dolor abdominal, diarrea; vómito/heces
+      a menudo **grises o negros**. Grave: hemorragia GI, hipotensión,
+      somnolencia, convulsiones, acidosis metabólica (habitualmente en 6 h; un
+      niño asintomático a las 6 h probablemente no necesita antídoto).
+      - **El carbón activado NO adsorbe el hierro** → la **irrigación intestinal total** es
+        la descontaminación preferida en una ingestión tóxica (lavado
+        gástrico solo si no hay IIT).
+      - **Deferoxamina** (solo si hay evidencia clínica de intoxicación):
+        infusión IV **hasta 15 mg/kg/h**, **máx. 6 g/día**. IM: **1000 mg
+        al inicio, luego 500 mg cada 4–12 h** según la respuesta (máx. 6 g/día).
+  - type: "prose"
+    title: "Morfina y otros opiáceos"
+    highlight: true
+    palette:
+      accent: "0xFFD32F2F"
+    markdown: |
+      Características: disminución de la conciencia, vómitos/náuseas, **depresión
+      respiratoria**, **pupilas puntiformes**.
+      - **Despeje la vía aérea**; asista la respiración con bolsa-válvula-mascarilla y
+        dé oxígeno.
+      - **Naloxona 0.01 mg/kg (10 µg/kg) IV**; si no hay respuesta, dé
+        **0.1 mg/kg — 10× la dosis** (no una repetición de la misma dosis).
+        Pueden necesitarse dosis repetidas — la naloxona deja de actuar **antes que la mayoría
+        de los opioides**. Désela **IM** si no hay vía IV (inicio más lento).
+  - type: "prose"
+    title: "Monóxido de carbono"
+    markdown: |
+      - Dé **oxígeno al 100%** para acelerar la eliminación del CO (el niño puede verse
+        **rosado pero seguir hipoxémico**) hasta que desaparezcan los signos de hipoxia.
+      - Un **pulsioxímetro puede dar lecturas falsamente altas** — ante la duda, guíese
+        por los signos clínicos de hipoxemia.

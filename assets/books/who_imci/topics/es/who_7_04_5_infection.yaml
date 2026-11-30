@@ -1,0 +1,79 @@
+# translated-from-sha256: 59adb442f99aa37fead5e2c4a91a6f8aadc8ebacdbd761d8280656fa868179ce
+topic:
+  id: "who-imci-7-4-5-infection"
+  title: "Paso 5 · Infección"
+  list_subtitle: "7.4.5 · asuma infección · antibióticos de amplio espectro"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["infección", "DAG", "amoxicilina", "gentamicina", "bencilpenicilina", "vacuna contra el sarampión", "pediátrico"]
+  aliases:
+  - "Infección en la DAG"
+  category: "medical"
+  page_number: 207
+  blocks:
+  - type: "prose"
+    title: "Asuma infección en todo niño"
+    highlight: true
+    markdown: |
+      En la DAG **los signos habituales de infección a menudo faltan**, aunque las infecciones
+      múltiples son frecuentes. **Asuma que todos los niños con DAG tienen una infección**
+      al llegar y **trátelos de inmediato con antibióticos**. **La hipoglucemia
+      y la hipotermia** son a menudo signos de infección grave.
+  - type: "prose"
+    title: "Dé a todo niño"
+    markdown: |
+      - un **antibiótico de amplio espectro** (abajo)
+      - **vacuna contra el sarampión** si el niño tiene **≥ 6 meses y no está vacunado**
+        (o se vacunó antes de los 9 meses de edad) — **retrásela si está en choque**. Dé una
+        **segunda dosis al alta** (o ≥ 4 semanas después) si la primera se
+        dio durante la enfermedad aguda.
+  - type: "prose"
+    title: "Elección del antibiótico de amplio espectro"
+    markdown: |
+      - **DAG no complicada:** **amoxicilina oral 80–90 mg/kg/día en 2 dosis
+        divididas durante 7 días** (la dosis y la duración usadas en los ensayos).
+      - **DAG complicada** (hipoglucemia, hipotermia, letárgico/de aspecto enfermo, o
+        cualquier complicación médica) — dé por vía **parenteral**:
+        - **bencilpenicilina 50 000 U/kg IM/IV cada 6 h**, O **ampicilina
+          50 mg/kg IM/IV cada 6 h durante 2 días**, luego **amoxicilina oral
+          25–40 mg/kg cada 8 h** hasta completar el ciclo, **MÁS**
+        - **gentamicina 7.5 mg/kg IM/IV una vez al día durante 7 días**.
+      - Adapte estas pautas a los **patrones locales de resistencia**.
+  - type: "prose"
+    title: "Nota — ¿cuánto ayudan los antibióticos de rutina?"
+    callout: true
+    markdown: |
+      El beneficio de los antibióticos de rutina en la DAG **no complicada** es
+      **dependiente del contexto**. Un ECA en Malaui (**Trehan**, NEJM 2013) halló que la
+      amoxicilina mejoró la recuperación y **redujo la mortalidad** en un entorno con mucho VIH /
+      kwashiorkor; un ECA en Níger (**Isanaka**, NEJM 2016) no halló **beneficio
+      en la recuperación** en un entorno con poco VIH y sobre todo marasmo (aunque
+      redujo los traslados al hospital). La **guía de la OMS de 2023 sigue recomendando
+      los antibióticos de rutina**, pero el beneficio es mayor donde **el VIH y el
+      kwashiorkor son frecuentes**.
+
+      **Nota:** puede añadirse metronidazol 7.5 mg/kg cada 8 h durante 7 días,
+      aunque su eficacia no se ha demostrado en ensayos.
+  - type: "prose"
+    title: "Trate las otras infecciones y los parásitos intestinales"
+    markdown: |
+      - Sospecha de **meningitis** → punción lumbar y tratamiento según el
+        [§6.3.1](topic:who-imci-6-3-1-bacterial-meningitis).
+      - **Neumonía, disentería, infección de piel/partes blandas** → trate según
+        corresponda.
+      - **Malaria** → añada un antimalárico si el frotis de sangre / la PDR es positivo.
+      - La **TB** es frecuente, pero dé tratamiento antituberculoso **solo si se diagnostica TB
+        o hay una sospecha fundada** ([§7.5.5](topic:who-imci-7-5-5-tuberculosis)).
+      - **Parásitos intestinales:** retrase el tratamiento hasta la **fase de rehabilitación** — dé
+        **albendazol en dosis única**, o **mebendazol 100 mg dos veces al día durante
+        3 días** (en zonas de alta prevalencia, déselo también a los niños sin
+        evidencia de infestación a partir de los 7 días del ingreso).
+      - El **VIH** es frecuente — haga la prueba a todos los niños. Inicie la **profilaxis con
+        cotrimoxazol** en todo niño expuesto al VIH / infectado, e inicie el **TAR**
+        (tratar a todos, **con independencia de los CD4**) lo antes posible tras la
+        estabilización metabólica; vigile estrechamente durante las primeras **6–8 semanas**.
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      Si el niño **sigue anoréxico tras 7 días** de tratamiento antibiótico,
+      **continúe hasta completar un ciclo de 10 días**. Si la anorexia persiste, **revalore
+      al niño por completo**.

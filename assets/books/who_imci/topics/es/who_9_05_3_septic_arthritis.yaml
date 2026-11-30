@@ -1,0 +1,44 @@
+# translated-from-sha256: d3d86c00fa64379e56e72610995457bd0369e35c920f603c09878230991033c0
+topic:
+  id: "who-imci-9-5-3-septic-arthritis"
+  title: "Artritis séptica"
+  list_subtitle: "9.5.3 · drene la articulación · cloxacilina/ceftriaxona · 10–14 días"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "artritis séptica", "infección articular", "aspiración", "pediátrico"]
+  aliases:
+  - "Artritis séptica"
+  category: "medical"
+  page_number: 289
+  blocks:
+  - type: "prose"
+    title: "Como la osteomielitis, pero en la articulación"
+    highlight: true
+    markdown: |
+      Parecida a la osteomielitis, pero afecta a la **articulación**.
+      - **Dolor y tumefacción** de la articulación.
+      - Normalmente **fiebre intermitente**.
+      - Dos signos clave: **tumefacción y dolor a la palpación sobre la articulación** y
+        **disminución del arco de movimiento**.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **Aspire la articulación** para confirmar el diagnóstico (en condiciones
+        estériles) — microorganismo más frecuente **S. aureus**. Envíe el líquido para tinción de Gram
+        y cultivo; mida la **PCR** donde sea posible.
+      - **Drene la articulación con urgencia — el pus a presión destruye la articulación.**
+        El lavado quirúrgico formal (artrotomía) es eficaz, pero **la aspiración repetida
+        con aguja es una alternativa válida** y a menudo es la opción práctica
+        **donde no hay quirófano ni anestesia general disponibles de inmediato**
+        (el ~10% necesita una segunda aspiración). **Excepción: la cadera y el hombro**
+        suelen requerir **drenaje abierto o artroscópico** (riesgo de necrosis
+        avascular).
+      - **Antibióticos** (como en la osteomielitis; el cloranfenicol **ya no se
+        recomienda**): **cloxacilina 50 mg/kg IV 4 veces al día** de primera línea (SARM
+        bajo); **clindamicina** donde el SARM es prevalente; **ceftriaxona** en la
+        Salmonella / la drepanocitosis.
+      - **Duración — mucho más corta que antes:** **10–14 días en total** en la
+        artritis séptica primaria no complicada con mejoría clínica rápida
+        y PCR en descenso; dé IV hasta la mejoría, y luego pase a la vía oral. Si hay
+        **osteomielitis adyacente**, trate durante las **3–4 semanas** más largas.
+      - **No añada corticoides** — los daños superan cualquier beneficio.

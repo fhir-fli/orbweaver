@@ -1,0 +1,126 @@
+# translated-from-sha256: 88ac14c26fc8fc35734f6f985d5afbf591de9eaec8cf9a1769f58474611436fe
+topic:
+  id: "who-imci-7-4-7-initial-refeeding"
+  title: "Paso 7 · Realimentación inicial"
+  list_subtitle: "7.4.7 · F-75 · gradual · 100 kcal/kg/día"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["realimentación inicial", "DAG", "F-75", "fórmula de inicio", "estabilización", "pediátrico"]
+  aliases:
+  - "F-75"
+  - "Alimentación inicial en la DAG"
+  category: "medical"
+  page_number: 209
+  blocks:
+  - type: "prose"
+    title: "Alimente de forma gradual — características esenciales"
+    highlight: true
+    markdown: |
+      En la fase inicial (de estabilización), la realimentación debe ser **gradual**.
+      Características esenciales:
+      - **tomas orales pequeñas y frecuentes** de **baja osmolalidad y baja en lactosa**,
+        cada **2–3 h**
+      - **alimentación por SNG** si el niño come **≤ 80%** de la cantidad ofrecida
+        en **dos tomas consecutivas**
+      - **calorías 100 kcal/kg al día**
+      - **proteínas 1–1.5 g/kg al día**
+      - **líquidos 130 ml/kg al día** (o **100 ml/kg al día** si el niño tiene
+        **edema grave**)
+      - si toma el pecho, **continúe la lactancia materna** — pero dé igualmente las
+        cantidades prescritas de fórmula de inicio.
+  - type: "table"
+    title: "Pauta de alimentación con F-75 de inicio (estabilización)"
+    column_flex: [3, 3, 3, 3]
+    columns: ["Días", "Frecuencia", "Vol/kg/toma", "Vol/kg/día"]
+    rows:
+    - cells: ["**1–2**", "cada 2 h", "11 ml", "130 ml"]
+    - cells: ["**3–5**", "cada 3 h", "16 ml", "130 ml"]
+    - cells: ["**≥ 6**", "cada 4 h", "22 ml", "130 ml"]
+  - type: "prose"
+    markdown: |
+      La **F-75** a base de leche (75 kcal y 0.9 g de proteínas por 100 ml) es adecuada para la mayoría
+      de los niños. La **F-75 a base de cereal** sustituye parte del azúcar por harina de
+      cereal, con una **osmolalidad más baja** — útil en los niños con diarrea
+      persistente. **Dé las tomas con taza o cuenco**; use una cuchara, un gotero o una jeringa
+      en los niños muy débiles.
+  - type: "table"
+    title: "Recetas de la F-75 (de inicio) y la F-100 (de recuperación)"
+    column_flex: [5, 3, 3]
+    columns: ["Ingrediente", "F-75 (de inicio)", "F-100 (de recuperación)"]
+    rows:
+    - cells: ["Leche desnatada en polvo (g)", "25", "80"]
+    - cells: ["Azúcar (g)", "70", "50"]
+    - cells: ["Harina de cereal (g)", "35", "—"]
+    - cells: ["Aceite vegetal (g)", "27", "60"]
+    - cells: ["Solución de electrolitos/minerales (ml)", "20", "20"]
+    - cells: ["Agua: completar hasta (ml)", "1000", "1000"]
+    - cells: ["**Energía (kcal/100 ml)**", "**75**", "**100**"]
+    - cells: ["**Proteínas (g/100 ml)**", "**1.1**", "**2.9**"]
+    - cells: ["Osmolalidad (mOsm/litro)", "334", "419"]
+  - type: "prose"
+    markdown: |
+      Cueza la F-75 a base de cereal durante **4 min** y añada la mezcla de minerales/vitaminas
+      tras la cocción. **Alternativa si no hay leche:** mezcla precocida de
+      maíz–soja o trigo–soja **50 g**, azúcar **85 g**, aceite **25 g**,
+      mezcla de electrolitos/minerales **20 ml**, agua hasta **1000 ml**.
+
+      **La F-75 estándar sigue siendo la opción por defecto:** una F-75 **modificada** (con menos hidratos
+      de carbono, sin lactosa) **no mejoró** el tiempo hasta la estabilización,
+      la mortalidad ni la diarrea en un ECA (Bandsma 2019). La F-75 estándar que cumple
+      la **especificación de fósforo** (~560 mg/L) también **protege frente a la
+      hipofosfatemia de realimentación** — la mayoría de los niños tienen el fosfato más bajo
+      al ingreso, no durante la alimentación.
+  - type: "table"
+    title: "Cuadro 22 · Volumen de F-75 por toma (≈ 130 ml/kg/día)"
+    column_flex: [3, 3, 3, 3]
+    columns: ["Peso (kg)", "Cada 2 h", "Cada 3 h", "Cada 4 h"]
+    rows:
+    - cells: ["2.0", "20", "30", "45"]
+    - cells: ["2.2", "25", "35", "50"]
+    - cells: ["2.4", "25", "40", "55"]
+    - cells: ["2.6", "30", "45", "55"]
+    - cells: ["2.8", "30", "45", "60"]
+    - cells: ["3.0", "35", "50", "65"]
+    - cells: ["3.2", "35", "55", "70"]
+    - cells: ["3.4", "35", "55", "75"]
+    - cells: ["3.6", "40", "60", "80"]
+    - cells: ["3.8", "40", "60", "85"]
+    - cells: ["4.0", "45", "65", "90"]
+    - cells: ["4.2", "45", "70", "90"]
+    - cells: ["4.4", "50", "70", "95"]
+    - cells: ["4.6", "50", "75", "100"]
+    - cells: ["4.8", "55", "80", "105"]
+    - cells: ["5.0", "55", "80", "110"]
+    - cells: ["5.2", "55", "85", "115"]
+    - cells: ["5.4", "60", "90", "120"]
+    - cells: ["5.6", "60", "90", "125"]
+    - cells: ["5.8", "65", "95", "130"]
+    - cells: ["6.0", "65", "100", "130"]
+    - cells: ["6.2", "70", "100", "135"]
+    - cells: ["6.4", "70", "105", "140"]
+    - cells: ["6.6", "75", "110", "145"]
+    - cells: ["6.8", "75", "110", "150"]
+    - cells: ["7.0", "80", "115", "155"]
+    - cells: ["7.2", "80", "120", "160"]
+    - cells: ["7.4", "80", "120", "160"]
+    - cells: ["7.6", "85", "125", "165"]
+    - cells: ["7.8", "85", "130", "170"]
+    - cells: ["8.0", "90", "130", "175"]
+    - cells: ["8.2", "90", "135", "180"]
+    - cells: ["8.4", "90", "140", "185"]
+    - cells: ["8.6", "95", "140", "190"]
+    - cells: ["8.8", "95", "145", "195"]
+    - cells: ["9.0", "100", "145", "200"]
+    - cells: ["9.2", "100", "150", "200"]
+    - cells: ["9.4", "105", "155", "205"]
+    - cells: ["9.6", "105", "155", "210"]
+    - cells: ["9.8", "110", "160", "215"]
+    - cells: ["10.0", "110", "160", "220"]
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      Si la ingesta del niño (descontando los vómitos) **no llega a
+      80 kcal/kg al día** a pesar de las tomas frecuentes, dé el resto de la toma **por
+      SNG**. **No supere 100 kcal/kg al día** en esta fase inicial.
+      Vigile y registre: **cantidades ofrecidas y sobrantes; vómitos; frecuencia/consistencia
+      de las deposiciones; peso corporal diario**. En climas muy cálidos los niños
+      pueden necesitar agua adicional.

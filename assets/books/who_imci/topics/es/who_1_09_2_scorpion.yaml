@@ -1,0 +1,38 @@
+# translated-from-sha256: 2ec1022ff2a3136da0a3260ce262045356e1fa4ad38dc315e9decb894e913e7f
+topic:
+  id: "who-imci-1-9-2-scorpion"
+  title: "Picadura de escorpión"
+  list_subtitle: "1.9.2 · tormenta autonómica; antiveneno si es grave"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Isbister NEJM 2014 (no change)"
+  tags: ["escorpión", "envenenamiento", "antiveneno", "prazosina", "aiepi", "pediátrico"]
+  aliases:
+  - "Escorpión"
+  category: "medical"
+  page_number: 37
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Las picaduras son muy dolorosas durante días; **los efectos sistémicos son mucho más
+      frecuentes en los niños**. Los signos de **activación autonómica** pueden aparecer
+      en minutos:
+      - **Choque**; presión arterial alta o baja
+      - **Pulso rápido y/o irregular**
+      - Náuseas, vómitos, dolor abdominal
+      - **Dificultad respiratoria** (por insuficiencia cardíaca) o insuficiencia
+        respiratoria
+      - Fasciculaciones y espasmos musculares
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Primeros auxilios:** traslade al hospital lo antes posible.
+      - **Envenenamiento grave:** dé **antiveneno antiescorpiónico** si lo hay
+        (infúndalo como el antiveneno antiofídico). **Antiveneno + prazosina es
+        superior a la prazosina sola** (recuperación más rápida — ECA de Pandi/Bawaskar).
+      - **Toxicidad cardiovascular:** **prazosina** para reducir la poscarga,
+        **dobutamina** para el soporte inotrópico, **nitroglicerina** para el
+        edema pulmonar. Trate la insuficiencia cardíaca si la hay.
+      - **Dolor:** paracetamol oral, o morfina oral/IM según la intensidad. Si es
+        muy intenso, **infiltre la zona con lidocaína al 1% — sin
+        adrenalina**.

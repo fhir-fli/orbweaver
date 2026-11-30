@@ -1,0 +1,48 @@
+# translated-from-sha256: ecfbaddc905eedf91cf5b68629149357520a2964923a3c06ed77ab4108532be9
+topic:
+  id: "who-imci-3-11-4-lbw-discharge"
+  title: "BPN — alta y seguimiento"
+  list_subtitle: "3.11.4 · criterios de alta + vacunas"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (ROP screening added)"
+  tags: ["alta", "seguimiento", "bajo peso al nacer", "vacunación", "retinopatía del prematuro", "rop", "recién nacido", "pediátrico"]
+  aliases:
+  - "Alta del BPN"
+  category: "medical"
+  page_number: 63
+  blocks:
+  - type: "prose"
+    title: "Dé el alta cuando…"
+    highlight: true
+    markdown: |
+      Un lactante de bajo peso al nacer puede recibir el alta cuando:
+      - **no hay signos de peligro**
+        ([§3.6](topic:who-imci-3-6-danger-signs)) ni signos de infección
+        grave;
+      - el lactante **gana peso solo con lactancia materna**;
+      - el lactante puede **mantener una temperatura de 36–37 °C en una cuna abierta**;
+      - la madre se siente **segura y capaz de cuidar** al lactante.
+  - type: "prose"
+    title: "Vacunación"
+    markdown: |
+      Administre todas las **vacunas del esquema** al nacer, y cualquier **segunda
+      dosis** que corresponda antes del alta.
+  - type: "prose"
+    title: "Cribado de la retinopatía del prematuro"
+    markdown: |
+      Organice el **cribado ocular de la retinopatía del prematuro (ROP)** en los
+      lactantes de **≤ 30 semanas de gestación** o **≤ 1500 g** de peso al nacer (y en
+      los más grandes, de **1500–2000 g**, con una evolución inestable). El **primer
+      examen con dilatación** se hace a las **4–6 semanas tras el nacimiento** (o a las 31–33 semanas
+      de edad posmenstrual, lo que ocurra más tarde). La ROP no tratada es una causa
+      prevenible de ceguera infantil — asegúrese de que la referencia quede programada **antes
+      del alta**.
+  - type: "prose"
+    title: "Aconseje antes del alta"
+    markdown: |
+      Aconseje a los padres antes del alta sobre:
+      - la **lactancia materna exclusiva**
+      - **mantener caliente al lactante**
+      - los **signos de peligro** para buscar atención
+
+      Haga el seguimiento de los **lactantes de bajo peso al nacer cada semana** — pesándolos y valorando
+      la alimentación y la salud general — hasta que alcancen los **3 kg**.

@@ -1,0 +1,74 @@
+# translated-from-sha256: 324ba42c20000ae4681f138b3968851925d08ace67bcf28ec2f3bb0a59b33bac
+topic:
+  id: "who-imci-3-9-meningitis"
+  title: "Meningitis neonatal"
+  list_subtitle: "3.9 · sospeche, PL, 3 semanas de antibióticos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (ceftriaxone caution)"
+  tags: ["meningitis", "recién nacido", "punción lumbar", "ampicilina", "gentamicina", "cefotaxima", "cefalosporina", "pediátrico"]
+  aliases:
+  - "Meningitis"
+  category: "medical"
+  page_number: 55
+  blocks:
+  - type: "prose"
+    title: "Cuándo sospecharla"
+    highlight: true
+    markdown: |
+      Sospeche meningitis si hay signos de infección bacteriana grave
+      ([§3.8](topic:who-imci-3-8-bacterial-infection)),
+      **sobre todo** si está presente cualquiera de los siguientes.
+  - type: "prose"
+    title: "Signos clínicos"
+    markdown: |
+      El lactante:
+      - está **somnoliento, letárgico o inconsciente**
+      - **convulsiona**
+      - tiene la **fontanela abombada**
+      - está **irritable**
+      - tiene un **llanto agudo**
+
+      Es importante intentar una **punción lumbar** una vez que el lactante esté
+      estabilizado, **idealmente en las 2 h** siguientes al inicio de los antibióticos —
+      confirma el diagnóstico.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - Primera línea: **ampicilina + gentamicina**.
+      - 🛑 **La meningitis necesita una dosis de ampicilina MAYOR que la sepsis. No use
+        la fila de sepsis del §3.14.** En un recién nacido **a término**:
+        - **≤ 7 días: 50 mg/kg cada 8 h (150 mg/kg/día)**
+        - **8–28 días: 50 mg/kg cada 6 h (200 mg/kg/día)**
+        - La cifra del §3.14 (50 mg/kg cada 12 h y luego cada 8 h, 100–150 mg/kg/día) es la
+          dosis de **septicemia** y **no trata de forma fiable el LCR**.
+        - ⚠️ **La edad gestacional importa en la primera semana.** Un lactante muy
+          prematuro (**≤ 34 semanas**) en la semana 1 recibe la franja inferior —
+          **100 mg/kg/día, 50 mg/kg cada 12 h**. La cifra de 150 mg/kg/día es
+          para un lactante a término desde el nacimiento.
+      - Dosis de **gentamicina** según el §3.14.
+      - Si se usa una **cefalosporina de tercera generación**, **prefiera la cefotaxima**
+        — **50 mg/kg cada 8–12 h si ≤ 7 días** (100–150 mg/kg/día), **cada
+        6–8 h si > 7 días** (150–200 mg/kg/día) — (+ gentamicina). La frecuencia
+        **aumenta** con la edad posnatal.
+      - **Duración:** al menos **21 días para los gramnegativos**;
+        **14–21 días para el estreptococo del grupo B**.
+      - Si hay signos de **hipoxemia**, dé **oxígeno** (§3.10).
+      - Si está **somnoliento o inconsciente**, asegúrese de que no hay **hipoglucemia**;
+        si la hay, dé **2 ml/kg de glucosa al 10% IV**
+        ([glucosa IV](topic:who-imci-chart10-glucose)).
+      - Trate las convulsiones con **fenobarbital**
+        ([§3.7](topic:who-imci-3-7-convulsions)) — tras asegurarse de que no se
+        deben a hipoglucemia o hipoxemia.
+      - Haga **controles periódicos de hipoglucemia**.
+  - type: "prose"
+    title: "⚠ Evite la ceftriaxona en recién nacidos"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **No use ceftriaxona en lactantes ≤ 28 días.** Desplaza la
+      **bilirrubina** (riesgo de **kernícterus** en lactantes ictéricos) y forma
+      **precipitados mortales** con los **líquidos IV que contienen calcio** — incluida
+      la nutrición parenteral — incluso con una sola dosis. Use **cefotaxima**
+      (con ampicilina + gentamicina) en su lugar.

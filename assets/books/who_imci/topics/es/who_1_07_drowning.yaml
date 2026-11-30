@@ -1,0 +1,67 @@
+# translated-from-sha256: 41653f1890cf2e6556d7c577b6350441ad8591c92f1a164b59a5e2fe0183ab8a
+topic:
+  id: "who-imci-1-7-drowning"
+  title: "Ahogamiento"
+  list_subtitle: "1.7 · A-B-C, ventilación primero, recalentamiento"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · 2024 AHA/AAP drowning / WMS 2024 / 2025 AHA"
+  tags: ["ahogamiento", "sumersión", "hipotermia", "recalentamiento", "ventilación", "aiepi", "pediátrico"]
+  aliases:
+  - "Sumersión"
+  - "Casi ahogamiento"
+  category: "medical"
+  page_number: 33
+  blocks:
+  - type: "prose"
+    title: "Reanime — ventilación primero"
+    highlight: true
+    markdown: |
+      El ahogamiento es **ante todo un evento respiratorio** — la hipoxia provoca el
+      paro.
+      - **Priorice la vía aérea y la ventilación (secuencia A-B-C).**
+      - **Es poco probable que la RCP solo con compresiones sea eficaz** en el ahogamiento
+        — dé **respiraciones de rescate con compresiones torácicas** (las respiraciones no deben
+        retrasar el inicio de las compresiones).
+      - Después asegure la respiración, la circulación y la conciencia.
+  - type: "prose"
+    title: "Lesiones y columna cervical"
+    markdown: |
+      - Busque lesiones, sobre todo tras una **zambullida o una caída**.
+      - **La lesión de la columna cervical es poco frecuente** en el ahogamiento (~0.5–5%).
+        **No inmovilice de rutina** — resérvelo para un
+        **mecanismo de carga axial** (zambullida, caída de altura) o hallazgos focales.
+  - type: "prose"
+    title: "Manejo"
+    markdown: |
+      - Dé **oxígeno** y asegure una oxigenación adecuada.
+      - **Quite toda la ropa mojada.**
+      - Maneje la vía aérea con técnicas **estándar de SVB/SVA**.
+        La **broncoscopia** rara vez es necesaria — solo para tapones de moco refractarios
+        o material sólido aspirado. (Ya no se recomiendan la SNG/
+        broncoscopia de rutina.)
+  - type: "prose"
+    title: "Recalentamiento"
+    markdown: |
+      - Use el **calentamiento por aire forzado** como método activo de primera línea.
+      - **Temperatura central > 32 °C:** calentamiento externo — calefactores radiantes / mantas
+        secas calientes.
+      - **Temperatura central < 32 °C:** **líquidos IV calentados (39 °C)** o lavado gástrico
+        con **suero salino al 0.9% calentado**. Considere la **ECMO** en el paro cardíaco
+        hipotérmico refractario donde exista.
+  - type: "prose"
+    title: "Después"
+    markdown: |
+      - Busque **hipoglucemia**
+        ([Cuadro 10](topic:who-imci-chart10-glucose)) y controle los **electrolitos**
+        — sobre todo la **hiponatremia** (aumenta el riesgo de edema cerebral).
+      - **NO dé antibióticos profilácticos** — seleccionan organismos
+        resistentes. Trate **solo si aparece neumonía** (fiebre, aumento del
+        esputo, infiltrados persistentes tras 48–72 h), guiándose por los cultivos.
+  - type: "prose"
+    title: "Pronóstico"
+    markdown: |
+      **La duración de la sumersión es un factor pronóstico clave** — una sumersión
+      **> 5 min** aumenta notablemente el riesgo de **muerte o mal resultado
+      neurológico**. Estar frío **no** mejora las probabilidades: **no** se ha demostrado
+      que la hipotermia por sumersión en agua fría mejore la
+      supervivencia, así que no considere a un niño frío más recuperable solo por
+      ese motivo.

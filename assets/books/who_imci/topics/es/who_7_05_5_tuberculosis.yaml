@@ -1,0 +1,43 @@
+# translated-from-sha256: 20d3916ba9316f54f28956f4f13ff08c1280605e928459bdeca546e4b1e37e16
+topic:
+  id: "who-imci-7-5-5-tuberculosis"
+  title: "Tuberculosis"
+  list_subtitle: "7.5.5 · Xpert Ultra · TDA · pauta de 6 meses"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["tuberculosis", "DAG", "xpert ultra", "heces", "algoritmo de decisión terapéutica", "mantoux", "LAM en orina", "pediátrico"]
+  aliases:
+  - "TB en la DAG"
+  category: "medical"
+  page_number: 219
+  blocks:
+  - type: "prose"
+    title: "Cribe a todo niño — la sospecha es alta en la DAG"
+    highlight: true
+    markdown: |
+      La TB es frecuente y fácil de pasar por alto en la DAG. **Cribe de forma sistemática** —
+      **no** espere a las características clásicas. **La prueba de Mantoux / prueba cutánea de la
+      tuberculina no es fiable** en la DAG (la desnutrición causa **anergia → frecuentes
+      falsos negativos**), así que no puede descartar la TB.
+  - type: "prose"
+    title: "Diagnóstico — primero la prueba molecular"
+    markdown: |
+      - **Xpert MTB/RIF Ultra** es la **prueba inicial** recomendada — en
+        **esputo, aspirado gástrico O heces**. El **Xpert en heces** es un gran
+        avance práctico: una muestra **no invasiva** para los niños que no pueden
+        expectorar.
+      - La **radiografía de tórax** y la evaluación clínica apoyan el diagnóstico.
+      - Los **algoritmos de decisión terapéutica de la OMS (TDA, 2022)** integran los síntomas,
+        la radiografía de tórax y el Xpert para decidir si iniciar el tratamiento — existe un **TDA específico
+        para la DAG** (Xpert sistemático en heces/aspirado gástrico + radiografía de tórax + ecografía abdominal)
+        para los niños hospitalizados < 5 años.
+      - El **LAM en orina (lipoarabinomanano por flujo lateral)** es una herramienta **emergente** a pie
+        de cama con posible utilidad incluso en los niños **VIH negativos** con DAG.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      Si se confirma la TB o el TDA/el cuadro clínico la apoyan claramente,
+      **trátela según las guías nacionales de TB**
+      ([§4.7.2](topic:who-imci-4-7-2-tuberculosis)). **En la DAG, prefiera la pauta completa
+      de 6 meses** incluso en la enfermedad no grave — la pauta acortada de **4 meses**
+      (SHINE) **no se validó por separado** en niños con desnutrición
+      grave.

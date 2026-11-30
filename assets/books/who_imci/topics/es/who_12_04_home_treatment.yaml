@@ -1,0 +1,35 @@
+# translated-from-sha256: 1202ef935741b9cef247f3a9de9895c747116acd40d4b99a4fff28a6201decab
+topic:
+  id: "who-imci-12-4-home-treatment"
+  title: "Enseñar el tratamiento en casa"
+  list_subtitle: "12.4 · informe · muestre · practique · compruebe"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["alta", "tratamiento en casa", "educación sanitaria", "SRO", "pediátrico"]
+  aliases:
+  - "Tratamiento en casa"
+  category: "medical"
+  page_number: 324
+  blocks:
+  - type: "prose"
+    title: "Una enseñanza que se recuerde"
+    highlight: true
+    markdown: |
+      - Use **palabras que la madre entienda**.
+      - Use **materiales de enseñanza conocidos** (p. ej., recipientes comunes para mezclar
+        las SRO).
+      - **Déjela practicar** lo que debe hacer — p. ej., preparar la solución de SRO o
+        dar un medicamento oral — y anímela a hacer preguntas.
+      - Dé los consejos de **forma útil y constructiva**, elogiando a la madre por
+        las respuestas correctas o las buenas prácticas.
+  - type: "prose"
+    title: "Enseñar es más que dar instrucciones"
+    callout: true
+    markdown: |
+      Enseñar a las madres no es solo dar instrucciones. Debe incluir:
+      - **Dar información.** Explique cómo dar el tratamiento — p. ej., preparar las
+        SRO, dar un antibiótico oral o aplicar una pomada ocular.
+      - **Mostrar un ejemplo.** Demuestre cómo se da el tratamiento.
+      - **Dejarla practicar.** Pídale que prepare el medicamento o dé el tratamiento
+        mientras usted observa; ayúdela según sea necesario para que lo haga correctamente.
+      - **Comprobar que lo ha entendido.** Pídale que repita las instrucciones con sus propias
+        palabras, o haga preguntas para confirmar que lo ha entendido.

@@ -25,7 +25,7 @@ the box, font or colours are wrong and the Spanish cannot be trusted.
 `--sheet DIR` also writes original | redrawn English | Spanish side by side.
 
 Not here, on purpose:
-- WHO pictures: licence 202610340 does not cover translation (WHO-LICENCE.md).
+- WHO pictures: all 13 are line drawings with no words in them (checked 2026-11-29).
 - pb_pain_faces.png: the Wong-Baker FACES scale. Its foundation allows no
   change to the scale without written permission and licenses translations
   itself; the page's score/label table already carries the Spanish words.
@@ -486,7 +486,6 @@ def main():
     for path, labels in IMAGES.items():
         if only and only not in path:
             continue
-        assert '/who_imci/' not in path, path
         original = Image.open(os.path.join(REPO, path)).convert('RGB')
         en, report = build(path, labels, english=True)
         for lab, rep in zip(labels, report):

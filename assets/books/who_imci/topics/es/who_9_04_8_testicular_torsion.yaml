@@ -1,0 +1,38 @@
+# translated-from-sha256: a5d802bfb81908b70fcbf95dd71c8c5faf4673653a0b2de30b79f0323b68d40d
+topic:
+  id: "who-imci-9-4-8-testicular-torsion"
+  title: "Torsión testicular"
+  list_subtitle: "9.4.8 · dolor escrotal agudo · rescate contrarreloj"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Mellick 2019"
+  tags: ["cirugía", "torsión testicular", "escroto agudo", "urología", "pediátrico"]
+  aliases:
+  - "Torsión testicular"
+  category: "medical"
+  page_number: 286
+  blocks:
+  - type: "prose"
+    title: "Una urgencia quirúrgica — ventana de 6 horas"
+    highlight: true
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      La torsión de un testículo produce una **tumefacción aguda de un lado del escroto**,
+      con **dolor intenso** y un testículo **extremadamente doloroso al tacto**. Para
+      conservar el testículo, se necesita un **tratamiento quirúrgico urgente** — el rescate es del
+      **~97% en 6 h** y del **~90% en 12 h**, y luego baja (~54% a las
+      13–24 h, ~18% pasadas 24 h). **NO renuncie a la exploración solo por la duración
+      de los síntomas** — el rescate significativo persiste bastante más allá de la
+      ventana tradicional de 6–8 h.
+  - type: "prose"
+    title: "Diagnóstico diferencial"
+    markdown: |
+      - **Torsión del apéndice testicular** — la causa **más frecuente** del
+        escroto agudo en los niños **prepúberes**; un **'punto azul'** doloroso
+        en el polo superior; puede simular una torsión testicular (ante la duda,
+        explore).
+      - **Hernia incarcerada** — se extiende hacia el conducto inguinal (no se palpa su límite
+        superior).
+      - **Orquiepididimitis** — rara en los niños pequeños.

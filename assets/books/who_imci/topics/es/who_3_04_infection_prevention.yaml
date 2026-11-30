@@ -1,0 +1,47 @@
+# translated-from-sha256: 4475c38929226598e0c07484b6e1959678cf0348ec92e0bbafa5f1198f6d341a
+topic:
+  id: "who-imci-3-4-infection-prevention"
+  title: "Prevención de la infección neonatal"
+  list_subtitle: "3.4 · prevención precoz y tardía (intrahospitalaria)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2015 Cochrane)"
+  tags: ["prevención de infecciones", "sepsis neonatal", "higiene de manos", "método madre canguro", "profilaxis", "pediátrico"]
+  aliases:
+  - "Prevención de infecciones"
+  category: "medical"
+  page_number: 51
+  blocks:
+  - type: "prose"
+    title: "Prevenga la infección precoz"
+    highlight: true
+    markdown: |
+      Muchas infecciones neonatales precoces pueden prevenirse:
+      - **Evitando la separación innecesaria** del recién nacido y la madre.
+      - Con el **lavado de manos** antes del parto y de manipular al lactante.
+      - Con una buena **higiene durante el parto** — manos limpias, una superficie
+        de parto limpia y un instrumento limpio para cortar el cordón. (**No se recomienda
+        la limpieza vaginal de rutina con clorhexidina** — los ensayos muestran que
+        no reduce la infección neonatal.)
+      - Con el **cuidado del cordón umbilical** y el **cuidado de los ojos** adecuados.
+  - type: "prose"
+    title: "Antibióticos profilácticos — solo con factores de riesgo"
+    markdown: |
+      Dé antibióticos profilácticos **solo** a los recién nacidos con **factores de riesgo
+      documentados**:
+      - **Rotura de membranas > 18 h** antes del parto.
+      - **Fiebre materna > 38 °C** antes o durante el trabajo de parto.
+      - Líquido amniótico **fétido o purulento**.
+
+      Dé **ampicilina + gentamicina IM/IV durante al menos 2 días** y
+      revalore; **continúe solo** si hay signos de sepsis (o un hemocultivo
+      positivo).
+  - type: "prose"
+    title: "Prevenga la infección tardía (intrahospitalaria)"
+    markdown: |
+      - **Lactancia materna exclusiva.**
+      - **Lavado de manos estricto / fricción con solución alcohólica** para todo el personal y
+        las familias antes y después de manipular a los lactantes.
+      - **Método madre canguro** en lugar de incubadoras; si se usa una
+        incubadora, **no use agua para humidificar** (Pseudomonas la coloniza)
+        y límpiela a fondo con antiséptico.
+      - **Esterilidad** en todos los procedimientos; prácticas de **inyección segura**.
+      - **Retire los goteos IV** cuando ya no sean necesarios.

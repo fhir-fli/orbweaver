@@ -1,0 +1,105 @@
+# translated-from-sha256: ce142180528f232b6616c01be0ee77222d4b18114906051482f8cd8449a8d0b5
+topic:
+  id: "who-imci-8-1-4-clinical-staging"
+  title: "Estadificación clínica"
+  list_subtitle: "8.1.4 · sistema pediátrico de 4 estadios de la OMS (Cuadro 23)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "estadificación clínica", "pronóstico", "pediátrico"]
+  aliases:
+  - "Estadificación clínica de la OMS"
+  - "Cuadro 23"
+  category: "medical"
+  page_number: 230
+  blocks:
+  - type: "prose"
+    title: "Para qué sirve la estadificación"
+    highlight: true
+    markdown: |
+      El sistema de estadificación clínica gradúa el **grado de daño inmunitario** y
+      ayuda a planificar el tratamiento y la atención. Los estadios van del **menos al más grave**;
+      cada estadio superior implica un **peor pronóstico**. Iniciar el TAR con buena
+      adherencia **mejora de forma espectacular** el pronóstico. Los eventos de estadificación también pueden
+      identificar la **respuesta al TAR** donde no se dispone fácilmente de carga viral o
+      recuento de CD4.
+
+      El **Cuadro 23** se aplica a los niños **< 13 años** con confirmación de laboratorio
+      de VIH (anticuerpos en > 18 meses; virológica en < 18 meses).
+  - type: "prose"
+    title: "La estadificación ya no decide quién recibe TAR"
+    callout: true
+    markdown: |
+      Con la política de **tratar a todos** (TAR para **todo** niño con independencia del estadio o los CD4),
+      la estadificación **ya no se usa para determinar la indicación de TAR**. Sigue teniendo
+      valor para el **pronóstico**, para **vigilar la respuesta al tratamiento** donde no hay carga
+      viral, y para la **vigilancia epidemiológica**. Donde se usan los CD4, el
+      **recuento absoluto de CD4 es la medida preferida** (el porcentaje sigue siendo útil
+      en los niños más pequeños).
+  - type: "prose"
+    title: "Estadio 1 — asintomático"
+    markdown: |
+      - Asintomático
+      - Adenopatías generalizadas persistentes
+  - type: "prose"
+    title: "Estadio 2 — leve"
+    markdown: |
+      - Hepatoesplenomegalia
+      - Erupciones papulares pruriginosas
+      - Dermatitis seborreica
+      - Infecciones fúngicas de las uñas
+      - Queilitis angular
+      - Eritema gingival lineal
+      - Infección extensa por VPH o molusco (> 5% de la superficie corporal)
+      - Úlceras bucales recurrentes (≥ 2 episodios en 6 meses)
+      - Aumento de tamaño de las parótidas
+      - Herpes zóster
+      - Infección recurrente / crónica de las vías respiratorias altas (otitis media,
+        otorrea, sinusitis; ≥ 2 episodios en cualquier periodo de 6 meses)
+  - type: "prose"
+    title: "Estadio 3 — avanzado"
+    markdown: |
+      - Desnutrición moderada inexplicada que no responde al tratamiento estándar
+      - Diarrea persistente inexplicada (> 14 días)
+      - Fiebre persistente inexplicada (intermitente o constante, > 1 mes)
+      - Candidiasis oral (fuera del periodo neonatal)
+      - Leucoplasia oral vellosa
+      - TB pulmonar **[a]**
+      - Neumonía bacteriana presunta grave y recurrente (≥ 2 episodios en 6 meses)
+      - Gingivitis / periodontitis ulcerativa necrosante aguda
+      - Neumonía intersticial linfoide
+      - Anemia (< 8 g/dl), neutropenia (< 500/mm³) o
+        trombocitopenia (< 30 000/mm³) inexplicadas durante > 1 mes
+      - Miocardiopatía asociada al VIH
+      - Nefropatía asociada al VIH
+  - type: "prose"
+    title: "Estadio 4 — grave (sida)"
+    markdown: |
+      - Emaciación / desnutrición grave inexplicada que no responde al tratamiento
+      - PCP
+      - Infecciones bacterianas presuntas graves y recurrentes (≥ 2 en 1 año, p. ej.,
+        empiema, piomiositis, infección osteoarticular, meningitis — excluida la
+        neumonía)
+      - Herpes simple orolabial o cutáneo crónico (> 1 mes)
+      - TB diseminada o extrapulmonar
+      - Sarcoma de Kaposi
+      - Candidiasis esofágica
+      - Lactante seropositivo sintomático < 18 meses con ≥ 2 de: candidiasis
+        oral, neumonía grave, retraso del crecimiento, sepsis grave **[b]**
+      - Retinitis por CMV
+      - Toxoplasmosis del SNC
+      - Cualquier micosis endémica diseminada (criptococosis extrapulmonar, incluida la
+        meningitis, histoplasmosis, coccidioidomicosis, peniciliosis)
+      - Criptosporidiosis o isosporiasis (diarrea > 1 mes)
+      - Infección por CMV (inicio > 1 mes, en un órgano distinto del hígado/el bazo/los ganglios)
+      - Micobacteriosis no tuberculosa diseminada
+      - Candidiasis de la tráquea, los bronquios o los pulmones
+      - Fístula rectovesical adquirida asociada al VIH
+      - Linfoma cerebral o linfoma no Hodgkin de células B
+      - Leucoencefalopatía multifocal progresiva
+      - Encefalopatía por VIH
+  - type: "prose"
+    title: "Notas"
+    markdown: |
+      **[a]** La TB puede aparecer con cualquier recuento de CD4; considere el porcentaje de CD4 cuando
+      esté disponible. **[b]** Un diagnóstico presuntivo de estadio 4 en un niño seropositivo
+      < 18 meses requiere confirmación con pruebas virológicas, o con una prueba de anticuerpos
+      frente al VIH después de los 18 meses de edad.

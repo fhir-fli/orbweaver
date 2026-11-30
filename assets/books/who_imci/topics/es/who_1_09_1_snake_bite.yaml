@@ -1,0 +1,110 @@
+# translated-from-sha256: af4088495d1fd4eeb751d5e8da7b9460c71f43916581d67618f2a6b1235ccf9f
+topic:
+  id: "who-imci-1-9-1-snake-bite"
+  title: "Mordedura de serpiente"
+  list_subtitle: "1.9.1 · diagnóstico, primeros auxilios, antiveneno"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Seifert NEJM 2022 / de Silva 2011"
+  tags: ["mordedura de serpiente", "envenenamiento", "antiveneno", "neurotóxico", "coagulopatía", "aiepi", "pediátrico"]
+  aliases:
+  - "Ofidismo"
+  - "Antiveneno"
+  category: "medical"
+  page_number: 34
+  blocks:
+  - type: "prose"
+    title: "Cuándo sospecharla"
+    highlight: true
+    markdown: |
+      Sospeche una mordedura de serpiente ante cualquier **dolor o tumefacción intensos de una extremidad**, o
+      cualquier **enfermedad inexplicada** con **sangrado** o **signos neurológicos
+      anormales**. Algunas cobras **escupen veneno a los ojos**, causando dolor e
+      inflamación.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **Generales:** choque, vómitos, cefalea. Examine la mordedura en busca de
+        **necrosis local, sangrado o adenopatías dolorosas**.
+      - **Específicos (según el veneno):**
+        - **Choque**
+        - **Tumefacción local** que asciende por la extremidad
+        - **Sangrado** — encías, heridas, úlceras; o interno (sobre todo
+          intracraneal)
+        - **Neurotoxicidad** — dificultad/parálisis respiratoria, ptosis,
+          parálisis bulbar (dificultad para tragar/hablar), debilidad de las extremidades
+        - **Destrucción muscular** — dolor muscular y **orina negra**
+      - Controle la **Hb** y, cuando sea posible, la **coagulación**.
+  - type: "prose"
+    title: "Primeros auxilios"
+    markdown: |
+      - **Inmovilice la extremidad con una férula** (sea cual sea el tipo de serpiente) para reducir el movimiento
+        y la absorción del veneno.
+      - **Vendaje compresivo — la evidencia es contradictoria.** Considere un vendaje firme
+        de distal a proximal **solo en una mordedura probablemente neurotóxica (elápido)
+        con efectos locales mínimos**, y solo si **está formado** en la
+        técnica. **NO** lo use en las mordeduras **citotóxicas (víbora)** — puede
+        empeorar la lesión tisular local.
+      - **Limpie la herida.** Traslade a un hospital con **antiveneno** lo
+        antes posible — lleve la serpiente **si la mataron**.
+      - **NO corte la herida ni aplique un torniquete.**
+  - type: "prose"
+    title: "Hospital — choque e insuficiencia respiratoria"
+    markdown: |
+      - Trate el **choque** si lo hay
+        ([Cuadro 7](topic:who-imci-chart7-iv-fluids-shock)).
+      - **La parálisis de los músculos respiratorios puede durar días** → intubación y
+        ventilación mecánica/manual (turnos de personal) hasta que se recupere
+        la función; fije el tubo con cuidado, o haga una traqueostomía
+        electiva.
+  - type: "prose"
+    title: "Antiveneno"
+    highlight: true
+    markdown: |
+      Dé antiveneno si hay **signos sistémicos** o **signos locales graves**
+      (tumefacción de **> la mitad de la extremidad** o necrosis grave):
+      - **Cargue adrenalina y tenga oxígeno y equipo de reanimación
+        junto a la cama antes de iniciar la infusión** — alrededor del **90% de las
+        reacciones ocurre en la primera hora** y el **40% de los pacientes necesita
+        adrenalina de rescate**. Vigile al menos **1–4 h**.
+      - Dé **adrenalina SC profiláctica antes** de la infusión — es
+        la **única premedicación con evidencia aleatorizada de beneficio**
+        (cualquier reacción **RR 0.25**; las reacciones graves se reducen ~40%). El argumento es más sólido con los
+        **antivenenos poliespecíficos menos purificados que se usan en el África
+        subsahariana**; con un producto F(ab′)₂ / Fab muy purificado el beneficio es
+        menor y la decisión se individualiza.
+        - **0.005 mg/kg (≈ 0.005 ml/kg de 1:1000)** en un niño,
+          **con un máximo de la dosis del adulto de 0.25 mg (0.25 ml)**.
+      - **Los antihistamínicos y la hidrocortisona NO** previenen las reacciones,
+        y **añadir hidrocortisona anula el beneficio de la adrenalina** —
+        no los use en lugar de la adrenalina.
+      - **Monovalente** si se conoce la especie; **polivalente** si no.
+        **Dosis del niño = dosis del adulto.**
+      - Diluya en **2–3 volúmenes de suero salino al 0.9%** y adminístrelo IV **en 1 h**
+        — despacio al principio; **vigile de cerca la anafilaxia**.
+  - type: "prose"
+    title: "⚠ Reacción al antiveneno"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Si aparecen prurito, urticaria, inquietud, fiebre, tos o dificultad
+      respiratoria: **DETENGA el antiveneno** y dé **adrenalina IM
+      0.01 mg/kg** (máx. **0.3 mg** en niños; ≈ 0.15 ml de 1:1000 en un
+      niño de 15 kg). Añada broncodilatadores, **clorfenamina 0.25 mg/kg** y
+      corticoides según necesidad. **Reinicie despacio** una vez estable.
+  - type: "prose"
+    title: "Dosis repetidas y cuidados de soporte"
+    markdown: |
+      - **Repita el antiveneno** a las **6 h** si reaparece un trastorno de la coagulación,
+        o a las **1–2 h** si sangra activamente o empeoran los signos neurológicos/
+        cardiovasculares. Repita si **no hay respuesta**.
+      - La **transfusión de sangre** habitualmente **no es necesaria** si se da
+        antiveneno. Los anticolinesterásicos pueden revertir los signos neurológicos con algunas
+        especies.
+      - **Opinión quirúrgica** ante una tumefacción grave, una extremidad sin pulso/dolorosa
+        o necrosis (escisión, fasciotomía, injerto cutáneo, traqueostomía).
+      - **Soporte:** líquidos VO/SNG según las necesidades (registre entradas/
+        salidas); analgesia; **eleve** la extremidad tumefacta; **antitetánica**;
+        antibióticos **solo** si hay necrosis de la herida; **evite las inyecciones IM**.
+      - **Vigile cada hora durante ≥ 24 h** — el envenenamiento puede progresar rápidamente.

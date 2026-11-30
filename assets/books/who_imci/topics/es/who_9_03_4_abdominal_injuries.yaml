@@ -1,0 +1,53 @@
+# translated-from-sha256: 35ea22f0da6f5c886c27bddd7ffec47b83a1cebedcc122c04b446b2801a32cb6
+topic:
+  id: "who-imci-9-3-4-abdominal-injuries"
+  title: "Traumatismos abdominales"
+  list_subtitle: "9.3.4 · no quirúrgico si está estable · FAST/TC · penetrante = cirugía"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "traumatismo abdominal", "traumatismo", "hemorragia interna", "pediátrico"]
+  aliases:
+  - "Traumatismo abdominal"
+  category: "medical"
+  page_number: 275
+  blocks:
+  - type: "prose"
+    title: "Piense en una pérdida de sangre interna"
+    highlight: true
+    markdown: |
+      El abdomen se lesiona con frecuencia en el politraumatismo. La **lesión esplénica** por
+      traumatismo cerrado y la **lesión hepática** por traumatismo penetrante son especialmente
+      frecuentes. Todo niño que sufra un accidente grave debe considerarse portador de una
+      lesión abdominal mientras no se demuestre lo contrario — las lesiones abdominales graves son
+      **potencialmente mortales por la pérdida de sangre interna**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - Una **herida penetrante** a través de la pared abdominal implica una posible
+        lesión de órganos intraabdominales; la perforación de la pared intestinal → peritonitis
+        en uno o dos días → **la cirugía es imprescindible**.
+      - Tenga especial cuidado con las lesiones **alrededor del ano** — las lesiones
+        rectales penetrantes pasan desapercibidas con facilidad.
+      - Busque **hematomas y traumatismos penetrantes**, ausculte los ruidos intestinales,
+        explore las fosas renales, busque sangre en la orina.
+      - La **ecografía FAST** a pie de cama detecta líquido libre y está cada vez más
+        disponible en el primer nivel de referencia; **donde hay TC**, la TC con contraste
+        es el estudio definitivo en un niño estable y **gradúa** la lesión de
+        órganos sólidos.
+      - Pida **AST/ALT** — su elevación sugiere una **lesión hepática**; una **amilasa** elevada
+        sugiere una lesión pancreática/duodenal.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - Valore la vía aérea y la respiración, dé oxígeno, valore la circulación, establezca un **acceso
+        IV**, extraiga sangre para **Hb, pruebas cruzadas, amilasa, AST/ALT**.
+      - **La lesión cerrada del bazo/el hígado en un niño hemodinámicamente ESTABLE se maneja
+        sin cirugía** (vía ATOMAC) — reposo en cama, observaciones y Hb seriadas,
+        transfusión hacia una **Hb ~7 g/dl**. La decisión de operar la determina la
+        **inestabilidad hemodinámica, no el grado en la TC.** **El manejo no
+        quirúrgico solo es seguro donde hay control seriado de la Hb, un banco de sangre
+        fiable y la capacidad de pasar rápidamente a cirugía** — si falta alguna
+        de estas, mantenga un **umbral más bajo para remitir u operar**.
+      - **Opere** si hay una herida **penetrante**, un niño **inestable** que no
+        responde a la reanimación, o peritonitis (lesión de víscera hueca).
+      - **Pida consejo quirúrgico urgente.**

@@ -1,0 +1,92 @@
+# translated-from-sha256: f6edcf483d39481667f72e7ccd2fa1b865699540a2c5750d5e0093ee3ff2eb6d
+topic:
+  id: "who-imci-1-3-assessment"
+  title: "Evaluación de los signos de urgencia y de prioridad"
+  list_subtitle: "1.3 · evalúe vía aérea/respiración + circulación"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · 2025 PALS/NRP / SSC peds 2020/2026 / Phoenix"
+  tags: ["evaluación", "vía aérea", "respiración", "circulación", "choque", "llenado capilar", "aiepi", "pediátrico"]
+  aliases:
+  - "Evaluación de urgencia"
+  - "Llenado capilar"
+  category: "medical"
+  page_number: 4
+  blocks:
+  - type: "prose"
+    title: "Evalúe la vía aérea y la respiración (A, B)"
+    highlight: true
+    markdown: |
+      - **¿Respiración obstruida?** Observe el movimiento de la pared torácica y
+        escuche si hay escaso paso de aire. El **estridor** indica
+        obstrucción.
+      - **¿Cianosis central?** Coloración azulada/violácea de la
+        **lengua y el interior de la boca**.
+      - **¿Respira el niño?** Mire y escuche.
+      - **¿Dificultad respiratoria grave?** Respiración muy trabajosa, rápida o
+        boqueante con
+        **tiraje, aleteo nasal, quejido**
+        o uso de músculos accesorios (cabeceo); el niño se cansa
+        con facilidad y no puede alimentarse.
+  - type: "prose"
+    title: "Evalúe la circulación — en busca de choque (C)"
+    highlight: true
+    markdown: |
+      Un niño en choque que necesita bolos de líquidos está **letárgico** con
+      **piel fría, llenado capilar prolongado, pulso rápido y débil, e hipotensión** — pero **la hipotensión es un signo TARDÍO**, así que no la espere.
+
+      - **¿Está fría la mano?** Si es así, siga evaluando el choque.
+      - **¿Llenado capilar prolongado?** Presione hasta blanquear la uña durante
+        **5 s**; cronometre la vuelta del color rosado. **Yema del dedo ≥ 3 s** o
+        **esternal ≥ 4 s** es anormal (los dos sitios no son
+        intercambiables). En un **entorno frío** — y posiblemente con
+        **piel oscura** — **el llenado central (esternal) puede ser más fiable**
+        (el frío ambiental prolonga el llenado periférico).
+      - **Tome el pulso — tarde ≤ 10 s:**
+        - **Recién nacido:** **ausculte** el precordio — la palpación es
+          poco fiable (el ECG es lo más preciso).
+        - **Lactante (< 1 año):** palpe el pulso **braquial** (o femoral)
+          — el radial es poco fiable en lactantes.
+        - **Niño:** palpe el radial; si no lo hay, el **carotídeo** o el
+          femoral.
+        - Un pulso **fuerte y no rápido** significa que **no está en choque**. Si **no hay
+          pulso claro** en ≤ 10 s, **inicie la RCP**.
+      - **Si se dispone de él:** un **lactato ≥ 2 mmol/L** hace sospechar
+        hipoperfusión tisular. (La recomendación "fuerte" de medirlo procede
+        de la SSC **del adulto**; la SSC **pediátrica** solo **sugiere**
+        medirlo y señala que puede **no estar disponible en entornos de
+        pocos recursos**.) La puntuación de sepsis **Phoenix** usa **> 5 mmol/L** para
+        la disfunción cardiovascular.
+      - **Presión arterial:** compare la PA sistólica con el **cuadro por edad
+        de abajo**. Puede haber choque con PA **normal**; una PA **muy baja**
+        significa choque. Si la habitación está fría, **fíese del pulso**.
+  - type: "table"
+    title: "PA sistólica normal por edad (mmHg)"
+    columns: ["Edad", "Sistólica (mmHg)"]
+    column_flex: [3, 2]
+    rows:
+    - cells: ["Prematuro", "55–75"]
+    - cells: ["0–3 meses", "65–85"]
+    - cells: ["3–6 meses", "70–90"]
+    - cells: ["6–12 meses", "80–100"]
+    - cells: ["1–3 años", "90–105"]
+    - cells: ["3–6 años", "95–110"]
+    - cells: ["6–12 años", "100–115"]
+  - type: "prose"
+    title: "Nivel de conciencia — AVPU"
+    markdown: |
+      Despierte al niño hablándole o sacudiéndole suavemente el brazo:
+      - **A — Alerta.**
+      - **V — responde a la Voz** (no está alerta pero responde = **letárgico**).
+      - **P — responde solo al Dolor** (Pain).
+      - **U — inconsciente** (Unconscious; ninguna respuesta).
+
+      Un niño que responde **solo al dolor, o que no responde**, está en
+      **coma** y necesita tratamiento de urgencia. Pregunte a la madre si el
+      niño ha estado **anormalmente somnoliento o difícil de despertar**.
+  - type: "prose"
+    title: "Flujo completo del triaje"
+    callout: true
+    markdown: |
+      - El flujo **ABCD** completo — incluidos el **coma / las convulsiones**
+        y la **deshidratación grave** — figura en el
+        cuadro [Triaje de todos los niños enfermos](topic:who-imci-chart2-triage)
+        (p.5).

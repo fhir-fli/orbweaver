@@ -1,0 +1,53 @@
+# translated-from-sha256: 2590b29792908bdb06f25b26bb0cebb953bd133183faa5c8ce7190105158858a
+topic:
+  id: "who-imci-9-2-5-hip-dislocation"
+  title: "Displasia del desarrollo de la cadera"
+  list_subtitle: "9.2.5 · Barlow + Ortolani · ecografía · arnés de Pavlik"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "DDC", "displasia de cadera", "Ortolani", "Barlow", "Pavlik", "pediátrico"]
+  aliases:
+  - "Displasia del desarrollo de la cadera"
+  - "Luxación congénita de cadera"
+  category: "medical"
+  page_number: 267
+  blocks:
+  - type: "prose"
+    title: "DDC — un espectro, no solo la luxación"
+    highlight: true
+    markdown: |
+      El término preferido es ahora **displasia del desarrollo de la cadera (DDC)** —
+      abarca desde la **displasia leve hasta la luxación franca** y **puede no estar presente al
+      nacer**. Cuando es **unilateral**: el miembro es corto, la abducción está limitada con
+      la cadera flexionada, y el pliegue cutáneo posterior es asimétrico.
+  - type: "prose"
+    title: "Cribado — Barlow + Ortolani"
+    markdown: |
+      Explore las caderas en **cada control del niño sano** de los primeros meses usando
+      **ambas** maniobras:
+      - **Ortolani** — reduce una cadera luxada (un **clic/resalte** cuando la
+        cabeza femoral entra en el acetábulo).
+      - **Barlow** — luxa una cadera inestable.
+
+      La exploración clínica sola tiene una **sensibilidad limitada** — combínela con
+      pruebas de imagen cuando haya factores de riesgo.
+  - type: "prose"
+    title: "Pruebas de imagen"
+    markdown: |
+      - **Se prefiere la ecografía en los lactantes < 6 meses** (la cadera aún no está
+        osificada).
+      - **Radiografía** una vez que la cabeza femoral se osifica (**~4–6 meses**).
+      - **Ecografía selectiva a las 4–6 semanas** si hay factores de riesgo — **presentación
+        de nalgas** o **antecedentes familiares de primer grado** — aunque la exploración
+        sea normal.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **< 6 meses:** el **arnés de Pavlik** es de **primera línea** (flexión +
+        abducción; ~90% de éxito en las caderas con Barlow positivo). **El doble pañal
+        NO es eficaz** — no confíe en él.
+      - **> 6 meses o fracaso del arnés:** **reducción cerrada** con anestesia
+        general + **yeso pelvipédico**.
+      - **Reducción abierta** si fracasa la reducción cerrada o si se presenta después de los
+        **18 meses**.
+      - **Valoración** por un cirujano con experiencia en cirugía pediátrica.

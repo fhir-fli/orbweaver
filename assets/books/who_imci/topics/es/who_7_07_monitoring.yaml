@@ -1,0 +1,26 @@
+# translated-from-sha256: 6a295d7321ac44b6cd735c6015d060b5d591f4f1fb2c6bd80407ec90db9d6ad6
+topic:
+  id: "who-imci-7-7-monitoring"
+  title: "Vigilancia de la calidad de la atención"
+  list_subtitle: "7.7 · auditoría de la mortalidad · ganancia de peso · Esfera"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["calidad de la atención", "DAG", "auditoría", "pediátrico"]
+  aliases:
+  - "Calidad de la atención en la DAG"
+  category: "medical"
+  page_number: 221
+  blocks:
+  - type: "prose"
+    title: "Dos controles de calidad"
+    highlight: true
+    markdown: |
+      Revise la calidad de la atención de la DAG mediante:
+      - la [auditoría de la mortalidad](topic:who-imci-7-7-1-mortality-audit) — ¿en qué momento del
+        ingreso se produjeron las muertes, y por qué?
+      - la [ganancia de peso durante la rehabilitación](topic:who-imci-7-7-2-weight-gain) —
+        ¿gana peso el niño de forma adecuada y, si no, por qué?
+
+      Siga también los **indicadores programáticos** estándar — **tasa de curación,
+      tasa de mortalidad, tasa de abandono (pérdida de seguimiento) y duración de la estancia**. Las
+      normas mínimas de **Esfera**: **curación > 75%**, **mortalidad < 10%**,
+      **abandono < 15%**.

@@ -1,0 +1,62 @@
+# translated-from-sha256: baeccb6debf3a451a90492d0a769fe2b37a8b529aae9684129e8e60f801ebfe6
+topic:
+  id: "who-imci-8-4-2-pcp"
+  title: "Neumonía por Pneumocystis (PCP)"
+  list_subtitle: "8.4.2 · sospéchela pronto · cotrimoxazol a dosis altas"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "PCP", "pneumocystis", "neumonía", "cotrimoxazol", "pediátrico"]
+  aliases:
+  - "PCP"
+  - "Neumonía por Pneumocystis jirovecii"
+  page_number: 244
+  blocks:
+  - type: "prose"
+    title: "Sospéchela pronto — la mortalidad es alta"
+    highlight: true
+    markdown: |
+      Sospeche una **PCP** en todo lactante VIH positivo con **neumonía grave**. Sin
+      tratamiento, la mortalidad es **muy alta** — trátela **lo antes posible**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - más probable en un niño **< 12 meses** (pico a los 4–6 meses)
+      - inicio **subagudo o agudo** de tos no productiva y dificultad
+        respiratoria
+      - **fiebre ausente o de bajo grado**
+      - **cianosis o hipoxia persistente**
+      - **mala respuesta** a 48 h de antibióticos de primera línea para la neumonía
+      - **lactato deshidrogenasa elevada**.
+
+      Cuadro típico: **dificultad respiratoria grave** (taquipnea, tiraje,
+      cianosis) con una **auscultación desproporcionadamente limpia** o signos difusos a la
+      auscultación y **saturación de oxígeno baja**. La radiografía de tórax es falsamente
+      negativa en el 10–20%, pero suele mostrar un patrón **intersticial difuso bilateral
+      «en vidrio deslustrado»**, sin adenopatías hiliares ni derrame. La PCP puede presentarse con
+      **neumotórax**. El esputo inducido y el aspirado nasofaríngeo ayudan a obtener
+      esputo.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **Cotrimoxazol a dosis altas — trimetoprima 15–20 mg/kg/día** (con
+        sulfametoxazol 75–100 mg/kg/día en la combinación fija),
+        **en 3–4 dosis divididas (cada 6–8 h) durante 3 semanas** (primera línea).
+        **Máximo 960 mg de trimetoprima al día.** Los 8 mg/kg
+        cada 8 h del texto impreso de 2013 son **24 mg/kg/día, por encima del techo de 20 mg/kg/día** —
+        añaden toxicidad medular, renal y de hipersensibilidad sin beneficio.
+      - **La misma dosis diaria total IV u oral.** Inicie por vía **IV** en la enfermedad grave
+        o la malabsorción y **pase a la vía oral con los mismos mg/kg** cuando
+        la neumonitis mejore, hasta completar 21 días.
+      - **Vigile durante todo el ciclo:** hemograma completo (supresión
+        medular), creatinina y potasio (hiperpotasemia), enzimas
+        hepáticas, y exantema o hipersensibilidad — cada semana, o más a menudo si
+        hay alteraciones. **Suspéndalo ante cualquier reacción significativa.**
+      - **Alternativas:** **pentamidina** (4 mg/kg una vez al día IV) ante una reacción
+        farmacológica grave; **atovacuona**, o **dapsona + TMP**, en la
+        PCP leve a moderada.
+      - **Corticoides** en la PCP **moderada/grave** (PaO₂ < 70 mmHg o
+        gradiente A–a > 35 mmHg) — inícielos **en las primeras 72 h**: prednisolona
+        **1–2 mg/kg/día**, luego en descenso.
+      - Tras el tratamiento, continúe la **profilaxis secundaria** (cotrimoxazol)
+        hasta que los CD4 superen el umbral para la edad, y asegúrese de que se da
+        el **TAR**.

@@ -1,0 +1,47 @@
+# translated-from-sha256: 264983c9228e34810daa31a4d2019790c56c9e40045ba610db7eb704a78aecb5
+topic:
+  id: "who-imci-7-5-4-continuing-diarrhoea"
+  title: "Diarrea continuada"
+  list_subtitle: "7.5.4 · giardia · cryptosporidium · lactosa"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["diarrea continuada", "DAG", "giardiasis", "cryptosporidium", "nitazoxanida", "intolerancia a la lactosa", "diarrea osmótica", "pediátrico"]
+  aliases:
+  - "Diarrea en la DAG"
+  category: "medical"
+  page_number: 219
+  blocks:
+  - type: "prose"
+    title: "Giardiasis"
+    highlight: true
+    markdown: |
+      Examine las heces al microscopio siempre que sea posible. Si se encuentran **quistes o
+      trofozoítos de Giardia lamblia**, dé **metronidazol
+      7.5 mg/kg cada 8 h durante 7 días**. Trate también si no puede hacerse la microscopía de heces
+      o si solo hay sospecha clínica de giardiasis. Donde
+      fracase el metronidazol (resistencia creciente), la **nitazoxanida** es una opción
+      **de segunda línea**.
+  - type: "prose"
+    title: "Cryptosporidium"
+    markdown: |
+      **Cryptosporidium** es una **causa frecuente de diarrea persistente** en
+      los niños con DAG y se asocia a **peores resultados**. Haga una
+      **tinción ácido-alcohol resistente modificada o una prueba de antígeno** donde sea posible; trate con
+      **nitazoxanida** donde la haya (la eficacia es limitada en el VIH/la inmunodepresión
+      grave — optimice la nutrición y el TAR).
+  - type: "prose"
+    title: "Intolerancia a la lactosa"
+    markdown: |
+      La diarrea se debe **solo rara vez** a intolerancia a la lactosa — diagnostíquela
+      solo si aparece una diarrea acuosa abundante **poco después de las tomas a base de
+      leche** y mejora claramente al reducir/suspender la leche.
+      (La F-75 de inicio ya es una toma baja en lactosa.) En casos excepcionales:
+      - **sustituya las tomas de leche por yogur o una fórmula infantil sin lactosa**
+      - **reintroduzca gradualmente las tomas de leche** en la fase de rehabilitación.
+  - type: "prose"
+    title: "Diarrea osmótica"
+    markdown: |
+      Sospeche una diarrea osmótica si **empeora mucho con la F-75
+      hiperosmolar** y **cesa al reducir el contenido de azúcar y la osmolalidad**:
+      - use **F-75 de inicio a base de cereal** (osmolalidad más baja), o una **F-75 de inicio
+        isotónica** comercial
+      - introduzca **gradualmente la F-100 de recuperación o el ATLC**.

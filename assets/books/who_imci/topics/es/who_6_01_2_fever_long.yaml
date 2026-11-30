@@ -1,0 +1,66 @@
+# translated-from-sha256: 2595810b468d8dd4b59996882dc859e84d94f502abc8ceed7657a16ccae046e6
+topic:
+  id: "who-imci-6-1-2-fever-long"
+  title: "Fiebre de más de 7 días"
+  list_subtitle: "6.1.2 · fiebre prolongada · Cuadro 19"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["fiebre prolongada", "TB", "VIH", "endocarditis", "brucelosis", "TB miliar", "pediátrico"]
+  aliases:
+  - "Fiebre prolongada"
+  category: "medical"
+  page_number: 153
+  blocks:
+  - type: "prose"
+    title: "Fiebre prolongada"
+    highlight: true
+    markdown: |
+      Hay muchas causas de fiebre prolongada — **conozca las causas más frecuentes
+      en su zona**. Investigue para hallar la causa más probable y luego trátela.
+      A veces se necesita un **«tratamiento de prueba»** (p. ej., ante una sospecha fundada de
+      TB o de infección por Salmonella); **la mejoría apoya** el
+      diagnóstico sospechado.
+  - type: "prose"
+    title: "Anamnesis y exploración"
+    markdown: |
+      Haga la anamnesis como en cualquier fiebre; **considere además el VIH, la TB y las
+      neoplasias**, que pueden causar fiebre persistente. Desvista por completo al niño
+      y explore todo el cuerpo en busca de: respiración rápida/tiraje torácico
+      (neumonía); rigidez de nuca/fontanela abombada (meningitis); articulación roja y dolorosa
+      (artritis séptica, fiebre reumática); exantema petequial/purpúrico
+      (meningococo, dengue); exantema maculopapular (viral, reacción farmacológica);
+      garganta inflamada (infección faríngea); oído rojo y doloroso con tímpano inmóvil
+      (otitis); ictericia o anemia (malaria, hepatitis, leptospirosis,
+      septicemia); dolor en la columna/las caderas/las articulaciones (artritis séptica); abdomen
+      doloroso (suprapúbico/lumbar — IVU). Algunas causas **no tienen signos de localización**
+      (septicemia, Salmonella, TB miliar, VIH, IVU).
+  - type: "prose"
+    title: "Pruebas de laboratorio"
+    markdown: |
+      - **frotis de sangre / prueba de diagnóstico rápido** de malaria (una prueba positiva en
+        una zona endémica no descarta otras causas)
+      - **hemograma completo** con plaquetas, y un frotis fino para la
+        morfología celular
+      - **análisis de orina** con microscopía
+      - **prueba de Mantoux** — a menudo **negativa** en la TB miliar, la desnutrición
+        grave o el VIH
+      - **radiografía de tórax**
+      - **hemocultivo**
+      - **prueba del VIH** si la fiebre dura > 30 días y se sospecha VIH
+      - **punción lumbar** para descartar meningitis si hay signos sugestivos.
+  - type: "prose"
+    title: "Diagnóstico diferencial"
+    markdown: |
+      Revise todas las enfermedades de los **Cuadros 16–18** (fiebre ≤ 7 días); además,
+      considere las causas de fiebre > 7 días del Cuadro 19.
+  - type: "table"
+    title: "Cuadro 19 · Otros diagnósticos diferenciales de la fiebre > 7 días"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Absceso** (profundo)", "Fiebre sin foco evidente; masa dolorosa o fluctuante; dolor local espontáneo o a la palpación; signos según la localización (subfrénico, del psoas, retroperitoneal, pulmonar, renal)"]
+    - cells: ["**Salmonella** (no tifoidea)", "Niño con drepanocitosis; osteomielitis o artritis en un lactante"]
+    - cells: ["**Endocarditis infecciosa**", "Pérdida de peso; esplenomegalia; anemia; soplo cardíaco o cardiopatía de base; petequias; hemorragias en astilla en los lechos ungueales; hematuria microscópica; acropaquias"]
+    - cells: ["**Fiebre reumática**", "Soplo cardíaco (puede cambiar con el tiempo); artritis/artralgias; insuficiencia cardíaca; pulso rápido persistente; roce pericárdico; corea; infección estreptocócica reciente conocida"]
+    - cells: ["**TB miliar**", "Pérdida de peso; anorexia, sudores nocturnos; hepatomegalia y/o esplenomegalia; tos; prueba de tuberculina negativa; antecedentes familiares de TB; patrón miliar fino en la radiografía de tórax"]
+    - cells: ["**Brucelosis**", "Fiebre crónica recurrente o persistente; malestar general; dolor musculoesquelético; lumbalgia o dolor de cadera; esplenomegalia; anemia; antecedente de beber leche sin hervir (importa la prevalencia local)"]
+    - cells: ["**Borreliosis** (fiebre recurrente)", "Dolor muscular y articular; ojos rojos; hepatoesplenomegalia; ictericia; exantema petequial; disminución de la conciencia; espiroquetas en el frotis de sangre (importa la prevalencia local)"]

@@ -1,0 +1,68 @@
+# translated-from-sha256: 5aed869affd45ec0fd23b23eb3c03c12a0861b9f7a9dbafb7e1e94a8f68a7f53
+topic:
+  id: "who-imci-8-3-1-vaccination"
+  title: "Vacunación"
+  list_subtitle: "8.3.1 · PAI completo + rotavirus/VPH/meningococo · CD4 para vacunas vivas"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "vacunación", "BCG", "sarampión", "rotavirus", "VPH", "PAI", "pediátrico"]
+  aliases:
+  - "Vacunación en el VIH"
+  category: "medical"
+  page_number: 240
+  blocks:
+  - type: "prose"
+    title: "Dé el calendario completo del PAI"
+    highlight: true
+    markdown: |
+      Los niños expuestos al VIH e infectados deben recibir **todas** las vacunas del PAI —
+      incluidas las de **Hib**, **neumococo** y (añadidas desde 2013) **rotavirus,
+      varicela, VPH y meningococo** — según los calendarios nacionales y los del
+      niño inmunodeprimido. Las vacunas **inactivadas** son seguras; algunas vacunas
+      **vivas** requieren comprobar los CD4 (abajo).
+  - type: "prose"
+    title: "Sarampión / SRP"
+    markdown: |
+      Por el mayor riesgo de sarampión precoz y grave, dé una dosis precoz
+      de la vacuna contra el sarampión a los **6 meses** y una segunda **después de los 9 meses** (en entornos
+      con sarampión endémico). Los niños vacunados **antes de un TAR eficaz** deben
+      recibir **dos dosis de SRP adecuadamente espaciadas una vez establecido el TAR**,
+      **salvo que estén gravemente inmunodeprimidos** (CD4 < 15% o < 200/mm³).
+  - type: "prose"
+    title: "Vacunas nuevas / ampliadas"
+    markdown: |
+      - **Rotavirus:** désela a los lactantes infectados/expuestos al VIH **con independencia de
+        los CD4**.
+      - **Varicela** (seronegativos para el VVZ, 1–8 años): désela si **CD4 > 15%**;
+        **contraindicada** si los CD4 son bajos.
+      - **VPH:** use una **pauta de 3 dosis** (0, 1–2 meses, ≥ 6 meses) en todos los niños
+        con VIH (no la pauta de 2 dosis del inmunocompetente).
+      - **Neumococo:** tras la serie primaria de VNC, dé **VNC20
+        o VPN23** adicional a partir de los **2 años de edad**.
+      - **Meningococo:** MenACWY a partir de los **2 meses de edad** (antes que en el
+        calendario general).
+  - type: "prose"
+    title: "BCG — precaución, no contraindicación absoluta"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Los lactantes con VIH tienen riesgo de **enfermedad diseminada por BCG**. **NO**
+      dé la BCG a los niños con **VIH sintomático o inmunodepresión grave**.
+      El SAGE (2017) permite **considerar** la BCG en un niño con VIH que está
+      **clínicamente bien e inmunológicamente estable con TAR**, sobre todo en
+      entornos con alta carga de TB. Como no siempre puede identificarse a los lactantes infectados
+      al nacer, la BCG se sigue dando al nacer a todos los lactantes en las zonas con mucha TB y VIH
+      salvo a los que se sabe que están infectados.
+  - type: "prose"
+    title: "Fiebre amarilla — umbral de CD4"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      La vacuna contra la fiebre amarilla es una vacuna **viva** — **contraindicada** en
+      los niños con **VIH sintomático** o **CD4 < 15%**. Puede considerarse en
+      un niño asintomático con CD4 adecuados si el riesgo de exposición es alto.

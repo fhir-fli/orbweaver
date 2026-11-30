@@ -1,0 +1,201 @@
+# translated-from-sha256: 8bfab3f06397ed2379dd51fdebdc14845ab6f1d16510600c9845c257df32ea20
+topic:
+  id: "who-imci-6-2-1-severe-malaria"
+  title: "Malaria grave"
+  list_subtitle: "6.2.1 · artesunato parenteral · complicaciones"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["malaria grave", "malaria cerebral", "artesunato", "artesunato rectal", "FEAST", "bolos de líquidos", "hipoglucemia", "anemia grave", "pediátrico"]
+  aliases:
+  - "Malaria grave"
+  - "Malaria cerebral"
+  category: "medical"
+  page_number: 156
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      La malaria grave — habitualmente por **Plasmodium falciparum** — es potencialmente mortal.
+      Empieza con **fiebre y a menudo vómitos**, y los niños pueden empeorar
+      rápidamente en **1–2 días** hasta el **coma (malaria cerebral)** o la postración,
+      las convulsiones, la anemia grave, la dificultad respiratoria (acidosis) y la
+      hipoglucemia.
+  - type: "prose"
+    title: "Diagnóstico — características de la malaria grave"
+    markdown: |
+      Un cambio de comportamiento, confusión, somnolencia o alteración de la conciencia
+      con debilidad generalizada sugiere **malaria cerebral**. Características principales:
+      - **convulsiones múltiples generalizadas** — más de dos en 24 h
+      - **alteración de la conciencia**, incluido el coma del que no se le puede despertar
+      - **postración** — no puede caminar ni sentarse sin ayuda
+      - **respiración profunda y trabajosa (acidótica)**
+      - **edema pulmonar** (clínico o radiológico)
+      - **sangrado anormal**
+      - **ictericia** junto con disfunción de otro órgano vital
+      - **palidez intensa**
+      - **colapso circulatorio / choque** — PA sistólica < 50 mmHg
+      - **hemoglobinuria** (orina oscura).
+  - type: "prose"
+    title: "Hallazgos de laboratorio"
+    markdown: |
+      - **hipoglucemia** — glucemia < 2.5 mmol/L (< 45 mg/dl), o
+        < 3.0 mmol/L en la desnutrición grave; mídala en todos los niños con signos
+        de malaria grave
+      - **hiperparasitemia** — > 100 000/µl (2.5%) en zonas de baja transmisión
+        o > 20% en zonas de alta transmisión
+      - **anemia grave** — EVF (hematocrito) < 15%, Hb < 5 g/dl
+      - **lactato sanguíneo alto** (> 5 mmol/L); **creatinina alta** (> 265 µmol/L)
+      - **punción lumbar** para descartar una meningitis bacteriana en un niño con
+        malaria grave y alteración de la conciencia/coma (salvo contraindicación).
+
+      Si se sospecha malaria grave y el frotis es negativo, haga una **PDR** (prueba de diagnóstico rápido).
+      Una prueba positiva la confirma, pero siga buscando otras enfermedades graves
+      (sobre todo una infección bacteriana grave). Si la PDR es negativa, la malaria es
+      poco probable — busque otro diagnóstico.
+  - type: "prose"
+    title: "Medidas de urgencia — en la primera hora"
+    callout: true
+    markdown: |
+      - **Inconsciente:** coloque una **sonda nasogástrica** y aspire el estómago
+        para reducir el riesgo de aspiración; mantenga la vía aérea abierta; posición de recuperación.
+      - **Mida y corrija la hipoglucemia.**
+      - **Trate las convulsiones** con diazepam rectal o IV ([Cuadro 9](topic:who-imci-chart9-diazepam));
+        **no** dé anticonvulsivos profilácticos.
+      - **Inicie un antimalárico eficaz** (abajo).
+      - **Hiperpirexia** → paracetamol o ibuprofeno para bajar la temperatura
+        por debajo de 39 °C.
+      - Busque y trate la **deshidratación** y la **anemia grave**; establezca una
+        observación periódica de los signos vitales y neurológicos.
+  - type: "prose"
+    title: "🛑 NO dé bolos de líquidos (FEAST)"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **NO dé bolos rápidos de líquidos** a un niño con malaria grave y
+      signos de **mala perfusión** (extremidades frías, pulso débil,
+      taquicardia) **salvo que** cumpla los criterios estrictos de
+      **choque descompensado (hipotensión)**. En el ensayo **FEAST**, los bolos
+      de líquidos **aumentaron la mortalidad** en niños africanos febriles con
+      choque compensado (la mayoría tenía malaria). Dé **solo líquidos de mantenimiento**,
+      y corrija la **anemia grave con transfusión de sangre** en lugar de
+      cristaloides.
+  - type: "prose"
+    title: "Tratamiento antimalárico"
+    markdown: |
+      Si la confirmación va a tardar > 1 h, **inicie el tratamiento antes** de que se confirme
+      el diagnóstico. **El artesunato parenteral es el fármaco de elección**; dé cualquier
+      fármaco parenteral durante **al menos 24 h** (aunque pudiera tolerar la vía oral
+      antes), y luego complete un ciclo completo de TCA oral.
+      - **Artesunato** (el fármaco de elección): **3 mg/kg IV o IM** por dosis en
+        niños **< 20 kg**; **2.4 mg/kg** en niños **≥ 20 kg** y adultos
+        — al ingreso, luego a las **12 h y 24 h**, luego **una vez al día**. (Los niños
+        más pequeños necesitan la dosis más alta para alcanzar la misma exposición al fármaco.)
+      - **Quinina — solo si no hay artesunato.** **Dosis de carga de 20 mg/kg**
+        (sal) en infusión en 10 ml/kg de líquido IV durante **2–4 h**; luego, **8 h
+        después del inicio de la dosis de carga**, **10 mg/kg en 2 h**, repetida
+        **cada 8 h** hasta pasar a la vía oral. **La velocidad no debe superar 5 mg/kg/h; nunca la dé
+        en bolo.** Si la vía IV es imposible, dé la dosis de carga como **dos inyecciones IM de 10 mg/kg**
+        en la cara anterior del muslo. La quinina **agrava la
+        hipoglucemia** y requiere **monitorización cardíaca**; **el artesunato es
+        muy superior** (AQUAMAT — menor mortalidad, menos secuelas
+        neurológicas).
+      - **Arteméter: 3.2 mg/kg IM** al ingreso, luego **1.6 mg/kg al día**
+        (use una jeringa de tuberculina de 1 ml para el volumen pequeño; la absorción puede ser
+        irregular — úselo solo si no hay artesunato/quinina).
+      - **Luego complete** un ciclo completo de TCA, p. ej., arteméter–lumefantrina,
+        artesunato + amodiaquina, artesunato + sulfadoxina–pirimetamina, o
+        dihidroartemisinina + piperaquina.
+  - type: "prose"
+    title: "Artesunato rectal previo a la referencia (entornos periféricos)"
+    callout: true
+    markdown: |
+      Donde **no pueda darse de inmediato** el tratamiento parenteral y la referencia
+      vaya a tardar **> 6 h**, dé una sola dosis de **artesunato rectal 10 mg/kg** a
+      un niño **< 6 años** y **remita con urgencia**. **NO sustituye**
+      al tratamiento definitivo — el niño debe recibir igualmente **artesunato
+      parenteral más un ciclo completo de TCA oral** en el centro de referencia, y su
+      beneficio depende de que **la cadena de referencia se complete de verdad**
+      (CARAMAL).
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      - **Cuidados de enfermería** meticulosos, sobre todo en los pacientes inconscientes.
+      - Dé las **necesidades diarias de líquidos** y vigile con cuidado el estado hídrico
+        (lleve un registro de entradas y salidas).
+      - **Alimentación por SNG** si el niño no puede alimentarse durante > 1–2 días (preferible a
+        los líquidos IV prolongados).
+      - **Evite los fármacos perjudiciales** — corticoides, dextrano de bajo peso molecular,
+        otros antiinflamatorios.
+  - type: "prose"
+    title: "Complicación — malaria cerebral y convulsiones"
+    markdown: |
+      - **Malaria cerebral (coma):** vigile la conciencia con la escala **AVPU** o una
+        escala de coma local; **descarte la hipoglucemia** (mida la glucemia) y la
+        **meningitis bacteriana** (PL si no hay contraindicación; si no puede hacer
+        una PL, dé antibióticos para la meningitis bacteriana); vigile todos los signos vitales.
+      - **Convulsiones** (frecuentes antes/después del coma; pueden ser sutiles — nistagmo,
+        sacudidas de un miembro, un patrón respiratorio irregular): dé **diazepam**;
+        busque/trate la **hipoglucemia**; use **fenobarbital solo para las convulsiones activas
+        y repetidas** que no se controlan con diazepam. **NO dé
+        fenobarbital profiláctico** — aumenta la depresión respiratoria
+        y la mortalidad (ensayo keniano de malaria cerebral). Paracetamol si la
+        temperatura es ≥ 39 °C.
+  - type: "prose"
+    title: "Complicación — hipoglucemia"
+    markdown: |
+      Glucemia < 2.5 mmol/L (< 45 mg/dl), o < 3.0 mmol/L en la desnutrición
+      aguda grave; frecuente en los niños < 3 años, los que tienen convulsiones
+      o hiperparasitemia, y los comatosos — puede **simular una malaria
+      cerebral**.
+      - Dé **2 ml/kg de glucosa (dextrosa) al 10% IV** ([Cuadro 10](topic:who-imci-chart10-glucose)).
+        Si no hay vía IV, désela por vía **intraósea** o **azúcar sublingual**; vuelva a medir
+        a los 20–30 min y repita si sigue baja (< 2.5 mmol/L, o < 3.0 en la
+        desnutrición grave).
+      - **Prevenga** nuevas hipoglucemias en un niño inconsciente con **dextrosa al
+        10%** en la infusión de mantenimiento (añada 20 ml de glucosa al 50% a
+        80 ml de suero salino al 0.9% o Ringer lactato); no supere las necesidades de líquidos
+        de mantenimiento. Cuando el niño pueda comer, **suspenda la vía IV y aliméntelo** (por SNG si
+        es necesario); continúe midiendo la glucemia.
+  - type: "prose"
+    title: "Complicación — anemia grave"
+    markdown: |
+      Palidez intensa con pulso rápido, dificultad para respirar, confusión o
+      inquietud; vigile la **insuficiencia cardíaca** (galope, hepatomegalia, rara vez
+      edema pulmonar). **Transfunda** lo antes posible:
+      - a **todos** los niños con **EVF ≤ 12% o Hb ≤ 4 g/dl**
+      - **menos grave** (EVF 12–15%; Hb 4–5) **con** choque, alteración de la
+        conciencia, acidosis respiratoria, insuficiencia cardíaca o parasitemia muy
+        alta (> 20%).
+
+      Dé **10 ml/kg de concentrado de hematíes o 20 ml/kg de sangre total en 3–4 h**. Controle
+      la FR y el pulso cada 15 min — si cualquiera aumenta (sobrecarga de líquidos), dé **furosemida
+      IV 1–2 mg/kg** (máx. 20 mg). En los niños con desnutrición grave,
+      dé **sangre total 10 ml/kg** (no 20) una vez, y no la repita. Dé un
+      comprimido diario de **hierro–folato** o jarabe de hierro durante **14 días**.
+  - type: "prose"
+    title: "Complicación — dificultad respiratoria (acidosis), choque, aspiración"
+    markdown: |
+      - **Dificultad respiratoria (acidosis)** — respiración profunda y trabajosa con
+        auscultación pulmonar limpia: dé **oxígeno**; corrija las causas reversibles (deshidratación,
+        anemia grave); vigile.
+      - **Choque** (extremidades frías, pulso rápido y débil, relleno capilar > 3 s):
+        sugiere una **septicemia sobreañadida** — obtenga un hemocultivo y dé
+        **tratamiento antimalárico y antibiótico** para la septicemia
+        ([§6.5](topic:who-imci-6-5-septicaemia)). **No dé bolos de líquidos a un
+        niño compensado (normotenso)** (vea la alerta FEAST de arriba); reserve
+        los bolos para el **choque descompensado con hipotensión**.
+      - La **neumonía por aspiración** puede ser **mortal** — trátela de inmediato: coloque al niño
+        de lado, con la cabeza elevada 30°; dé oxígeno si SpO₂ ≤ 90%, cianosis, tiraje
+        intenso o FR ≥ 70/min.
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      Compruebe la velocidad de la infusión IV cada hora; los niños con extremidades frías, hipoglucemia,
+      acidosis o coma profundo tienen el mayor riesgo de muerte y necesitan una
+      observación estrecha. Vigile la **conciencia y las convulsiones**, la temperatura,
+      el pulso, la FR (y la PA si es posible) al menos cada **6 h durante 48 h**, y la
+      **glucemia cada 3 h** hasta que esté plenamente consciente. Lleve un registro cuidadoso
+      de las entradas y salidas de líquidos; evite la sobreinfusión (use una bureta/cámara).

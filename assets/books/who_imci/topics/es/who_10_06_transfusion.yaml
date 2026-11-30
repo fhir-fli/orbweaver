@@ -1,0 +1,32 @@
+# translated-from-sha256: c2d83e8033b892a700227dfdefe4b246e6b3f828a98cdc240020803affa14bf2
+topic:
+  id: "who-imci-10-6-transfusion"
+  title: "Transfusión de sangre"
+  list_subtitle: "10.6 · conservación · indicaciones · administración · reacciones"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["cuidados de soporte", "transfusión de sangre", "reacción transfusional", "pediátrico"]
+  aliases:
+  - "Transfusión de sangre"
+  category: "medical"
+  page_number: 308
+  blocks:
+  - type: "prose"
+    title: "Transfunda solo cuando sea imprescindible"
+    highlight: true
+    markdown: |
+      La sangre puede ser el **vehículo de transmisión de infecciones**, así que dé una
+      transfusión **solo cuando sea imprescindible**. Esta sección explica cuándo y cómo hacerlo
+      de forma segura.
+  - type: "prose"
+    title: "Esta sección incluye"
+    markdown: |
+      - [Conservación de la sangre](topic:who-imci-10-6-1-storage) — cribado, caducidad y
+        tiempo fuera de la nevera.
+      - [Problemas de la transfusión de sangre](topic:who-imci-10-6-2-problems) —
+        infecciones transmisibles.
+      - [Indicaciones de la transfusión de sangre](topic:who-imci-10-6-3-indications) —
+        las cinco indicaciones generales.
+      - [Administración de una transfusión de sangre](topic:who-imci-10-6-4-giving) — comprobaciones antes,
+        durante y después.
+      - [Reacciones transfusionales](topic:who-imci-10-6-5-reactions) — leves,
+        moderadamente graves y potencialmente mortales.

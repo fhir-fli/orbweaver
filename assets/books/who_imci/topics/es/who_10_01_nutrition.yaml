@@ -1,0 +1,29 @@
+# translated-from-sha256: 551e6ccc91ece2d84de1d538c884397f168270404799fcd1449272d3f2182d37
+topic:
+  id: "who-imci-10-1-nutrition"
+  title: "Manejo nutricional"
+  list_subtitle: "10.1 · lactancia materna · alimentación del niño enfermo"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["cuidados de soporte", "nutrición", "lactancia materna", "alimentación", "pediátrico"]
+  aliases:
+  - "Manejo nutricional"
+  - "Alimentación"
+  category: "medical"
+  page_number: 294
+  blocks:
+  - type: "prose"
+    title: "Una buena alimentación ayuda a la recuperación"
+    highlight: true
+    markdown: |
+      Una buena nutrición favorece la recuperación de la enfermedad y protege frente a nuevas
+      enfermedades. El personal de salud debe seguir los consejos de las
+      secciones de consejería nutricional, y una **tarjeta para la madre** con dibujos puede
+      ayudarla a llevarse los consejos a casa como recordatorio.
+  - type: "prose"
+    title: "Esta sección incluye"
+    markdown: |
+      - [Apoyo a la lactancia materna](topic:who-imci-10-1-1-breastfeeding) —
+        valoración de una toma, superación de dificultades, el lactante de bajo peso al nacer o
+        enfermo, y los lactantes que no pueden mamar.
+      - [Manejo nutricional de los niños enfermos](topic:who-imci-10-1-2-sick-nutrition)
+        — principios de la alimentación del niño enfermo, comidas de recuperación y alimentación por edad.

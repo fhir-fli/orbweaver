@@ -1,0 +1,26 @@
+# translated-from-sha256: afdee8abf337adfe8c58bc8ab561a6ae7680b4dee274966f4749842c6ccd64b0
+topic:
+  id: "who-imci-9-5-infections"
+  title: "Infecciones que requieren cirugía"
+  list_subtitle: "9.5 · absceso · osteomielitis · artritis séptica · piomiositis"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "absceso", "osteomielitis", "artritis séptica", "pediátrico"]
+  aliases:
+  - "Infecciones quirúrgicas"
+  category: "medical"
+  page_number: 287
+  blocks:
+  - type: "prose"
+    title: "Pus que hay que drenar"
+    highlight: true
+    markdown: |
+      Estas infecciones acumulan **pus** y en general necesitan **drenaje** además
+      de antibióticos — aunque **no todos los casos necesitan una operación**: un
+      absceso simple bien drenado puede necesitar poco antibiótico, la aspiración con aguja
+      puede sustituir al lavado abierto en muchas articulaciones sépticas, y la piomiositis precoz puede
+      resolverse solo con antibióticos.
+      - [Absceso](topic:who-imci-9-5-1-abscess) — colección de pus en cualquier lugar.
+      - [Osteomielitis](topic:who-imci-9-5-2-osteomyelitis) — infección ósea.
+      - [Artritis séptica](topic:who-imci-9-5-3-septic-arthritis) — infección
+        articular.
+      - [Piomiositis](topic:who-imci-9-5-4-pyomyositis) — pus dentro del músculo.

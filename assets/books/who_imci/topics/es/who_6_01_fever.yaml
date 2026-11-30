@@ -1,0 +1,38 @@
+# translated-from-sha256: 8253d0a4fe6256bf9bdaf5aec22920052d0fa0f31126f2d59fafbe916599bb7f
+topic:
+  id: "who-imci-6-1-fever"
+  title: "Niño que consulta por fiebre"
+  list_subtitle: "6.1 · cuatro categorías de fiebre"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["fiebre", "diagnóstico diferencial", "malaria", "meningitis", "sarampión", "dengue", "pediátrico"]
+  aliases:
+  - "Fiebre"
+  category: "medical"
+  page_number: 149
+  blocks:
+  - type: "prose"
+    title: "Sobre este capítulo"
+    highlight: true
+    markdown: |
+      Este capítulo abarca las enfermedades más importantes que causan fiebre en
+      niños de **2 meses – 5 años**. El objetivo principal es **diferenciar las
+      infecciones graves y tratables de las enfermedades febriles leves y autolimitadas**.
+      Las enfermedades febriles de los **lactantes pequeños < 2 meses** se tratan
+      en el [§3](topic:who-imci-3-6-danger-signs).
+  - type: "prose"
+    title: "Cuatro categorías de fiebre"
+    markdown: |
+      Clasifique a todo niño febril en uno de cuatro grupos:
+      - **Infección con signos no localizados** (Cuadro 16) — malaria,
+        septicemia, fiebre tifoidea, IVU, VIH.
+      - **Infección con signos de localización** (Cuadro 17) — meningitis, otitis,
+        mastoiditis, osteomielitis, artritis séptica, neumonía, etc.
+      - **Fiebre con exantema** (Cuadro 18) — sarampión, otras virales, dengue,
+        fiebre recurrente, tifus.
+      - **Fiebre que dura > 7 días** (Cuadro 19).
+
+      Algunas causas son **regionales** (malaria, dengue, fiebre recurrente),
+      **estacionales**, o aparecen en **epidemias** (meningitis meningocócica,
+      tifus). Divida el manejo según la duración: **≤ 7 días**
+      ([§6.1.1](topic:who-imci-6-1-1-fever-7days)) y **> 7 días**
+      ([§6.1.2](topic:who-imci-6-1-2-fever-long)).

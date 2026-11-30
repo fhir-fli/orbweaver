@@ -1,0 +1,45 @@
+# translated-from-sha256: b4d4454b0347fa618fe761b45e9d8826ee375f6a7d6f97e5f2a470cf6350946c
+topic:
+  id: "who-imci-3-3-routine-care"
+  title: "Cuidados de rutina del recién nacido"
+  list_subtitle: "3.3 · calor, alimentación, vitamina K, cuidado del cordón y de los ojos, vacunas"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2022 WHO cord care)"
+  tags: ["cuidados de rutina", "recién nacido", "vitamina k", "lactancia materna", "vacunación", "cuidado del cordón", "pediátrico"]
+  aliases:
+  - "Cuidados de rutina"
+  category: "medical"
+  page_number: 50
+  blocks:
+  - type: "prose"
+    title: "Se aplica a todo recién nacido"
+    highlight: true
+    markdown: |
+      Estos cuidados de rutina se aplican a **todos los recién nacidos** — tanto los nacidos en el
+      hospital como los nacidos fuera y traídos después.
+  - type: "prose"
+    title: "La primera hora"
+    markdown: |
+      - Mantenga al bebé **piel con piel** sobre el pecho de la madre (o a su lado)
+        en una habitación **cálida y sin corrientes de aire**.
+      - **Inicie la lactancia materna en la primera hora**, en cuanto el bebé
+        muestre disposición para alimentarse.
+      - Deje que el lactante **mame a demanda** si puede succionar.
+  - type: "prose"
+    title: "Vitamina K, cuidado del cordón y de los ojos"
+    markdown: |
+      - Dé **vitamina K (fitomenadiona) IM** a todos los recién nacidos **una vez**:
+        - **1 mg** (ampolla de 1 mg/0.5 ml o de 1 mg/ml) — **no** use una
+          ampolla de 10 mg/ml.
+        - Lactantes **≤ 1500 g: 0.3–0.5 mg/kg IM** (**no** se recomienda una dosis única
+          **IV** en los prematuros).
+      - Mantenga el **cordón umbilical limpio y seco**. Donde tradicionalmente se apliquen
+        sustancias nocivas al muñón, use en su lugar **clorhexidina al 4%**
+        (digluconato de clorhexidina al 7.1%).
+      - **Gotas o pomada oftálmica antiséptica** en **ambos ojos**, según
+        las guías nacionales — p. ej., **tetraciclina al 1%**, **eritromicina
+        al 0.5%** o **povidona yodada al 2.5%**.
+  - type: "prose"
+    title: "Vacunación"
+    markdown: |
+      Administre las vacunas **antipoliomielítica oral, contra la hepatitis B y BCG**, según
+      las guías nacionales.

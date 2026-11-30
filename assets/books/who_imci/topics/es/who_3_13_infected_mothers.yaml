@@ -1,0 +1,21 @@
+# translated-from-sha256: aba045a4853833e91a99ab24ee208b5b64362048c9e04d041640ddca0c78f691
+topic:
+  id: "who-imci-3-13-infected-mothers"
+  title: "Lactantes de madres con infecciones"
+  list_subtitle: "3.13 · sífilis · tuberculosis · VIH"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["infección congénita", "sífilis", "tuberculosis", "vih", "recién nacido", "pediátrico"]
+  aliases:
+  - "Lactantes de madres infectadas"
+  category: "medical"
+  page_number: 67
+  blocks:
+  - type: "prose"
+    title: "Lactantes de madres con infecciones"
+    highlight: true
+    markdown: |
+      Manejo de los lactantes nacidos de madres con:
+      - **Sífilis congénita**
+        ([§3.13.1](topic:who-imci-3-13-1-syphilis))
+      - **Tuberculosis** ([§3.13.2](topic:who-imci-3-13-2-tb))
+      - **Infección por VIH** ([§3.13.3](topic:who-imci-3-13-3-hiv))

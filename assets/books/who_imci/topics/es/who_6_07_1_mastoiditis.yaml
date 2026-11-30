@@ -1,0 +1,47 @@
+# translated-from-sha256: dc4098140543622fc1e3b02020c971013f8021e287ce6a79bc922b9f8a63faa3
+topic:
+  id: "who-imci-6-7-1-mastoiditis"
+  title: "Mastoiditis"
+  list_subtitle: "6.7.1 · tumefacción dolorosa detrás de la oreja"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["mastoiditis", "cloxacilina", "ceftriaxona", "absceso cerebral", "pediátrico"]
+  aliases:
+  - "Mastoiditis"
+  category: "medical"
+  page_number: 182
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una **infección bacteriana de la apófisis mastoides** detrás de la oreja. Sin
+      tratamiento puede causar **meningitis y absceso cerebral**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Características clave:
+      - **fiebre alta**
+      - **tumefacción dolorosa detrás de la oreja** (que desplaza la oreja hacia delante).
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Cloxacilina o flucloxacilina IV o IM 50 mg/kg cada 6 h** — o
+        **ceftriaxona** — hasta que el niño mejore, con un ciclo total de
+        **10 días**.
+      - **Sin respuesta en 48 h**, o si el niño empeora → remita a un
+        cirujano especialista para **incisión y drenaje de los abscesos mastoideos o
+        mastoidectomía**.
+      - **Donde sea posible, haga una TC** para buscar un **absceso
+        subperióstico** o **complicaciones intracraneales** (que cambian el manejo
+        quirúrgico).
+      - **Signos de meningitis o absceso cerebral** → dé el tratamiento antibiótico como
+        en el [§6.3](topic:who-imci-6-3-meningitis) y remita de inmediato a un hospital
+        especializado.
+  - type: "prose"
+    title: "Cuidados de soporte y vigilancia"
+    markdown: |
+      - **Fiebre alta ≥ 39 °C** que causa malestar → paracetamol.
+      - Control de enfermería al menos **cada 6 h**, del médico al menos una vez al día. Si el
+        niño responde mal — disminución de la conciencia, convulsión o signos neurológicos
+        focales — considere una **meningitis o un absceso cerebral**
+        ([§6.3](topic:who-imci-6-3-meningitis)).

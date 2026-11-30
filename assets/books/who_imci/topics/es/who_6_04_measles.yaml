@@ -1,0 +1,31 @@
+# translated-from-sha256: 7acc49ebde81b063237152ca7c8fc6616c5eda57f65dfb02f53fed97140b73bf
+topic:
+  id: "who-imci-6-4-measles"
+  title: "Sarampión"
+  list_subtitle: "6.4 · exantema + fiebre + tos/coriza/ojos rojos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["sarampión", "vitamina A", "exantema", "vacunación", "pediátrico"]
+  aliases:
+  - "Sarampión"
+  category: "medical"
+  page_number: 174
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una **enfermedad viral muy contagiosa** con complicaciones graves
+      (incluida la **ceguera** en los niños con déficit previo de vitamina A)
+      y una mortalidad alta. Es **rara en los lactantes < 3 meses**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Diagnostique sarampión si el niño tiene **todos** los siguientes:
+      - **fiebre** (a veces con una convulsión febril), **y**
+      - un **exantema maculopapular generalizado**, **y**
+      - **uno de:** tos, rinorrea u ojos rojos.
+
+      En los niños con **VIH**, algunos de estos signos pueden faltar y el
+      diagnóstico puede ser difícil. Luego clasifíquelo como **grave complicado**
+      ([§6.4.1](topic:who-imci-6-4-1-severe-measles)) o **no grave**
+      ([§6.4.2](topic:who-imci-6-4-2-nonsevere-measles)).

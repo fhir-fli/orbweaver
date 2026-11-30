@@ -1,0 +1,35 @@
+# translated-from-sha256: 9d1cfa8921a40a27e6246b048d4e6f2e0f028203fa1f2a8f06f3181ecae1aaa1
+topic:
+  id: "who-imci-9-4-abdominal"
+  title: "Problemas abdominales"
+  list_subtitle: "9.4 · dolor · apendicitis · obstrucción · hernia"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 (no change)"
+  tags: ["cirugía", "abdominal", "abdomen agudo", "hernia", "pediátrico"]
+  aliases:
+  - "Problemas abdominales"
+  - "Abdomen agudo"
+  category: "medical"
+  page_number: 281
+  blocks:
+  - type: "prose"
+    title: "Causas quirúrgicas del abdomen agudo"
+    highlight: true
+    markdown: |
+      La mayor parte del dolor abdominal se debe a **infecciones digestivas**, pero algunas causas
+      requieren cirugía. **El dolor que dura > 4 h debe considerarse una posible
+      urgencia abdominal.**
+  - type: "prose"
+    title: "Esta sección abarca"
+    markdown: |
+      - [Dolor abdominal](topic:who-imci-9-4-1-abdominal-pain) — las tres
+        preguntas; peritonitis.
+      - [Apendicitis](topic:who-imci-9-4-2-appendicitis)
+      - [Obstrucción intestinal (después del periodo neonatal)](topic:who-imci-9-4-3-bowel-obstruction)
+      - [Invaginación intestinal](topic:who-imci-9-4-4-intussusception) — heces en jalea
+        de grosella.
+      - [Hernia umbilical](topic:who-imci-9-4-5-umbilical-hernia)
+      - [Hernia inguinal](topic:who-imci-9-4-6-inguinal-hernia)
+      - [Hernia incarcerada](topic:who-imci-9-4-7-incarcerated-hernia)
+      - [Torsión testicular](topic:who-imci-9-4-8-testicular-torsion) —
+        rescate contrarreloj.
+      - [Prolapso rectal](topic:who-imci-9-4-9-rectal-prolapse)

@@ -1,0 +1,24 @@
+# translated-from-sha256: 382e71c67933df51510595b37a2f10434579060cdfe272ef07e30ef664c8c11d
+topic:
+  id: "who-imci-4-3-complications"
+  title: "Complicaciones de la neumonía"
+  list_subtitle: "4.3 · derrame/empiema · absceso · neumotórax"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["complicaciones de la neumonía", "empiema", "absceso pulmonar", "neumotórax", "septicemia", "respiratorio", "pediátrico"]
+  aliases:
+  - "Complicaciones de la neumonía"
+  category: "medical"
+  page_number: 88
+  blocks:
+  - type: "prose"
+    title: "Complicaciones de la neumonía"
+    highlight: true
+    markdown: |
+      La **septicemia** es la complicación más frecuente — las bacterias pasan al
+      torrente sanguíneo y pueden causar **choque séptico** o infección metastásica
+      (meningitis, peritonitis, endocarditis — sobre todo con valvulopatía
+      cardíaca — o artritis séptica). Otras complicaciones frecuentes son:
+      - **Derrame pleural y empiema**
+        ([§4.3.1](topic:who-imci-4-3-1-effusion))
+      - **Absceso pulmonar** ([§4.3.2](topic:who-imci-4-3-2-abscess))
+      - **Neumotórax** ([§4.3.3](topic:who-imci-4-3-3-pneumothorax))

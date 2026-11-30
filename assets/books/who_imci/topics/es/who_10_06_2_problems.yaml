@@ -1,0 +1,27 @@
+# translated-from-sha256: fbfd019c3857645f0b90b33d44594f653ec82aa349ea2aa073df6390333a6a0b
+topic:
+  id: "who-imci-10-6-2-problems"
+  title: "Problemas de la transfusión de sangre"
+  list_subtitle: "10.6.2 · infección transmisible · cribado de donantes · TACO/TRALI"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "transfusión de sangre", "infección", "cribado", "pediátrico"]
+  aliases:
+  - "Problemas de la transfusión de sangre"
+  category: "medical"
+  page_number: 308
+  blocks:
+  - type: "prose"
+    title: "La sangre puede transmitir infecciones"
+    highlight: true
+    markdown: |
+      La sangre puede ser el **vehículo de transmisión de infecciones** — el cribado
+      mínimo es **VIH, hepatitis B y C, sífilis y paludismo**. **Haga el cribado de los donantes**
+      para tantas como sea posible; añada **HTLV-I/II donde sea factible**, y haga el cribado de
+      **patógenos relevantes en la región** (por ejemplo **enfermedad de Chagas /
+      Trypanosoma cruzi**) según la **epidemiología local**.
+
+      La transfusión también conlleva **riesgos no infecciosos** — **TACO**
+      (sobrecarga circulatoria asociada a la transfusión) y **TRALI**
+      (lesión pulmonar aguda relacionada con la transfusión) — vea
+      [reacciones transfusionales](topic:who-imci-10-6-5-reactions). Para minimizar todos
+      ellos, dé sangre **solo cuando sea imprescindible.**

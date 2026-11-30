@@ -1,0 +1,102 @@
+# translated-from-sha256: 2e3d8b386f7f9aec35257512977d784c8255e53b578d036facf2f2bb94e04cc3
+topic:
+  id: "who-imci-4-7-1-pertussis"
+  title: "Tos ferina"
+  list_subtitle: "4.7.1 · tos convulsiva · azitromicina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["tos ferina", "tos convulsiva", "eritromicina", "azitromicina", "apnea", "respiratorio", "pediátrico"]
+  aliases:
+  - "Tos convulsiva"
+  category: "medical"
+  page_number: 111
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Más grave en los **lactantes pequeños no vacunados**. Tras una incubación de
+      7–10 días, el niño tiene fiebre, tos y secreción nasal
+      indistinguibles de un resfriado; en la **segunda semana** aparece la **tos
+      paroxística (con gallo)**. La tos puede continuar **≥ 3 meses**;
+      el niño es contagioso hasta **3 semanas** tras el inicio.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Sospeche tos ferina ante una tos intensa de > 2 semanas, sobre todo si hay casos
+      en la zona. Signos más útiles:
+      - **tos paroxística seguida de un gallo** inspiratorio, a menudo con
+        vómitos
+      - **hemorragias subconjuntivales**
+      - un niño **no vacunado** contra la tos ferina
+      - los lactantes pequeños pueden **no hacer el gallo** — en su lugar la tos puede ir seguida de
+        **apnea y cianosis**, o la apnea puede aparecer sin tos
+
+      Busque también neumonía y pregunte por convulsiones. **Confirme con
+      PCR nasofaríngea** donde la haya — ha sustituido al cultivo como la
+      prueba preferida (mayor sensibilidad, más rápida); el cultivo es una alternativa
+      pero menos sensible.
+  - type: "prose"
+    title: "Tratamiento — antibióticos"
+    markdown: |
+      - Trate los **casos leves en niños ≥ 6 meses** en casa con cuidados
+        de soporte. **Ingrese a los lactantes < 6 meses**; ingrese también a todo niño con
+        neumonía, convulsiones, deshidratación, desnutrición grave o
+        apnea/cianosis prolongada tras la tos.
+      - Un macrólido **no** acorta la enfermedad establecida pero **reduce la
+        contagiosidad** y merece la pena darlo pronto (mejor en las primeras 1–2
+        semanas). **La azitromicina es ahora de primera línea** — una dosis al día, un ciclo
+        de 3–5 días y muchos menos efectos GI que la eritromicina (mejor
+        adherencia y erradicación):
+        - **Azitromicina 10 mg/kg** (máx. 500 mg) una vez el día 1, luego **5 mg/kg**
+          (máx. 250 mg) una vez al día los días 2–5; **o 10 mg/kg una vez al día durante
+          3 días**. (En los lactantes < 1 mes, la azitromicina es el macrólido
+          preferido — la eritromicina conlleva riesgo de estenosis pilórica.)
+        - **Eritromicina** — alternativa si no hay azitromicina:
+          **40–50 mg/kg/día** (máx. 2 g/día) en **4 dosis divididas durante 14 días**.
+        - **Cotrimoxazol (TMP-SMX)** si hay intolerancia a los macrólidos.
+      - Si hay fiebre, o no hay macrólido, o signos de neumonía →
+        trate con **amoxicilina** como posible neumonía secundaria y siga
+        las pautas de la neumonía grave
+        ([§4.2.1](topic:who-imci-4-2-1-severe-pneumonia)).
+  - type: "prose"
+    title: "Oxígeno y vía aérea"
+    markdown: |
+      - Dé **oxígeno** si hay apnea, cianosis, accesos de tos intensos o
+        **SpO₂ ≤ 90%**. Use **cánulas nasales** (no un catéter nasofaríngeo —
+        provoca tos); flujo de **1–2 L/min** (0.5 L/min en los lactantes
+        pequeños). Continúe hasta que se resuelvan los signos; control de enfermería cada 3 h.
+      - **Durante los accesos:** coloque al niño en **posición de recuperación** para
+        evitar la aspiración; retire las secreciones con una **aspiración breve y suave**;
+        si aparece apnea, despeje la vía aérea y dé respiraciones con **bolsa-válvula-mascarilla**
+        con oxígeno de alto flujo.
+  - type: "prose"
+    title: "Cuidados de soporte y vigilancia"
+    markdown: |
+      - **Evite** todo lo que desencadene la tos (aspiración innecesaria, exploración
+        de la garganta, sonda nasogástrica salvo que el niño no pueda beber).
+      - **No** dé antitusígenos, sedantes, mucolíticos ni
+        antihistamínicos.
+      - Paracetamol para la fiebre que causa malestar; fomente la lactancia materna / tomas
+        pequeñas y frecuentes; alimentación por SNG si no puede beber (líquidos IV solo si hay dificultad
+        grave y no es posible la SNG — riesgo de aspiración).
+      - Valoración de enfermería **cada 3 h**, del médico una vez al día; cama cerca del control
+        de enfermería; enseñe a la madre a reconocer los episodios de apnea y avisar al personal.
+  - type: "prose"
+    title: "Complicaciones y salud pública"
+    markdown: |
+      - **Neumonía** (la más frecuente — sobreinfección o aspiración del
+        vómito): trátela con **ampicilina/bencilpenicilina + gentamicina** durante
+        5 días (o azitromicina 5 días) y oxígeno.
+      - **Convulsiones** (por anoxia o por la toxina): si no ceden en 2 min,
+        dé **diazepam** ([Cuadro 9](topic:who-imci-chart9-diazepam)).
+      - **Desnutrición** — prevéngala asegurando una alimentación adecuada.
+      - **Hemorragia subconjuntival, epistaxis, hernias** — sin tratamiento
+        específico; remita las hernias para valoración quirúrgica tras la fase aguda.
+      - **Salud pública:** vacuna/refuerzo DPT a los familiares con vacunación incompleta
+        y al niño; dé **profilaxis posexposición** (mismo macrólido y
+        dosis que el tratamiento — **se prefiere la azitromicina**) a
+        todo lactante < 6 meses y a otros contactos domésticos de alto riesgo.
+      - **Vacunación materna:** la forma más eficaz de proteger a los recién nacidos es la
+        **Tdap en cada embarazo, idealmente a las 27–36 semanas de gestación**, que confiere
+        anticuerpos pasivos antes de la serie primaria del propio lactante — téngalo en cuenta
+        donde exista un programa de vacunación materna.

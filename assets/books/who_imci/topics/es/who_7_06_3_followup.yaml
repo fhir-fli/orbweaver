@@ -1,0 +1,52 @@
+# translated-from-sha256: 56650c992f881f7ae6d54de0260414a4e7dec28bebe11224c0221ad7758e3963
+topic:
+  id: "who-imci-7-6-3-followup"
+  title: "Seguimiento"
+  list_subtitle: "7.6.3 · semanal y luego vigilancia de 6 meses · recaída"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["seguimiento", "DAG", "recaída", "pediátrico"]
+  aliases:
+  - "Seguimiento de la DAG"
+  category: "medical"
+  page_number: 221
+  blocks:
+  - type: "prose"
+    title: "Planifique el seguimiento antes del alta"
+    highlight: true
+    markdown: |
+      Cuando un niño pasa a atención ambulatoria, haga un **plan de
+      seguimiento hasta la recuperación completa** y contacte con el servicio de consultas externas, el
+      centro de rehabilitación nutricional, el centro de salud local o el trabajador sanitario que
+      se hará cargo de la supervisión continuada. En general, el niño
+      debe **pesarse cada semana**.
+  - type: "prose"
+    title: "Vuelva a remitirlo si no progresa"
+    markdown: |
+      Remita **de nuevo al hospital** para una evaluación adicional si el niño:
+      - **no gana peso durante un periodo de 2 semanas**, o **pierde peso**
+        entre dos mediciones
+      - tiene un **PB en descenso** o el PB vuelve a ser **< 125 mm**
+      - **presenta pérdida del apetito, edema o cualquier enfermedad nueva**.
+  - type: "prose"
+    title: "🛑 La recuperación no termina con el alta"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **La recaída es frecuente y peligrosa.** Tras el alta del tratamiento
+      nutricional se describen **tasas de recaída a los 6 meses del 22–63%** (según el contexto) y
+      una mortalidad tras el alta de hasta el **~9%** — los niños son más
+      vulnerables en los **primeros 3 meses**. Organice una **vigilancia durante al menos
+      6 meses** (p. ej., mensual); **una antropometría más alta al alta es
+      protectora** (vea el [§7.6.2](topic:who-imci-7-6-2-discharge-criteria)).
+  - type: "prose"
+    title: "Apoyo tras el alta (evidencia en evolución)"
+    markdown: |
+      Las orientaciones de la OMS sobre las **intervenciones tras el alta** son todavía limitadas, pero
+      varias resultan prometedoras más allá de la vigilancia antropométrica: las **transferencias de
+      efectivo incondicionales** (menos recaídas), el **zinc** (menos morbilidad),
+      la **estimulación psicosocial** (menor mortalidad) y los paquetes **integrados
+      biomédicos + nutricionales + de malaria**. Es un área de **investigación
+      activa** — siga las orientaciones nacionales/del programa.

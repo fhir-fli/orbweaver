@@ -1,0 +1,78 @@
+# translated-from-sha256: 6406961bdc135844e39188164d8ee5f4aa228af87ebc141091dc1368c7de3c31
+topic:
+  id: "who-imci-9-1-1-preoperative"
+  title: "Cuidados preoperatorios"
+  list_subtitle: "9.1.1 · consentimiento · aptitud · ayuno · antibióticos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "preoperatorio", "ayuno", "antibióticos", "pediátrico"]
+  aliases:
+  - "Cuidados preoperatorios"
+  category: "medical"
+  page_number: 256
+  blocks:
+  - type: "prose"
+    title: "Consentimiento y aptitud"
+    highlight: true
+    markdown: |
+      Prepare al niño y a los padres; obtenga el **consentimiento**. Explique por qué es
+      necesario el procedimiento, el resultado previsto, y los posibles riesgos y
+      beneficios. Asegúrese de que el niño esté **médicamente apto**:
+      - **Corrija el déficit de líquidos** y reanime — bolo IV de **cristaloide
+        isotónico 10–20 ml/kg** (se prefiere un **cristaloide balanceado** — Ringer lactato /
+        Hartmann — a la solución salina al 0.9% donde lo haya), repetido según
+        sea necesario. La recuperación de la diuresis indica una reposición de volumen adecuada.
+      - **Corrija la anemia** — idealmente Hb normal para la edad. Reserve la transfusión para
+        las situaciones en que la anemia deba corregirse con rapidez (cirugía urgente);
+        en la cirugía programada use **hierro oral**. Los niños con **hemoglobinopatía**
+        (HbSS, HbAS, HbSC, talasemia) requieren cuidados especiales — consulte los textos
+        estándar de pediatría.
+      - Asegure el **mejor estado nutricional** posible — una buena nutrición cicatriza
+        las heridas.
+  - type: "prose"
+    title: "Ayuno para una anestesia general"
+    callout: true
+    markdown: |
+      Asegure un **estómago vacío**. El ayuno pediátrico moderno (**todas las edades**, no
+      solo los lactantes) es la regla **6-4-1/2**:
+      - **sólidos / fórmula: 6 h**
+      - **leche materna: 4 h**
+      - **líquidos claros: 1 h** (se fomentan activamente — 306 000+ niños estudiados;
+        el límite tradicional era 2 h). **Evite el ayuno prolongado de líquidos claros.**
+
+      Si un ayuno prolongado (> 6 h) es inevitable, dé **líquidos IV que contengan
+      glucosa**.
+  - type: "prose"
+    title: "Pruebas de laboratorio preoperatorias"
+    markdown: |
+      En general no son imprescindibles; si es posible:
+      - **Lactantes < 6 meses:** mida la **Hb o el EVF**.
+      - **Niños de 6 meses – 12 años:** cirugía menor (p. ej., reparación de una hernia) — sin
+        pruebas; **cirugía mayor** — Hb o EVF, **grupo sanguíneo y pruebas cruzadas**.
+      - Otras pruebas según esté indicado tras una exploración clínica completa.
+  - type: "prose"
+    title: "Profilaxis antibiótica quirúrgica"
+    markdown: |
+      Dé una **dosis única en los 120 min previos a la incisión** (en los 60 min en los
+      fármacos de semivida corta como la cefazolina), y **suspéndala en 24 h** — los ciclos
+      prolongados **no** reducen la infección del sitio quirúrgico y causan daño. (Un caso
+      realmente **infectado** se trata, no se le da profilaxis — continúe el tratamiento
+      como corresponde a la infección.)
+      - **Cirugía intestinal:** **ampicilina** (25–50 mg/kg IM/IV) + **gentamicina**
+        (5–7.5 mg/kg IM/IV) + **metronidazol** (10 mg/kg).
+      - **Vías urinarias:** ampicilina + gentamicina (mismas dosis).
+  - type: "prose"
+    title: "Profilaxis de la endocarditis — solo en el riesgo más alto"
+    callout: true
+    markdown: |
+      Limite la profilaxis de la EI a las **cardiopatías de mayor riesgo** (AHA
+      2021): **válvula protésica, EI previa, cardiopatía congénita cianótica no reparada, cardiopatía congénita reparada
+      con un defecto residual cerca del material protésico, trasplante con
+      valvulopatía**. **La valvulopatía adquirida por sí sola ya no es una
+      indicación.** Désela solo en los **procedimientos dentales con manipulación
+      gingival** (no de forma general en los procedimientos bucales/respiratorios/esofágicos):
+      - **amoxicilina 50 mg/kg por vía oral** (o **ampicilina 50 mg/kg IV** si no puede
+        tomar por vía oral) en los 30–60 min previos.
+      - **Alergia a la penicilina:** **cefalexina, azitromicina/claritromicina o
+        doxiciclina** — **no clindamicina** (riesgo de C. difficile).
+
+      En la cirugía mayor, dé **premedicación** para aliviar la ansiedad.

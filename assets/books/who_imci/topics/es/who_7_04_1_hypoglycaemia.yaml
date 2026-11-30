@@ -1,0 +1,57 @@
+# translated-from-sha256: a9dd554dbe5ca4507926ce1baaee202976f3db991a47d0310feefbc00f16214b
+topic:
+  id: "who-imci-7-4-1-hypoglycaemia"
+  title: "Paso 1 · Hipoglucemia"
+  list_subtitle: "7.4.1 · glucosa al 10% 50 ml · alimente cada 2 h"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["hipoglucemia", "DAG", "glucosa", "F-75", "alimentación frecuente", "pediátrico"]
+  aliases:
+  - "Hipoglucemia en la DAG"
+  category: "medical"
+  page_number: 201
+  blocks:
+  - type: "prose"
+    title: "Por qué importa"
+    highlight: true
+    markdown: |
+      **Todos** los niños con desnutrición grave tienen riesgo de hipoglucemia y,
+      al ingreso, deben recibir una **toma o glucosa/sacarosa al 10%**.
+      Es importante la **alimentación frecuente cada 2 horas**. La hipoglucemia aparece en
+      el **~9%** de los niños con DAG y conlleva un **riesgo ~4 veces mayor de
+      muerte hospitalaria** — trátela como una urgencia.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Mida la glucemia de inmediato si puede hacerse con rapidez (p. ej.,
+      Dextrostix). Hipoglucemia = glucemia **< 3 mmol/L (< 54 mg/dl)**.
+      **Si no puede medirse la glucemia, asuma** que todos los niños con DAG están
+      hipoglucémicos y trátelos. (El ensayo **SugarFACT** halló que **elevar**
+      el umbral de tratamiento **no** redujo la mortalidad, así que se mantiene el
+      punto de corte estándar.)
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Consciente:** dé **50 ml de glucosa o sacarosa al 10%** (una cucharadita
+        colmada de azúcar en 3 cucharadas de agua) **por boca o por SNG**,
+        y luego la **primera toma lo antes posible**. Dé la primera toma de
+        **F-75** si se dispone rápidamente de ella, y luego alimente **cada 2 h durante 24 h**; después
+        cada 2–3 h de día y de noche.
+      - **Inconsciente:** dé **glucosa al 10% IV 2 ml/kg** — el volumen menor
+        importa aquí, un niño con desnutrición grave tolera mal
+        los líquidos. Si no hay acceso IV,
+        dé **solución de glucosa o sacarosa al 10% por SNG**. Si no hay glucosa
+        IV, dé **1 cucharadita de azúcar humedecida con 1–2 gotas de
+        agua por vía sublingual**, y repita cada 20 min para evitar la recaída (vigile
+        si la deglución/absorción se retrasa; continúe con tomas orales o por SNG cada 2 horas).
+      - Inicie **antibióticos IV o IM adecuados**
+        ([§7.4.5](topic:who-imci-7-4-5-infection)).
+  - type: "prose"
+    title: "Vigilancia y prevención"
+    markdown: |
+      - **Vuelva a medir** (Dextrostix por punción en el dedo/talón) a los 30 min. Si la glucemia
+        sigue **< 3 mmol/L**, repita la glucosa al 10% o la solución azucarada.
+      - Si la **temperatura rectal baja a < 35.5 °C** o empeora la conciencia,
+        vuelva a medir la glucemia y trate en consecuencia.
+      - **Prevenga:** alimente **cada 2 h**, empezando de inmediato (o rehidrate
+        primero si está deshidratado); continúe alimentando **durante la noche**; mantenga al
+        niño abrigado; busque **distensión abdominal**.

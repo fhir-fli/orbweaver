@@ -1,0 +1,54 @@
+# translated-from-sha256: 25255b196c7520fd1f598b9dfe74ec6d9a81cb243202a193b1120ad46bd3f4a8
+topic:
+  id: "who-imci-4-7-chronic-cough"
+  title: "Tos crónica"
+  list_subtitle: "4.7 · tos ≥ 14 días · diferencial (Cuadro 10)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["tos crónica", "tuberculosis", "tos ferina", "cuerpo extraño", "vih", "bronquitis bacteriana prolongada", "respiratorio", "pediátrico"]
+  aliases:
+  - "Tos crónica"
+  category: "medical"
+  page_number: 109
+  blocks:
+  - type: "prose"
+    title: "Tos que dura ≥ 14 días"
+    highlight: true
+    markdown: |
+      La tos crónica es la que dura **≥ 14 días**. Muchas enfermedades se presentan
+      con ella — con frecuencia **TB, tos ferina, cuerpo extraño y asma** (Cuadro 10).
+  - type: "prose"
+    title: "Anamnesis"
+    markdown: |
+      - **duración** de la tos; tos **nocturna**
+      - tos **paroxística** o accesos intensos que terminan en **vómito o gallo**
+      - **pérdida de peso / retraso del crecimiento** (revise la curva de crecimiento)
+      - **sudores nocturnos**; **fiebre persistente**
+      - **contacto estrecho** con TB con esputo positivo o con tos ferina
+      - crisis de **sibilancias** y antecedentes familiares de alergia o asma
+      - **atragantamiento** o inhalación de un cuerpo extraño
+      - infección por **VIH** sospechada o conocida
+      - **tratamiento recibido y la respuesta**
+  - type: "prose"
+    title: "Exploración"
+    markdown: |
+      - **fiebre**; **adenopatías** (generalizadas y localizadas, p. ej., en el cuello)
+      - **emaciación**
+      - **sibilancias o espiración prolongada**; **acropaquias**
+      - **episodios de apnea** (tos ferina); **hemorragias subconjuntivales**
+      - signos de **aspiración de cuerpo extraño** — sibilancia unilateral, una zona de
+        ruidos respiratorios disminuidos que es mate o hiperresonante, desviación de
+        la tráquea o del latido de la punta
+      - signos asociados a la infección por **VIH**
+  - type: "table"
+    title: "Cuadro 10 · Diagnóstico diferencial de la tos crónica"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Tuberculosis**", "Pérdida de peso / retraso del crecimiento; anorexia; sudores nocturnos; hepatoesplenomegalia; fiebre crónica o intermitente; contacto con TB; radiografía de tórax anormal"]
+    - cells: ["**Asma**", "Sibilancias recurrentes; hiperinsuflación; espiración prolongada; entrada de aire reducida (si es muy grave); buena respuesta a los broncodilatadores"]
+    - cells: ["**Cuerpo extraño**", "Inicio brusco de atragantamiento o estridor; signos torácicos unilaterales (sibilancias o hiperinsuflación); consolidación lobar recurrente; mala respuesta al tratamiento"]
+    - cells: ["**Tos ferina**", "Accesos de tos con gallo, vómitos, cianosis o apnea; hemorragias subconjuntivales; sin vacunación DPT; sin fiebre"]
+    - cells: ["**VIH**", "VIH materno o de un hermano conocido/sospechado; retraso del crecimiento; candidiasis oral/esofágica; parotiditis crónica; herpes zóster (pasado/actual); adenopatías generalizadas; fiebre crónica; diarrea persistente; acropaquias"]
+    - cells: ["**Bronquiectasias**", "Neumonía grave, TB o aspiración de cuerpo extraño previas; escasa ganancia de peso; esputo purulento, halitosis; acropaquias; signos radiográficos localizados"]
+    - cells: ["**Absceso pulmonar**", "Ruidos respiratorios disminuidos sobre el absceso; escasa ganancia de peso / enfermedad crónica; lesión quística o cavitada en la radiografía"]
+    - cells: ["**Bronquitis bacteriana prolongada**", "Tos **húmeda** crónica aislada > 4 semanas; niño por lo demás sano; sin signos de peligro; se resuelve con un ciclo de 2 semanas de amoxicilina-clavulánico (un diagnóstico de exclusión una vez descartados la TB, el cuerpo extraño y el asma)"]

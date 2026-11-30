@@ -1,0 +1,54 @@
+# translated-from-sha256: c3a64ed70c65e683fa0c159a6dbeefdafaac8ff27272b49fa2780fc827e92588
+topic:
+  id: "who-imci-10-3-fever"
+  title: "Manejo de la fiebre"
+  list_subtitle: "10.3 · trate el malestar · paracetamol / ibuprofeno"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "fiebre", "antipirético", "paracetamol", "pediátrico"]
+  aliases:
+  - "Manejo de la fiebre"
+  - "Antipirético"
+  category: "medical"
+  page_number: 305
+  blocks:
+  - type: "prose"
+    title: "La fiebre es un signo, no un diagnóstico"
+    highlight: true
+    markdown: |
+      Las temperaturas de estas guías son **rectales** salvo que se indique otra cosa; las temperaturas
+      orales y axilares son más bajas en unos **0.5 °C** y **0.8 °C**.
+
+      **La fiebre no es una indicación de antibióticos** y puede ayudar a la defensa
+      inmunitaria frente a la infección. La **fiebre alta (> 39 °C)** puede ser perjudicial —
+      **reduce el apetito**, vuelve al niño **irritable**, puede **desencadenar
+      convulsiones** en niños de **6 meses–5 años** y **aumenta el consumo de
+      oxígeno** (perjudicial en la neumonía muy grave, la insuficiencia cardíaca o la
+      meningitis). Busque siempre la **causa subyacente** y trátela
+      en consecuencia.
+  - type: "prose"
+    title: "Tratamiento antipirético"
+    callout: true
+    markdown: |
+      Trate según el **malestar y la angustia** del niño, no según una cifra rígida de
+      temperatura. Los antipiréticos **no son de rutina** — déselos a un niño
+      (**≥ 2 meses**) que esté **incómodo, angustiado o con dolor**. Es poco probable que un niño
+      **alerta y activo** se beneficie.
+      - **Paracetamol 10–15 mg/kg cada 4–6 h** (máximo **4 dosis/día**).
+      - **Ibuprofeno 5–10 mg/kg cada 6–8 h** — eficacia y seguridad comparables,
+        pero algo más caro y (como cualquier AINE) puede causar
+        gastritis; úselo con **precaución en lactantes < 3–6 meses** y evítelo si hay
+        deshidratación o mala perfusión.
+  - type: "prose"
+    title: "Fármacos que deben evitarse"
+    markdown: |
+      - El **ácido acetilsalicílico** **no** se recomienda como antipirético de primera línea — se
+        asocia al **síndrome de Reye** (una enfermedad hepática/cerebral rara pero grave).
+        Evítelo sobre todo en la **varicela, el dengue** y otros trastornos
+        hemorrágicos.
+      - No se recomiendan el **metamizol (dipirona)** ni la **fenilbutazona** (toxicidad e
+        ineficacia).
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      Mantenga al niño **con poca ropa** en una **habitación templada y bien ventilada**, y
+      **anímelo a tomar más líquidos por boca**.

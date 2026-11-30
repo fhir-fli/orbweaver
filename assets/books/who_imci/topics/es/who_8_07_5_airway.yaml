@@ -1,0 +1,24 @@
+# translated-from-sha256: 810a3d107649ab2948ca21e7d6186a2b5e469760a5868f18a2313c58966a232a
+topic:
+  id: "who-imci-8-7-5-airway"
+  title: "Manejo de la vía aérea"
+  list_subtitle: "8.7.5 · primero el confort · morfina para la disnea"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "vía aérea", "paliativo", "final de la vida", "disnea", "pediátrico"]
+  aliases:
+  - "Manejo de la vía aérea"
+  category: "medical"
+  page_number: 252
+  blocks:
+  - type: "prose"
+    title: "Primero el confort"
+    highlight: true
+    markdown: |
+      En los cuidados terminales, dé prioridad a **mantener cómodo al niño** en lugar
+      de prolongar la vida:
+      - **Colóquelo** semiincorporado para facilitar la respiración.
+      - **Aspire suavemente** las secreciones solo si angustian al niño.
+      - La **morfina a dosis bajas (0.05–0.1 mg/kg)** alivia la **disnea terminal** —
+        basado en la evidencia.
+      - **Anticolinérgicos** (glicopirronio o hioscina) para las secreciones del **"estertor
+        agónico"** si angustian a la familia.

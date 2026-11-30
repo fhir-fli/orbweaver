@@ -1,0 +1,61 @@
+# translated-from-sha256: 7154a339affd4b1d4fb6369cf870d677f57eb222e24f8e775f58d7ce8a51cc8f
+topic:
+  id: "who-imci-5-3-2-persistent-nonsevere"
+  title: "Diarrea persistente (no grave)"
+  list_subtitle: "5.3.2 · ambulatoria · alimentación · seguimiento"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["diarrea persistente", "ambulatorio", "alimentación", "micronutrientes", "leche", "pediátrico"]
+  aliases:
+  - "Diarrea persistente no grave"
+  category: "medical"
+  page_number: 142
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Diarrea que dura **≥ 14 días** pero **sin signos de deshidratación** y
+      **sin desnutrición grave**. Estos niños **no** necesitan tratamiento
+      hospitalario pero sí **alimentación especial y más líquidos en casa**.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - Trate de forma **ambulatoria**.
+      - Dé **suplementos de multivitaminas y minerales** durante 2 semanas (como en el
+        [§5.3.1](topic:who-imci-5-3-1-severe-persistent)).
+      - **Prevenga la deshidratación:** dé los líquidos según el **Plan A**
+        ([§5.2.3](topic:who-imci-5-2-3-no-dehydration)). Si las SRO empeoran la
+        diarrea (absorción de glucosa alterada — aumento del volumen de las heces/de la sed),
+        ingrese para **rehidratación IV** hasta que tolere las SRO.
+  - type: "prose"
+    title: "Solo infecciones específicas"
+    callout: true
+    markdown: |
+      **NO dé antibióticos de rutina** — no son eficaces. Trate
+      solo las infecciones **específicas** hasta que se corrijan:
+      - **No intestinales:** busque neumonía, sepsis, IVU, candidiasis oral,
+        otitis media, y trate cada una.
+      - **Intestinales:** **sangre en las heces** → un antibiótico oral eficaz
+        frente a **Shigella** ([§5.4](topic:who-imci-5-4-dysentery)).
+  - type: "prose"
+    title: "Alimentación"
+    markdown: |
+      Los niños pueden tener dificultad para digerir la **leche animal** distinta de la leche
+      materna.
+      - **Continúe la lactancia materna** — tomas más frecuentes y largas, de día y
+        de noche.
+      - Si toma otra leche animal, intente sustituirla por **leche fermentada
+        (p. ej., yogur)** (menos lactosa, mejor tolerada); si no es posible,
+        **limite la leche animal a 50 ml/kg/día** mezclada con el cereal del niño
+        (no la diluya).
+      - Dé otros **alimentos adecuados para la edad**; los lactantes > 4 meses alimentados solo
+        con leche deben empezar con sólidos. Dé **comidas pequeñas y frecuentes, ≥ 6/día**.
+      - Dé **suplementos de micronutrientes, incluido el zinc**.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Revalore a los **5 días**, o antes si la diarrea empeora o aparecen otros
+      problemas. Revalore por completo a todo niño que no haya ganado peso o
+      cuya diarrea no haya mejorado, para encontrar la causa (deshidratación,
+      infección) — puede requerir ingreso. Los niños que han **ganado peso**
+      y tienen **≤ 3 deposiciones blandas/día** pueden retomar una **dieta normal** para la edad.

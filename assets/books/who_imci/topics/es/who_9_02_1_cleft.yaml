@@ -1,0 +1,61 @@
+# translated-from-sha256: c26bbde971429523d9d163a39bf8b1f01bdf038356526d22c5c6c2e47314f361
+topic:
+  id: "who-imci-9-2-1-cleft"
+  title: "Labio leporino y fisura palatina"
+  list_subtitle: "9.2.1 · alimentación · momento de la reparación · equipo multidisciplinar"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "labio leporino", "fisura palatina", "congénito", "alimentación", "pediátrico"]
+  aliases:
+  - "Labio leporino y fisura palatina"
+  category: "medical"
+  page_number: 264
+  blocks:
+  - type: "prose"
+    title: "Tranquilice a los padres"
+    highlight: true
+    markdown: |
+      El labio leporino y la fisura palatina pueden aparecer **juntos o por separado**. Tranquilice a los
+      padres: el problema tiene solución — puede preocuparles el aspecto
+      poco atractivo.
+  - type: "prose"
+    title: "Alimentación"
+    markdown: |
+      Los lactantes con **labio leporino aislado** se alimentan con normalidad. La **fisura palatina** causa
+      dificultades para la alimentación — el lactante puede tragar pero no succionar bien, y
+      la leche regurgita por la nariz y puede **aspirarse**. Si hay una **secuencia de Pierre
+      Robin** (micrognatia → glosoptosis → obstrucción de la vía
+      aérea), puede haber **obstrucción de la vía aérea superior durante el sueño**.
+
+      Alimente con **leche materna extraída** con taza y cuchara, un **biberón
+      exprimible para fisura**, o un biberón (si la esterilidad es adecuada), depositando un
+      bolo sobre la parte posterior de la lengua (cuchara, pipeta, tetina especial o dispositivo
+      de vertido); el lactante traga entonces con normalidad. Vigile de cerca la alimentación y el
+      crecimiento.
+  - type: "prose"
+    title: "Secuencia de Robin — escalera de la vía aérea"
+    callout: true
+    markdown: |
+      La obstrucción de la vía aérea durante el sueño puede causar **hipoxemia y retraso
+      del crecimiento**. Manéjela de forma **escalonada** — **el ~60–70% se resuelve sin
+      cirugía**:
+      - primero **decúbito prono / lateral**,
+      - después **cánula nasofaríngea**,
+      - pase a la **osteogénesis por distracción mandibular** o la **adhesión
+        lengua-labio** solo en los casos refractarios (remisión al especialista).
+  - type: "prose"
+    title: "Momento de la reparación"
+    callout: true
+    markdown: |
+      - **Labio:** cierre a los **3–6 meses** (algunos centros reparan el labio
+        antes). La antigua **"regla de los 10"** (10 semanas, 10 lb, Hb > 10) es ahora una
+        **pauta orientativa, no una regla estricta**.
+      - **Paladar:** cierre a los **6–14 meses** — **antes favorece el habla**
+        (ensayo TOPS); completo **a los 18 meses** como muy tarde.
+  - type: "prose"
+    title: "Seguimiento multidisciplinar"
+    markdown: |
+      La atención de la fisura es una **vía de atención en equipo**: vigile la **audición** (las infecciones
+      del oído medio son frecuentes) y el **habla**; evaluación formal del habla a los
+      **2–4 años**; valoración de la insuficiencia velofaríngea; **injerto óseo
+      alveolar a los ~8–9 años**; ortodoncia; y posible cirugía ortognática
+      en la adolescencia. Remita a un **equipo multidisciplinar de fisuras**.

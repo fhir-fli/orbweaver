@@ -1,0 +1,86 @@
+# translated-from-sha256: 5eec6c8e66a8d589f07b2af4e8e329e289523ba9e48c8f32b2b7d194b9f00906
+topic:
+  id: "who-imci-chart3-choking"
+  title: "Lactante o niño que se atraganta"
+  list_subtitle: "Cuadro 3 de AIEPI · golpes en la espalda / compresiones torácicas o abdominales"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · 2025 AHA/AAP Peds BLS (no change)"
+  tags: ["atragantamiento", "vía aérea", "cuerpo extraño", "heimlich", "golpes en la espalda", "aiepi", "pediátrico"]
+  aliases:
+  - "Obstrucción de la vía aérea por cuerpo extraño"
+  - "Heimlich"
+  category: "medical"
+  pages:
+  - page_number: 7
+    blocks:
+    - type: "prose"
+      title: "Lactante que se atraganta (< 1 año de edad)"
+      highlight: true
+      markdown: |
+        - Coloque al lactante sobre su brazo o muslo en **posición cabeza abajo**.
+        - Dé **cinco golpes en la espalda**, en el centro de la espalda del lactante, con
+          el talón de la mano.
+        - Dé la vuelta al lactante y dé **cinco compresiones torácicas** con el
+          **talón de una mano** sobre la mitad inferior del esternón.
+        - **Repita en ciclos alternos** — 5 golpes en la espalda y luego 5 compresiones
+          torácicas — hasta que se expulse el objeto o el lactante deje de responder.
+        - Al abrir la vía aérea, retire un cuerpo extraño **solo si es visible**.
+        - **No haga barridos digitales a ciegas.**
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart03_1.png"
+      caption: "Golpes en la espalda"
+      size: "full"
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart03_2.png"
+      caption: "Compresiones torácicas"
+      size: "full"
+    - type: "prose"
+      title: "NO"
+      callout: true
+      markdown: |
+        - **Nada de compresiones abdominales** en lactantes — riesgo de lesión de órganos abdominales
+        - **Nada de barridos digitales a ciegas**
+    - type: "prose"
+      title: "Si el lactante deja de responder"
+      markdown: |
+        - **Inicie la RCP de inmediato**, empezando por las **compresiones torácicas**
+          — no se detenga a comprobar el pulso.
+        - Cada vez que abra la vía aérea para dar respiraciones, busque el
+          cuerpo extraño y retírelo **solo si es visible**.
+  - page_number: 8
+    blocks:
+    - type: "prose"
+      title: "Niño que se atraganta (> 1 año de edad)"
+      highlight: true
+      markdown: |
+        - Dé **cinco golpes en la espalda**, en el centro de la espalda del niño, con
+          el talón de la mano, con el niño sentado, de rodillas o acostado.
+        - Si la obstrucción persiste, colóquese detrás del niño y rodee
+          su cuerpo con los brazos; cierre el puño de una mano
+          justo **por debajo del esternón del niño**; ponga la otra mano
+          sobre el puño y tire **hacia arriba, hacia el abdomen**
+          (**cinco compresiones abdominales** — maniobra de Heimlich).
+        - **Repita en ciclos alternos** — 5 golpes en la espalda y luego
+          5 compresiones abdominales — hasta que se expulse el objeto o el niño
+          deje de responder.
+        - Al abrir la vía aérea, retire un cuerpo extraño **solo si es visible**.
+        - **No haga barridos digitales a ciegas.**
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart03_3.png"
+      caption: "Golpes en la espalda para desobstruir la vía aérea en un niño que se atraganta"
+      size: "full"
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart03_4.png"
+      caption: "Maniobra de Heimlich en un niño mayor que se atraganta"
+      size: "full"
+    - type: "prose"
+      title: "Si el niño deja de responder"
+      markdown: |
+        - **Inicie la RCP de inmediato**, empezando por las **compresiones torácicas**
+          — no se detenga a comprobar el pulso.
+        - Cada vez que abra la vía aérea para dar respiraciones, busque el
+          cuerpo extraño y retírelo **solo si es visible**.
+    - type: "prose"
+      title: "Referencias"
+      markdown: |
+        - OMS, Libro de Bolsillo de Atención Hospitalaria Pediátrica, 2.ª ed. (2013), p.7–8
+        - 2025 AHA/AAP Pediatric BLS Guidelines — Circulation. 2025;152(16_suppl_2):S424–S447

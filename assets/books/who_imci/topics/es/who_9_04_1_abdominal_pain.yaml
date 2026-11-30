@@ -1,0 +1,53 @@
+# translated-from-sha256: 5723b16e263d0d112a31566eda6a32058807065726dd13a3d79eeb41c0c0c535
+topic:
+  id: "who-imci-9-4-1-abdominal-pain"
+  title: "Dolor abdominal"
+  list_subtitle: "9.4.1 · tres preguntas · peritonitis"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Chart 7 / SIS 2017"
+  tags: ["cirugía", "dolor abdominal", "peritonitis", "abdomen agudo", "pediátrico"]
+  aliases:
+  - "Dolor abdominal"
+  category: "medical"
+  page_number: 281
+  blocks:
+  - type: "prose"
+    title: "Tres preguntas"
+    highlight: true
+    markdown: |
+      No todo dolor abdominal es una infección digestiva. Pregunte:
+      - **¿Síntomas asociados?** Náuseas, vómitos, diarrea, estreñimiento,
+        fiebre, tos, dolor de garganta, disuria — ayudan a valorar la gravedad y a acotar el
+        diagnóstico.
+      - **¿Dónde le duele?** Pida al niño que lo señale. El dolor **periumbilical** es
+        inespecífico.
+      - **¿Hay peritonitis?** — la pregunta crucial, porque la mayoría de las causas de
+        peritonitis en los niños **requieren cirugía**.
+  - type: "prose"
+    title: "Signos de peritonitis"
+    callout: true
+    markdown: |
+      - **Dolor** a la palpación.
+      - Dolor al **moverse**, sobre todo.
+      - **Defensa involuntaria** (espasmo de los músculos abdominales a la palpación).
+      - Un **abdomen rígido** que no se mueve con la respiración.
+      - **Ausencia de ruidos intestinales** con el estetoscopio — un indicador importante.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **No dé nada por vía oral.** Coloque una **sonda nasogástrica** si hay vómitos o
+        distensión.
+      - **Líquidos IV** — en el choque, dé **10–20 ml/kg por bolo en
+        30–60 min** (Ringer lactato/Hartmann o solución salina normal),
+        **revalorando después de cada uno** ([Cuadro 7](topic:who-imci-chart7-iv-fluids-shock)
+        — **sin bolo** en el choque compensado sin UCI; vigile la
+        sobrecarga). Si está deshidratado sin choque, 10–20 ml/kg de solución de Darrow
+        a la mitad / solución salina normal + glucosa al 5% en 20 min; y luego el **150% del
+        mantenimiento**.
+      - **Analgésicos** si el dolor es intenso (**no** enmascaran un problema
+        intraabdominal grave, y pueden facilitar la exploración).
+      - **Antibióticos** si hay signos de peritonitis: **ceftriaxona +
+        metronidazol donde los haya** (de elección); si no,
+        **ampicilina (50 mg/kg IM/IV cada 6 h) + gentamicina (7.5 mg/kg
+        IM/IV una vez al día) + metronidazol (10 mg/kg 3 veces al día)** sigue siendo una
+        pauta aceptable con recursos limitados.
+      - **Valoración urgente** por un cirujano con experiencia en cirugía pediátrica.

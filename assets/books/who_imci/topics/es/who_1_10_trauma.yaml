@@ -1,0 +1,27 @@
+# translated-from-sha256: 46aa4f0a0cab1ce85448fa4581e07bad29d527f2e567504469e0c7847c2bb79f
+topic:
+  id: "who-imci-1-10-trauma"
+  title: "Traumatismos y lesiones"
+  list_subtitle: "1.10 · politraumatismo — revisión primaria y secundaria"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · pending OpenEvidence review"
+  tags: ["traumatismo", "lesión", "revisión primaria", "revisión secundaria", "hemorragia", "aiepi", "pediátrico"]
+  aliases:
+  - "Traumatismo grave"
+  - "Lesiones múltiples"
+  category: "medical"
+  page_number: 38
+  blocks:
+  - type: "prose"
+    title: "Traumatismo grave"
+    highlight: true
+    markdown: |
+      Las lesiones múltiples graves son **potencialmente mortales** — pueden estar afectados varios órganos/
+      extremidades y el niño puede **deteriorarse rápidamente**. La
+      **primera hora** es la más crítica. Cuando hay más de una situación potencialmente
+      mortal, trátelas **a la vez** con un **trabajo en equipo**
+      eficaz.
+  - type: "prose"
+    title: "Consulte"
+    markdown: |
+      - [Revisión primaria (evaluación inicial)](topic:who-imci-1-10-1-primary-survey)
+      - [Revisión secundaria](topic:who-imci-1-10-2-secondary-survey)

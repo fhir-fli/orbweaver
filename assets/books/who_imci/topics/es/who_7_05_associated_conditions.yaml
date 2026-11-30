@@ -1,0 +1,27 @@
+# translated-from-sha256: 4ab2ed0d6f58715c1a37a00fbfadd39f23827b680dc6573e22de1df0e4da5584
+topic:
+  id: "who-imci-7-5-associated-conditions"
+  title: "Enfermedades asociadas"
+  list_subtitle: "7.5 · ojos · anemia · piel · diarrea · TB"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["enfermedades asociadas", "DAG", "pediátrico"]
+  aliases:
+  - "Enfermedades asociadas a la DAG"
+  category: "medical"
+  page_number: 217
+  blocks:
+  - type: "prose"
+    title: "Enfermedades que suelen acompañar a la DAG"
+    highlight: true
+    markdown: |
+      Junto con los [10 pasos del manejo general](topic:who-imci-7-4-general-management),
+      busque y trate estas enfermedades asociadas:
+      - [Problemas oculares (déficit de vitamina A)](topic:who-imci-7-5-1-eye-problems)
+      - [Anemia grave](topic:who-imci-7-5-2-severe-anaemia)
+      - [Lesiones cutáneas en el kwashiorkor](topic:who-imci-7-5-3-skin-kwashiorkor)
+      - [Diarrea continuada](topic:who-imci-7-5-4-continuing-diarrhoea)
+      - [Tuberculosis](topic:who-imci-7-5-5-tuberculosis)
+
+      **Cribe la TB de forma sistemática** en **todo** niño hospitalizado con DAG
+      (prevalencia alta, prueba cutánea poco fiable) — no solo en los que tienen una sospecha
+      clínica evidente.

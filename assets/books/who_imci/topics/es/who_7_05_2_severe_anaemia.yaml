@@ -1,0 +1,56 @@
+# translated-from-sha256: eab1521b0f1c995e94b209607a4332f198cf73cb3d4d143ca6cfb92c8509f17c
+topic:
+  id: "who-imci-7-5-2-severe-anaemia"
+  title: "Anemia grave"
+  list_subtitle: "7.5.2 · transfunda despacio · 20 ml/kg"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["anemia grave", "DAG", "transfusión", "TRACT", "sangre total", "furosemida", "insuficiencia cardíaca", "pediátrico"]
+  aliases:
+  - "Anemia grave en la DAG"
+  category: "medical"
+  page_number: 218
+  blocks:
+  - type: "prose"
+    title: "Cuándo transfundir (solo en las primeras 24 h)"
+    highlight: true
+    markdown: |
+      Transfunda **solo en las primeras 24 h** y solo si:
+      - **Hb < 4 g/dl**, O
+      - **Hb 4–6 g/dl con dificultad respiratoria**.
+  - type: "prose"
+    title: "Volumen — actualizado por el ensayo TRACT"
+    callout: true
+    markdown: |
+      En la DAG, transfunda **despacio y con vigilancia estrecha** (mayor vulnerabilidad
+      cardíaca), pero el **volumen es mayor** que los antiguos 10 ml/kg — el
+      ensayo **TRACT** (NEJM 2019) no observó **ningún episodio de sobrecarga de líquidos** en > 3000
+      transfusiones ni interacción con el estado nutricional:
+      - **Sangre total 20 ml/kg** (o **10 ml/kg de concentrado de hematíes**) como estándar,
+        en ~3–4 h.
+      - **Según la fiebre:** considere **30 ml/kg** de sangre total si está **afebril**
+        (menor mortalidad), pero **20 ml/kg** si está **febril** (el volumen mayor perjudicó
+        a los niños febriles).
+      - **Se prefiere la sangre total al concentrado/a los hematíes sedimentados** — mejor recuperación
+        de la Hb a las 8 h y menos transfusiones repetidas.
+      - Si hay **signos de insuficiencia cardíaca**, dé **concentrado de hematíes** y trate
+        la insuficiencia (vea la vigilancia).
+      - **La furosemida ya no es de rutina** — TRACT no halló sobrecarga sin
+        ella; désela como **precaución** en la DAG o si aparecen signos de sobrecarga.
+      - Los niños con DAG y **edema** pueden tener una redistribución de líquidos que causa
+        una Hb baja **aparente** que **no requiere transfusión**.
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      Vigile el pulso y la respiración, compruebe la presión venosa yugular, explore
+      el abdomen para valorar el tamaño del hígado y ausculte los pulmones **cada 15 min**
+      durante la transfusión.
+      - Si la respiración sube **5/min** o el pulso **25/min**, **transfunda
+        más despacio**.
+      - Si aparecen **crepitantes pulmonares basales o un hígado que aumenta de tamaño, SUSPENDA** la
+        transfusión y dé **furosemida 1 mg/kg IV**.
+
+      **Nueva transfusión:** en lugar de una regla rígida de "no repetir en 4 días",
+      **vigile la Hb de forma seriada** (~a las **8 h, 24 h y días 3–4**) y vuelva a transfundir
+      según el **estado clínico y la evolución de la Hb**. Evite las transfusiones repetidas
+      innecesarias — preferir la **sangre total** reduce la necesidad de una segunda
+      transfusión.

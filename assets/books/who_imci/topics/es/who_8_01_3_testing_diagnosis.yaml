@@ -1,0 +1,120 @@
+# translated-from-sha256: 71673209f93bb9828ca6817365fb72fa8b5d84694856466080b645457caddbc3
+topic:
+  id: "who-imci-8-1-3-testing-diagnosis"
+  title: "Prueba y diagnóstico"
+  list_subtitle: "8.1.3 · anticuerpos frente a virológica · < 18 meses"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "prueba", "diagnóstico", "virológica", "pediátrico"]
+  aliases:
+  - "Prueba del VIH"
+  - "Prueba virológica"
+  category: "medical"
+  page_number: 229
+  blocks:
+  - type: "prose"
+    title: "El problema de los < 18 meses"
+    highlight: true
+    markdown: |
+      El diagnóstico en lactantes expuestos y niños pequeños **< 18 meses** es
+      difícil: los **anticuerpos maternos adquiridos pasivamente** pueden persistir en la
+      sangre del niño, y la lactancia materna añade una exposición continuada. La mayoría de los niños
+      pierden los anticuerpos maternos entre los **9 y los 18 meses**, así que una **prueba
+      virológica** es el **único método fiable** para determinar el estado frente al VIH en un
+      niño < 18 meses.
+
+      Cuando la madre o el niño tienen una **prueba de anticuerpos positiva** y el niño
+      tiene **síntomas que sugieren VIH**, pero no hay prueba virológica
+      disponible, puede hacerse un **diagnóstico presuntivo** de infección por VIH.
+      Haga la prueba virológica en la primera oportunidad para confirmarlo.
+
+      Toda prueba diagnóstica del VIH debe ser **confidencial**, ir acompañada de
+      consejería y hacerse solo con **consentimiento informado**.
+  - type: "prose"
+    title: "Prueba serológica de anticuerpos (ELISA / prueba rápida)"
+    markdown: |
+      Las pruebas rápidas están muy disponibles y son sensibles y fiables para el diagnóstico en
+      niños **> 18 meses**. En los niños **< 18 meses**, una prueba de anticuerpos
+      es una forma sensible de detectar la **exposición** o de **descartar** el VIH en
+      niños que no toman el pecho.
+
+      Las pruebas rápidas pueden usarse para **descartar** el VIH en un niño con desnutrición aguda
+      grave, TB u otra enfermedad grave en zonas de alta prevalencia. En los
+      niños **< 18 meses**, confirme todos los resultados positivos con una prueba
+      virológica lo antes posible; si no es posible, **repita la prueba de anticuerpos a los
+      18 meses**.
+
+      Un niño **≥ 18 meses** con una prueba de anticuerpos positiva puede tener aún
+      **anticuerpos maternos residuales**. Confirme el diagnóstico con una **NAT** antes de
+      comprometer al niño a un tratamiento de por vida.
+  - type: "prose"
+    title: "Pruebas virológicas"
+    markdown: |
+      La detección del **ARN o el ADN** del VIH (prueba de ácidos nucleicos, **NAT**) es el método más
+      fiable en los niños **< 18 meses**. Puede requerir el envío de una
+      muestra a un laboratorio especializado, pero las pruebas son relativamente baratas,
+      fáciles de estandarizar, y pueden hacerse en **gotas de sangre seca**. Pruebas
+      disponibles:
+      - **ADN del VIH** en sangre total o gotas de sangre seca
+      - **ARN del VIH** en plasma o gotas de sangre seca.
+
+      (El **antígeno p24** ultrasensible sigue disponible técnicamente pero ha sido
+      **sustituido por la NAT** y ya no es una recomendación principal.)
+  - type: "prose"
+    title: "NAT en el punto de atención — un gran avance"
+    callout: true
+    markdown: |
+      La **NAT en el punto de atención (NAT-PDA)** — p. ej., **Xpert HIV-1 Qual** y
+      **m-PIMA HIV-1/2 Detect** — da un resultado en **52–90 minutos** a partir de una
+      muestra por **punción en el dedo/talón** (sensibilidad **~98.6%**, especificidad
+      **~99.9%**). Frente a la prueba convencional en gota de sangre seca (resultados
+      en semanas o meses), la NAT-PDA **acorta mucho el tiempo de respuesta** y
+      **aumenta las tasas de inicio del TAR**. Use la NAT-PDA para el diagnóstico precoz del lactante
+      siempre que esté disponible.
+  - type: "prose"
+    title: "Cuándo hacer las pruebas virológicas"
+    markdown: |
+      Haga la prueba **al nacer** en todos los lactantes con exposición perinatal, y luego según un
+      calendario sistemático:
+      - **primera prueba sistemática a los 14–21 días**
+      - **a los 1–2 meses**
+      - **a los 4–6 meses**.
+
+      La prueba **al nacer** es **esencial en los lactantes de alto riesgo** — madre sin TAR,
+      que empezó el TAR tarde, con mala adherencia o con carga viral materna detectable cerca
+      del parto. **No es estrictamente necesaria en los lactantes de bajo riesgo** cuya madre
+      recibió TAR durante todo el embarazo con una carga viral indetectable mantenida,
+      aunque se sigue haciendo con frecuencia.
+
+      **Una prueba virológica positiva** basta para diagnosticar el VIH — **inicie el
+      TAR sin demora**, y obtenga una **segunda muestra** para confirmarlo. Entregue
+      los resultados al centro y a la familia **en el plazo de 4 semanas** desde la toma.
+  - type: "prose"
+    title: "Lactantes amamantados"
+    markdown: |
+      Un lactante amamantado sigue **en riesgo** de adquirir el VIH durante toda
+      la lactancia. **No suspenda la lactancia materna para hacer la prueba.** Haga la prueba
+      **al menos cada 3 meses mientras dure la lactancia**, y de nuevo a las **4–6 semanas
+      y a los 3 meses del cese completo**. Un resultado **negativo** solo descarta
+      de forma fiable el VIH una vez pasado este periodo posterior al cese.
+  - type: "prose"
+    title: "⚠ Si el lactante ha recibido ARV"
+    callout: true
+    markdown: |
+      **Los antirretrovirales suprimen la prueba además del virus.** En un lactante
+      que recibió TAR presuntivo o profilaxis, **tanto la NAT de ARN como la de ADN pueden ser
+      falsamente negativas** mientras el fármaco está presente.
+      - Haga una **prueba virológica adicional 2–6 semanas después de suspender los ARV**
+        antes de aceptar un resultado negativo.
+      - Mientras el lactante **sigue con TAR**, es preferible una prueba de **ADN del VIH**
+        a la de ARN: detecta el **provirus asociado a las células** en lugar de la replicación
+        activa, así que le afecta menos la supresión farmacológica.
+  - type: "prose"
+    title: "Descartar el VIH de forma definitiva"
+    markdown: |
+      En un niño que **no toma el pecho** y **no ha recibido ARV**, el VIH queda
+      **descartado de forma definitiva** con cualquiera de:
+      - **dos NAT negativas** — una a **≥ 1 mes** y otra a **≥ 4 meses**, o
+      - **dos pruebas de anticuerpos negativas** a **≥ 6 meses**.
+
+      En un niño amamantado, el plazo no empieza a contar hasta que la lactancia materna haya
+      **cesado por completo** — vea el periodo posterior al cese de arriba.

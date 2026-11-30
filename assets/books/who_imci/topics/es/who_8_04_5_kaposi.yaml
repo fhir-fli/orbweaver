@@ -1,0 +1,50 @@
+# translated-from-sha256: 73e01e79a2ac84d2a0325a60ced976b31c0bcfd041da0aff810fbb093d0f4bbd
+topic:
+  id: "who-imci-8-4-5-kaposi"
+  title: "Sarcoma de Kaposi"
+  list_subtitle: "8.4.5 · TAR de primera línea · lesiones nodulares · biopsia"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "sarcoma de Kaposi", "lesiones cutáneas", "doxorrubicina", "pediátrico"]
+  aliases:
+  - "Sarcoma de Kaposi"
+  category: "medical"
+  page_number: 246
+  blocks:
+  - type: "prose"
+    title: "Cuándo considerarlo"
+    highlight: true
+    markdown: |
+      Considere un sarcoma de Kaposi en los niños con **lesiones cutáneas nodulares**, adenopatías
+      difusas, y lesiones en el **paladar y la conjuntiva** con
+      equimosis periorbitaria. El diagnóstico suele ser clínico, pero puede confirmarse
+      con una **biopsia con aguja** de las lesiones cutáneas o de un ganglio linfático.
+
+      Sospeche también un Kaposi ante **diarrea persistente, pérdida de peso, obstrucción
+      intestinal, dolor abdominal o un derrame pleural grande**. Considere la remisión
+      a un hospital de mayor nivel.
+  - type: "prose"
+    title: "El TAR es el tratamiento de primera línea"
+    callout: true
+    markdown: |
+      **Inicie el TAR en todos los pacientes infectados por el VIH con SK.**
+      - Enfermedad **localizada (T0)**: **el TAR solo puede bastar**.
+      - Enfermedad **diseminada / visceral (T1)**: añada **quimioterapia sistémica**
+        al TAR — **doxorrubicina liposomal** de primera línea (**paclitaxel** como alternativa;
+        la **pomalidomida** está aprobada por la FDA tras el fracaso del TAR). Los datos pediátricos son
+        limitados — consulte con el especialista/las guías de adultos. Remita.
+  - type: "prose"
+    title: "Evite los glucocorticoides"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **Evite los glucocorticoides en cualquier forma** (sistémicos, inhalados, tópicos,
+      intraarticulares) en un niño con SK — los corticoides se asocian a la **progresión
+      del SK**.
+  - type: "prose"
+    title: "SIRI asociado al SK"
+    markdown: |
+      El **SIRI-SK** puede aparecer **3–6 meses** después de iniciar el TAR — tumefacción
+      y edema de las lesiones. Inicie un **tratamiento sistémico dirigido al SK** en el SIRI-SK.

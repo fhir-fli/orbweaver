@@ -1,0 +1,60 @@
+# translated-from-sha256: cc8493c96311854a1535430826d29eef7f6ce3c2ba7b7b07bee75ba10af541b6
+topic:
+  id: "who-imci-9-2-2-bowel-obstruction"
+  title: "Obstrucción intestinal (recién nacido)"
+  list_subtitle: "9.2.2 · vómito bilioso = urgencia · ecografía"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "obstrucción intestinal", "estenosis pilórica", "recién nacido", "congénito", "pediátrico"]
+  aliases:
+  - "Obstrucción intestinal neonatal"
+  - "Estenosis pilórica"
+  category: "medical"
+  page_number: 265
+  blocks:
+  - type: "prose"
+    title: "Causas en el recién nacido"
+    highlight: true
+    markdown: |
+      La obstrucción intestinal en un recién nacido puede deberse a **estenosis hipertrófica
+      del píloro, atresia intestinal, malrotación con vólvulo, síndrome del tapón
+      de meconio, enfermedad de Hirschsprung (aganglionosis cólica) o ano
+      imperforado**.
+  - type: "prose"
+    title: "Diagnóstico según el nivel"
+    markdown: |
+      El **nivel** de la obstrucción determina la presentación:
+      - Obstrucción **proximal** → vómitos con mínima distensión.
+      - Obstrucción **distal** → distensión, con vómitos tardíos.
+      - **Estenosis pilórica** → vómitos en escopetazo (con fuerza) **no biliosos**,
+        típicamente a las **3–8 semanas** (pico a las 4–6); deshidratación y alteraciones
+        electrolíticas; puede palparse una **masa en forma de oliva** (píloro aumentado de tamaño)
+        en la parte alta del abdomen.
+
+      Considere otras causas de distensión: íleo por sepsis, enterocolitis
+      necrosante, sífilis congénita, ascitis.
+  - type: "prose"
+    title: "Confírmela con ecografía"
+    markdown: |
+      **La ecografía es la prueba de confirmación estándar** de la estenosis hipertrófica
+      del píloro (sensibilidad/especificidad cercanas al **100%**) y ayuda a diagnosticar la
+      **malrotación con vólvulo**. La ecografía en el punto de atención está cada vez más
+      disponible incluso en entornos con recursos limitados. El tratamiento definitivo de la
+      estenosis pilórica es la **piloromiotomía** (abierta o laparoscópica) tras corregir los líquidos /
+      los electrolitos.
+  - type: "prose"
+    title: "El vómito bilioso es una urgencia"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **El vómito bilioso (verde) en un lactante se debe a una obstrucción intestinal
+      mientras no se demuestre lo contrario — es una urgencia quirúrgica.**
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Reanimación inmediata** y **valoración urgente** por un cirujano con experiencia
+        en cirugía pediátrica.
+      - **No dé nada por vía oral.** Coloque una **sonda nasogástrica** si hay vómitos
+        o distensión abdominal.

@@ -1,0 +1,103 @@
+# translated-from-sha256: b73f10238aa9851c9657f520b583128c42c0c3e5c1b2687a6733fe3363831719
+topic:
+  id: "who-imci-5-3-1-severe-persistent"
+  title: "Diarrea persistente grave"
+  list_subtitle: "5.3.1 · hospital · dietas especiales · micronutrientes"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["diarrea persistente grave", "desnutrición", "dieta baja en lactosa", "micronutrientes", "metronidazol", "shigella", "alimentación", "pediátrico"]
+  aliases:
+  - "Diarrea persistente grave"
+  category: "medical"
+  page_number: 137
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      La diarrea que dura **≥ 14 días** con **signos de deshidratación** (Cuadro 12)
+      es una diarrea persistente **grave** y requiere tratamiento **hospitalario**.
+      Busque signos de deshidratación.
+  - type: "prose"
+    title: "Rehidratación — vigile la malabsorción de glucosa"
+    markdown: |
+      - Dé los líquidos según el **Plan B o C**, según corresponda.
+      - Las SRO funcionan en la mayoría de los niños, pero unos pocos tienen **alterada la absorción
+        de glucosa:** las SRO entonces **aumentan** el volumen de las heces, la sed y los signos de
+        deshidratación, y las heces contienen mucha **glucosa no absorbida**. Estos
+        niños necesitan **rehidratación IV** hasta que puedan tomar SRO sin
+        que empeore la diarrea.
+  - type: "prose"
+    title: "Antibióticos — solo para infecciones específicas"
+    markdown: |
+      Los antibióticos de rutina **no son eficaces** y no deben darse. Pero:
+      - **Explore a todo niño** en busca de infecciones no intestinales — neumonía,
+        sepsis, IVU, candidiasis oral, otitis media — y trátelas adecuadamente.
+      - **Sangre en las heces** → un antibiótico oral eficaz frente a
+        **Shigella** ([§5.4](topic:who-imci-5-4-dysentery)).
+      - **Metronidazol oral 10 mg/kg tres veces al día durante 5 días** SOLO si:
+        la microscopía de heces frescas muestra **trofozoítos de Entamoeba histolytica
+        con hematíes en su interior**; se ven trofozoítos/quistes de **giardia**; han fracasado dos
+        antibióticos habitualmente eficaces frente a Shigella; **o** no se dispone de examen
+        de heces y la diarrea persiste **> 1 mes**.
+      - Dé **micronutrientes y vitaminas** (recuadro de abajo).
+  - type: "prose"
+    title: "Alimentación — el núcleo del tratamiento"
+    markdown: |
+      Una alimentación cuidadosa es esencial. **Continúe la lactancia materna** con la frecuencia y
+      duración que el niño quiera. Suspenda otros alimentos **solo 4–6 h** en los
+      niños con deshidratación que se rehidratan con el Plan B o C.
+      - **Lactantes < 6 meses:** fomente la **lactancia materna exclusiva**; ayude a
+        las madres a restablecerla. Si no toma el pecho, dé un sucedáneo de la leche materna **bajo en lactosa o
+        sin lactosa** (p. ej., yogur) con cuchara/taza — no
+        con biberón. Si la madre es VIH positiva, aconséjele sobre el uso correcto del sucedáneo.
+      - **Niños ≥ 6 meses:** reinicie la alimentación en cuanto el niño pueda comer;
+        dé alimentos **seis veces al día** para alcanzar **≥ 110 kcal/kg/día**. Muchos comen
+        mal hasta que se trata una infección grave durante 24–48 h y pueden necesitar
+        al principio alimentación por **sonda nasogástrica**.
+  - type: "prose"
+    title: "Dos dietas recomendadas — pruebe primero la dieta 1"
+    markdown: |
+      Dé la **dieta 1** durante 7 días; si hay signos de **fracaso dietético** o
+      no mejora, suspéndala y dé la **dieta 2** durante 7 días.
+      - **Tratamiento eficaz:** ingesta adecuada, **ganancia de peso** (el signo
+        más importante — peso en aumento ≥ 3 días seguidos), menos deposiciones,
+        sin fiebre.
+      - **Fracaso dietético:** la frecuencia de las deposiciones **aumenta** (a menudo > 10 deposiciones
+        acuosas/día), habitualmente con reaparición de la deshidratación poco después de iniciar una nueva dieta;
+        **o** no hay ganancia de peso diaria en 7 días.
+  - type: "table"
+    title: "Cuadro 14 · Dieta 1 — a base de almidón, con menos leche (baja en lactosa)"
+    column_flex: [4, 2]
+    columns: ["Ingrediente (por 200 ml)", "Cantidad"]
+    rows:
+    - cells: ["Leche entera en polvo (o leche entera líquida: 85 ml)", "**11 g**"]
+    - cells: ["Arroz", "**15 g**"]
+    - cells: ["Aceite vegetal", "**3.5 g**"]
+    - cells: ["Azúcar de caña", "**3.0 g**"]
+    - cells: ["Agua hasta completar", "**200 ml**"]
+    - cells: ["**Objetivo:** ≥ 70 kcal/100 g; ≤ 3.7 g de lactosa/kg/día; 11% de las calorías como proteínas.", ""]
+  - type: "table"
+    title: "Cuadro 15 · Dieta 2 — con menos almidón (cereal), sin leche (sin lactosa)"
+    column_flex: [4, 2]
+    columns: ["Ingrediente (por 200 ml)", "Cantidad"]
+    rows:
+    - cells: ["Huevo entero", "**64 g**"]
+    - cells: ["Arroz", "**3 g**"]
+    - cells: ["Aceite vegetal", "**4 g**"]
+    - cells: ["Glucosa", "**3 g**"]
+    - cells: ["Agua hasta completar", "**200 ml**"]
+    - cells: ["**Nota:** el pollo cocido (12 g) puede sustituir al huevo. Objetivo ≥ 70 kcal/100 g; 10% de las calorías como proteínas.", ""]
+  - type: "prose"
+    title: "Suplementos de multivitaminas y minerales"
+    callout: true
+    markdown: |
+      Dé a **todos** los niños suplementos diarios de multivitaminas y minerales durante
+      **2 semanas** — una gama amplia que incluya **≥ 2 IDR de folato, vitamina A,
+      zinc, magnesio y cobre**. Como guía, una IDR para un niño de 1 año:
+      **folato 50 µg · zinc 10 mg · vitamina A 400 µg · hierro 10 mg · cobre
+      1 mg · magnesio 80 mg**.
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      El personal de enfermería debe controlar **a diario**: peso corporal, temperatura, alimentos tomados y
+      número de deposiciones diarreicas.

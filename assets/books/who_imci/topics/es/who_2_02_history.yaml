@@ -1,0 +1,43 @@
+# translated-from-sha256: b2783f5b8016d6d16295189392dcf4d7fdce12d0184192e01efeef4b9e93a4c4
+topic:
+  id: "who-imci-2-2-history"
+  title: "Anamnesis"
+  list_subtitle: "2.2 · del motivo de consulta a la anamnesis completa"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07-02"
+  tags: ["anamnesis", "motivo de consulta", "historia alimentaria", "diagnóstico", "pediátrico"]
+  aliases:
+  - "Historia clínica"
+  category: "medical"
+  page_number: 42
+  blocks:
+  - type: "prose"
+    title: "Empiece por el motivo de consulta"
+    highlight: true
+    markdown: |
+      Empiece con **"¿Por qué trajo al niño?"**, y luego la **historia de
+      la enfermedad actual**. Los capítulos de cada síntoma orientan las
+      preguntas que dan forma al diagnóstico diferencial.
+  - type: "prose"
+    title: "Abarque la anamnesis más amplia"
+    markdown: |
+      Incluya los antecedentes **personales, de vacunación, familiares, sociales y ambientales**.
+      **Compruebe el estado de vacunación de todo niño enfermo** — la
+      forma más costo-efectiva de reducir las muertes infantiles. En entornos
+      endémicos pregunte también por la **exposición al VIH** (estado serológico de la madre) y cualquier
+      **contacto con TB**. Estos antecedentes llevan a menudo a **mensajes de consejería**:
+      - uso de **mosquitero** frente al paludismo
+      - **lactancia materna, agua segura, saneamiento y lavado de manos con jabón** frente a la diarrea
+      - tener **SRO en casa** para la diarrea precoz
+      - reducir la **contaminación del aire interior** frente a la neumonía
+      - **completar el esquema de vacunación**
+  - type: "prose"
+    title: "Puntos según la edad"
+    markdown: |
+      - **Lactantes menores:** importan los antecedentes del embarazo y el parto; la
+        **historia alimentaria es esencial** (la desnutrición a menudo empieza aquí).
+      - **Niños mayores:** pregunte por los **hitos del desarrollo**; ellos
+        mismos pueden aportar información. Si preocupa el desarrollo,
+        las **Escalas Globales para el Desarrollo Temprano de la OMS (GSED, 2023)** ofrecen una
+        evaluación estandarizada de 0–3 años.
+      - **Establezca una buena relación** con el niño y el padre o la madre **antes de explorar**.
+        Los niños de **8 meses – 5 años** necesitan el enfoque más flexible.

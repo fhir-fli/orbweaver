@@ -38,22 +38,27 @@ void main() {
     }
   });
 
-  // WHO licence 202610340 (WHO-LICENCE.md) covers the English book only:
-  // "Translating: No". In Spanish every WHO page must load its English file.
-  test('WHO stays English in Spanish (no translation licence)', () async {
+  // WHO licence 202611859 (WHO-LICENCE.md) grants the Spanish translation.
+  // In Spanish every WHO page loads its Spanish file.
+  test('WHO loads in Spanish (translation licence 202611859)', () async {
     final en = await loadLibrary();
     final es = await loadLibrary(language: 'es');
     final whoEn = en.firstWhere((b) => b.id == 'who_imci');
     final whoEs = es.firstWhere((b) => b.id == 'who_imci');
     expect(whoEs.allTopics, isNotEmpty);
-    expect(whoEs.title, whoEn.title);
-    for (final t in whoEs.allTopics) {
-      expect(t.asset, isNot(contains('/es/')), reason: t.id);
+    expect(whoEs.title, isNot(whoEn.title));
+    // Formulary drugs are built from <book>/es/formulary.yaml, not a file each.
+    final pages = whoEs.allTopics.where(
+      (t) => !t.asset.startsWith('formulary:'),
+    );
+    expect(pages, isNotEmpty);
+    for (final t in pages) {
+      expect(t.asset, contains('/es/'), reason: t.id);
     }
   });
 
-  // Covers: ours are redrawn in Spanish (tool/l10n/covers.py); WVEMS keeps
-  // its own printed cover and WHO is not licensed for translation.
+  // Covers: ours are redrawn in Spanish (tool/l10n/covers.py); WVEMS and WHO
+  // keep their own printed covers.
   test('Spanish covers where we drew the cover, English elsewhere', () async {
     final es = await loadLibrary(language: 'es');
     String cover(String id) => es.firstWhere((b) => b.id == id).coverAsset;

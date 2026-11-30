@@ -1,0 +1,23 @@
+# translated-from-sha256: db68083dbba05a5c85eb76c1b4c799c5207425a7f01ae2099a9116c2e81343ec
+topic:
+  id: "who-imci-1-6-3-inhaled"
+  title: "Tóxicos inhalados"
+  list_subtitle: "1.6.3 · retire de la fuente, oxígeno, vía aérea"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 (no change)"
+  tags: ["intoxicación", "inhalación", "gas irritante", "oxígeno", "aiepi"]
+  aliases:
+  - "Lesión por inhalación"
+  category: "medical"
+  page_number: 29
+  blocks:
+  - type: "prose"
+    title: "Tóxicos inhalados"
+    highlight: true
+    markdown: |
+      - **Retire al niño de la fuente** de exposición.
+      - **Pida ayuda con urgencia.**
+      - Dé **oxígeno suplementario** si hay dificultad respiratoria, cianosis
+        o **SpO₂ ≤ 90%**.
+      - Los **gases irritantes** pueden causar tumefacción/obstrucción de la vía aérea alta,
+        broncoespasmo y **neumonitis tardía** — pueden necesitarse intubación,
+        broncodilatadores y soporte ventilatorio.

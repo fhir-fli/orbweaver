@@ -1,0 +1,62 @@
+# translated-from-sha256: 6750e285d214eee96416a4354705ac811aa678c890ba06bac0b666e0b9588756
+topic:
+  id: "who-imci-3-5-hie"
+  title: "Encefalopatía hipóxico-isquémica"
+  list_subtitle: "3.5 · tras la asfixia — convulsiones, apnea, alimentación, tono"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (therapeutic hypothermia + HELIX caveat)"
+  tags: ["ehi", "asfixia perinatal", "encefalopatía", "apnea", "hipoxia", "hipotermia terapéutica", "recién nacido", "pediátrico"]
+  aliases:
+  - "EHI"
+  - "Asfixia perinatal"
+  category: "medical"
+  page_number: 51
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      La encefalopatía hipóxico-isquémica (EHI) se debe a la **falta de oxígeno**
+      en los órganos vitales antes, durante o inmediatamente después del nacimiento. El tratamiento
+      inicial es una **reanimación eficaz**
+      ([§3.2](topic:who-imci-3-2-resuscitation)).
+  - type: "prose"
+    title: "Problemas en los días tras el nacimiento"
+    markdown: |
+      - **Convulsiones:** trátelas con **fenobarbital**
+        ([§3.7](topic:who-imci-3-7-convulsions)) de primera línea;
+        el **levetiracetam** es una opción de segunda línea si persisten las convulsiones. Asegúrese
+        de que no hay **hipoglucemia** (mida la glucemia).
+      - **Apnea:** frecuente tras una asfixia perinatal grave, a veces con
+        convulsiones — **reanime con bolsa y mascarilla** y dé **oxígeno con
+        cánulas nasales**.
+      - **Incapacidad para succionar:** alimente con **leche materna extraída por
+        sonda nasogástrica**; evite el vaciamiento gástrico lento, que puede causar
+        regurgitación.
+      - **Tono motor deficiente:** hipotonía, o rigidez de las extremidades (espasticidad).
+  - type: "prose"
+    title: "Hipotermia terapéutica — solo donde haya cuidados intensivos"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      En los lactantes **≥ 36 semanas** con **EHI moderada a grave**, el enfriamiento a
+      **33.5 °C durante 72 h**, iniciado **en las 6 h** siguientes al nacimiento, reduce la muerte
+      y la discapacidad en entornos **de altos recursos** (NNT ≈ 7).
+      **Pero no es seguro en todas partes.** En entornos de ingresos bajos y medianos
+      el ensayo **HELIX** (2021) halló que el enfriamiento **no aportó beneficio y
+      aumentó la mortalidad** (42% frente a 31%). **No enfríe** sin **cuidados intensivos
+      neonatales**, monitorización continua y un protocolo estricto — o un
+      plan de **traslado** a un centro que los tenga.
+  - type: "prose"
+    title: "Pronóstico"
+    markdown: |
+      El pronóstico lo predice la **recuperación de la función motora y de la capacidad
+      de succión**. Un lactante con actividad normal suele evolucionar bien. Uno que sigue
+      **hipotónico o espástico y no puede succionar a la semana** del nacimiento tiene una
+      **lesión cerebral grave** y evoluciona mal. El pronóstico es **menos sombrío**
+      en los lactantes que recuperan la función motora y empiezan a succionar. Donde
+      los haya en el nivel de referencia, la **RM**, el **EEG de amplitud integrada
+      (aEEG)** y la clasificación de **Sarnat modificada** ayudan a afinar el pronóstico.
+      Hable de ello con los padres **con tacto** en todo momento.

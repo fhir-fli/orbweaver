@@ -1,0 +1,32 @@
+# translated-from-sha256: bd63a1abd55db68d567c43423b10ac67e145e947928b76a2962b9e39539b709f
+topic:
+  id: "who-imci-12-7-communicating"
+  title: "Comunicación con el profesional que remitió"
+  list_subtitle: "12.7 · diagnóstico · tratamiento · plan de seguimiento"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["alta", "comunicación", "referencia", "continuidad de la atención", "pediátrico"]
+  aliases:
+  - "Comunicación con el profesional de salud de primer nivel"
+  category: "medical"
+  page_number: 325
+  blocks:
+  - type: "prose"
+    title: "Devuelva la información"
+    highlight: true
+    markdown: |
+      El profesional de salud de primer nivel que **remitió al niño** debe recibir
+      información sobre la atención del niño en el hospital, que incluya:
+      - el **diagnóstico o los diagnósticos**,
+      - el o los **tratamientos administrados** y la **duración de la estancia**,
+      - la **respuesta del niño al tratamiento**,
+      - las **instrucciones** dadas a la madre para el tratamiento de seguimiento u otros cuidados
+        en casa,
+      - otros asuntos de seguimiento (p. ej., **vacunas**).
+  - type: "prose"
+    title: "Use la tarjeta de salud"
+    markdown: |
+      Si el niño tiene una **tarjeta de salud**, anote en ella la información anterior y
+      pida a la madre que **se la enseñe al profesional de salud**. Si no hay tarjeta
+      de salud, anote estos datos en una **nota breve** para la madre y el profesional
+      de salud. Donde exista, un **sistema de referencia electrónico o la comunicación
+      por teléfono móvil** puede complementar la nota escrita para un traspaso más fiable.

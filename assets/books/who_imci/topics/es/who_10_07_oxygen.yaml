@@ -1,0 +1,81 @@
+# translated-from-sha256: 745eb88d4f5b1f5f07617664a7e534b29c479e170c916d6ff3c36c8d0ffc9dfa
+topic:
+  id: "who-imci-10-7-oxygen"
+  title: "Oxigenoterapia"
+  list_subtitle: "10.7 · SpO2 < 90% · cánulas nasales · alto flujo donde exista"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "oxígeno", "pulsioximetría", "cánulas nasales", "pediátrico"]
+  aliases:
+  - "Oxigenoterapia"
+  - "Oxígeno"
+  category: "medical"
+  page_number: 312
+  blocks:
+  - type: "prose"
+    title: "Indicaciones"
+    highlight: true
+    markdown: |
+      La oxigenoterapia debe **guiarse por la pulsioximetría** — dé oxígeno a los
+      niños con una **saturación de oxígeno < 90%.** Cuando no se dispone de pulsioxímetro,
+      la necesidad se guía por **signos clínicos** (menos fiables). Dé
+      oxígeno a los niños con neumonía muy grave, bronquiolitis o asma que
+      presenten:
+      - **cianosis central**,
+      - **incapacidad para beber** (cuando se debe a dificultad respiratoria),
+      - **tiraje subcostal grave**,
+      - **frecuencia respiratoria ≥ 70/min**,
+      - **quejido con cada respiración** (en lactantes pequeños), o
+      - **alteración del estado mental.**
+  - type: "prose"
+    title: "Fuentes"
+    markdown: |
+      El oxígeno debe estar **disponible en todo momento.** Las dos fuentes principales son
+      los **cilindros** y los **concentradores de oxígeno** — compruebe que todo el equipo es
+      **compatible.**
+  - type: "prose"
+    title: "Administración de oxígeno"
+    callout: true
+    markdown: |
+      **Las cánulas nasales son el método preferido** en la mayoría de las circunstancias — seguras,
+      no invasivas, fiables, y no obstruyen la vía aérea nasal.
+      Los catéteres nasales o nasofaríngeos son una alternativa **solo cuando no hay
+      cánulas.** **No se recomiendan las cámaras cefálicas.** Una **mascarilla con
+      reservorio** administra oxígeno al 100% para la reanimación.
+      - **Cánulas nasales:** tubos cortos justo dentro de las fosas nasales, fijados con esparadrapo
+        en las mejillas. Ajuste un flujo de **1–2 litros/min (0.5 litros/min en lactantes
+        pequeños)** — aporta hasta un **40%** de oxígeno inspirado. **No requiere
+        humidificación.** Mantenga las fosas nasales libres de moco.
+      - **Catéter nasal (6 u 8 FG):** introdúzcalo hasta el fondo de la cavidad nasal, una
+        distancia igual a la que va del lateral de la fosa nasal al **borde interno de la
+        ceja**. Flujo **1–2 litros/min.** No requiere humidificación.
+      - **Catéter nasofaríngeo (6 u 8 FG):** introdúzcalo hasta la faringe justo por debajo de la
+        úvula, una distancia igual a la que va del lateral de la fosa nasal a la **parte delantera de la oreja.**
+        Flujo **1–2 litros/min** (evite la distensión gástrica). **Requiere
+        humidificación.**
+      - La **cánula nasal de alto flujo (CNAF)** es una opción **donde exista** para un
+        niño con **dificultad respiratoria moderada a grave que no mejora con
+        oxígeno de bajo flujo estándar** — requiere más equipo y formación. En la
+        **hipoxemia grave del lactante, la nCPAP puede ser superior a la CNAF.**
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      Forme al personal de enfermería para colocar y fijar correctamente las cánulas; revise el equipo
+      con regularidad y **limpie las cánulas al menos dos veces al día.** Vigile al niño al
+      menos **cada 3 h**: saturación de oxígeno (por oxímetro), posición de las cánulas,
+      fugas en el sistema, flujo correcto y obstrucción de la vía aérea por moco
+      (límpiela con una mecha húmeda o aspiración suave).
+  - type: "prose"
+    title: "Pulsioximetría y duración"
+    markdown: |
+      La saturación de oxígeno normal a nivel del mar es del **95–100%**; desciende en la neumonía
+      grave. Ajuste el flujo de oxígeno hasta una **SpO₂ > 90%** estable sin desperdiciar
+      oxígeno. (En las cardiopatías o neumopatías cianóticas, la saturación puede no subir con
+      oxígeno.) **La evidencia emergente apoya objetivos algo más bajos** (aceptar una
+      **SpO₂ ≥ 88–92%**) en algunos entornos, lo que ahorra un oxígeno escaso — pero
+      **> 90% sigue siendo el estándar** de este manual.
+
+      **Continúe el oxígeno** hasta que el niño pueda mantener una **SpO₂ > 90% con aire ambiente.**
+      Cuando esté estable y mejorando, retire el oxígeno durante unos minutos; si la
+      saturación se mantiene **> 90%**, suspéndalo, pero **vuelva a comprobarla media hora
+      después** y cada 3 h el primer día. Cuando no hay oxímetro,
+      la duración se guía por los signos clínicos (menos fiables).

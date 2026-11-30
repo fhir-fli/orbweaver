@@ -1,0 +1,60 @@
+# translated-from-sha256: 06d483a45f6690aaa25f58dc16c214b98b2eedde34506bec44efb8ed141015b5
+topic:
+  id: "who-imci-7-4-general-management"
+  title: "Manejo general — 10 pasos"
+  list_subtitle: "7.4 · estabilización y luego rehabilitación · Cuadro 21"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["manejo general", "DAG", "diez pasos", "estabilización", "rehabilitación", "pediátrico"]
+  aliases:
+  - "DAG 10 pasos"
+  category: "medical"
+  page_number: 200
+  blocks:
+  - type: "prose"
+    title: "Plan de atención hospitalaria"
+    highlight: true
+    markdown: |
+      Para la evaluación de triaje y el manejo del **choque**, vea el
+      [Capítulo 1](topic:who-imci-1-1-triage). El tratamiento consta de **10 pasos en
+      dos fases** — **estabilización inicial** y luego **rehabilitación**
+      (Cuadro 21).
+
+      **Si hay ulceración corneal:** dé **vitamina A**, instile gotas de
+      **cloranfenicol o tetraciclina** y de **atropina** en el ojo,
+      cubra con un **parche ocular empapado en suero salino** y vende
+      ([§7.5.1](topic:who-imci-7-5-1-eye-problems)). La **anemia grave**, si
+      la hay, requiere tratamiento urgente ([§7.5.2](topic:who-imci-7-5-2-severe-anaemia)).
+  - type: "table"
+    title: "Cuadro 21 · Calendario del manejo de la DAG complicada"
+    column_flex: [4, 4, 3]
+    columns: ["Paso", "Estabilización (días 1–7)", "Rehabilitación (sem 2–6)"]
+    rows:
+    - cells: ["**1. Hipoglucemia**", "Días 1–2", "—"]
+    - cells: ["**2. Hipotermia**", "Días 1–2", "—"]
+    - cells: ["**3. Deshidratación**", "Días 1–2", "—"]
+    - cells: ["**4. Electrolitos**", "Días 1–7", "continúa →"]
+    - cells: ["**5. Infección**", "Días 1–7", "—"]
+    - cells: ["**6. Micronutrientes**", "Días 1–7 (**sin hierro**)", "**con hierro** →"]
+    - cells: ["**7. Inicio de la alimentación**", "Días 1–7 (F-75)", "—"]
+    - cells: ["**8. Alimentación de recuperación**", "—", "Semanas 2–6 (F-100/ATLC)"]
+    - cells: ["**9. Estimulación sensorial**", "Días 1–7", "continúa →"]
+    - cells: ["**10. Preparación para el seguimiento**", "—", "Semanas 2–6"]
+  - type: "prose"
+    markdown: |
+      En la atención **ambulatoria** la **fase de rehabilitación suele prolongarse más allá de
+      6 semanas**, ya que la ganancia de peso suele ser más lenta que en el hospital.
+  - type: "prose"
+    title: "Los 10 pasos"
+    markdown: |
+      1. [Hipoglucemia](topic:who-imci-7-4-1-hypoglycaemia)
+      2. [Hipotermia](topic:who-imci-7-4-2-hypothermia)
+      3. [Deshidratación](topic:who-imci-7-4-3-dehydration)
+      4. [Desequilibrio electrolítico](topic:who-imci-7-4-4-electrolytes)
+      5. [Infección](topic:who-imci-7-4-5-infection)
+      6. [Déficits de micronutrientes](topic:who-imci-7-4-6-micronutrients)
+      7. [Realimentación inicial](topic:who-imci-7-4-7-initial-refeeding)
+      8. [Alimentación para el crecimiento de recuperación](topic:who-imci-7-4-8-catchup-feeding)
+      9. [Estimulación sensorial](topic:who-imci-7-4-9-sensory-stimulation)
+      10. Preparación para el seguimiento ([§7.6](topic:who-imci-7-6-discharge))
+
+      Vea también [DAG en lactantes < 6 meses](topic:who-imci-7-4-10-infants-under6m).

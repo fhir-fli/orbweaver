@@ -1,0 +1,35 @@
+# translated-from-sha256: 06de393691d1b63ec24a60ca765b05fda37efcf94cad016bb94bfbca9190f9b0
+topic:
+  id: "who-imci-9-4-9-rectal-prolapse"
+  title: "Prolapso rectal"
+  list_subtitle: "9.4.9 · redúzcalo con suavidad · trate la causa"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 (no change)"
+  tags: ["cirugía", "prolapso rectal", "helmintos", "fibrosis quística", "pediátrico"]
+  aliases:
+  - "Prolapso rectal"
+  category: "medical"
+  page_number: 287
+  blocks:
+  - type: "prose"
+    title: "Esfuerzo y mala nutrición"
+    highlight: true
+    markdown: |
+      El prolapso rectal se debe al **esfuerzo durante la defecación** y se
+      asocia a la **diarrea crónica y la mala nutrición**. Entre los factores causales
+      están los parásitos intestinales (p. ej., **Trichuris**) y la **fibrosis quística**.
+
+      El prolapso aparece al defecar — al principio se reduce espontáneamente, pero
+      más adelante puede requerir una **reducción manual**. Puede complicarse con **hemorragia**
+      o incluso **estrangulación con gangrena**.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - Si el prolapso **no está necrosado** (rosado o rojo, y sangra), redúzcalo con
+        **presión suave y constante**.
+      - Aplique un **vendaje firme a través de las nalgas** para mantener la reducción.
+      - **Corrija la causa subyacente** de la diarrea y la desnutrición.
+      - Trate los **helmintos** — **mebendazol 100 mg por vía oral dos veces al día durante
+        3 días**, o **500 mg en dosis única**.
+      - **Valoración** por un cirujano con experiencia en cirugía pediátrica — el prolapso
+        recurrente puede requerir un **cerclaje de Thiersch**.
