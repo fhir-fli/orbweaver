@@ -1,0 +1,77 @@
+# translated-from-sha256: 7433b2e0fdaf61191b6cc6c365c130317e6f915359870b43e5a17ebe0593e65e
+topic:
+  id: "who-imci-9-3-6-wound-care"
+  title: "Principios del cuidado de las heridas"
+  list_subtitle: "9.3.6 · torniquete · tétanos (ACIP) · cierre · SARM"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "cuidado de las heridas", "hemorragia", "tétanos", "cierre de heridas", "pediátrico"]
+  aliases:
+  - "Cuidado de las heridas"
+  category: "medical"
+  page_number: 279
+  blocks:
+  - type: "prose"
+    title: "Tres objetivos"
+    highlight: true
+    markdown: |
+      Los objetivos del cuidado de las heridas: **detener la hemorragia, prevenir la infección, valorar el daño
+      de las estructuras subyacentes y favorecer la cicatrización.**
+  - type: "prose"
+    title: "Detenga la hemorragia"
+    markdown: |
+      - La **presión directa** controla la mayoría de las hemorragias — eleve el miembro, aplique
+        presión directa, y luego un vendaje compresivo.
+      - En la **hemorragia de una extremidad potencialmente mortal** que la presión no
+        controla, aplique un **torniquete** — los torniquetes modernos para traumatismos son **seguros
+        mucho más allá de 10 minutos** (habitualmente hasta **~2 horas**) y están
+        **respaldados en los niños**. Anote la hora de colocación. **La drepanocitosis
+        es una contraindicación relativa, no absoluta** — úselo si la hemorragia es
+        potencialmente mortal.
+  - type: "prose"
+    title: "Prevenga la infección"
+    markdown: |
+      Limpiar la herida es el paso **más importante**. Limpie la piel de alrededor
+      con agua y jabón o antiséptico; vierta agua y antiséptico **dentro de**
+      la herida. Tras la **anestesia local** (lidocaína ≤ 3 mg/kg, o bupivacaína
+      ≤ 1 ml/kg), busque cuerpos extraños y extirpe el tejido muerto; las heridas grandes
+      requieren anestesia general.
+
+      Los antibióticos **no** suelen ser necesarios cuando las heridas se limpian con cuidado;
+      dé antibióticos si: **> 12 h de evolución** (probablemente infectada), o **muy
+      penetrante** (palo sucio, cuchillo, mordedura de animal).
+  - type: "prose"
+    title: "Profilaxis antitetánica"
+    callout: true
+    markdown: |
+      Decida según el **tipo de herida × el estado vacunal** (ACIP):
+      - **Herida limpia y menor:** dé **toxoide tetánico (Td/con DTP)** solo
+        si hay **< 3 dosis previas** o la última dosis fue hace **> 10 años**.
+      - **Herida sucia / con riesgo de tétanos** (contaminada, punzante, por aplastamiento, quemadura):
+        dé **toxoide** si hay **< 3 dosis** o han pasado **> 5 años** desde la última, **y**
+        dé **inmunoglobulina antitetánica (IGT)** — o suero antitetánico donde no haya
+        IGT — si el niño ha recibido **< 3 dosis o su estado es desconocido**.
+      - Dé el toxoide y la IGT en **sitios distintos** con jeringas distintas.
+  - type: "prose"
+    title: "Cierre de las heridas"
+    markdown: |
+      - **< 24 h de evolución, limpiada satisfactoriamente:** puede cerrarse (**cierre
+        primario**).
+      - **NO la cierre** si tiene > 24 h, está muy contaminada o es una mordedura de animal.
+      - **Cierre primario diferido:** rellénela ligeramente con gasa estéril húmeda; si está
+        limpia a las 48 h, ciérrela.
+      - **Herida infectada:** rellénela ligeramente y deje que cicatrice sola.
+  - type: "prose"
+    title: "Infecciones de las heridas"
+    markdown: |
+      Signos: dolor, tumefacción, enrojecimiento, calor, salida de pus.
+      - **Abra** la herida si se sospecha pus; límpiela con desinfectante; rellénela
+        ligeramente con gasa estéril húmeda y cambie el apósito cada día.
+      - Antibióticos hasta que se resuelva la celulitis circundante (normalmente 5 días).
+      - **Cloxacilina (25–50 mg/kg por vía oral 4 veces al día)** en la mayoría de las heridas (posible
+        **S. aureus**). Donde el **SARM adquirido en la comunidad** es prevalente, o en una
+        infección purulenta/con formación de absceso, **cubra el SARM** — p. ej.,
+        **clindamicina** o **trimetoprima–sulfametoxazol** — tras la incisión y el
+        drenaje. Si se sospecha flora intestinal: **ampicilina 50 mg/kg IM/IV cada
+        6 h** (por vía oral, use **amoxicilina 40 mg/kg 2–3 veces al día** — la ampicilina
+        oral se absorbe mal y de forma irregular) **+ gentamicina
+        (7.5 mg/kg IM/IV una vez al día) + metronidazol (7.5 mg/kg 3 veces al día)**.

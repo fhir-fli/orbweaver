@@ -1,0 +1,46 @@
+# translated-from-sha256: 754308ac374aa85fa733382d6cf514ae56160a64e634ef8e9475aecfebf9f253
+topic:
+  id: "who-imci-a1-3-ng-tube"
+  title: "Sonda nasogástrica"
+  list_subtitle: "A1.3 · medir, introducir, confirmar"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + ASPEN NOVEL"
+  tags: ["procedimientos", "sonda nasogástrica", "sonda ng", "alimentación", "prueba de pH", "anexo 1", "pediátrico"]
+  aliases:
+  - "Sonda NG"
+  - "Nasogástrica"
+  category: "medical"
+  page_number: 345
+  blocks:
+  - type: "prose"
+    title: "Colocación"
+    highlight: true
+    markdown: |
+      - Sostenga la punta junto a la nariz del niño y **mida**: desde la
+        **nariz → lóbulo de la oreja → apéndice xifoides**, y luego hasta un punto **a medio
+        camino entre el xifoides y el ombligo** (el método **NEMU** —
+        más exacto, menos sondas que quedan en el esófago). **Marque la sonda**
+        en ese punto.
+      - Sujete firmemente al niño. **Lubrique la punta con un lubricante
+        hidrosoluble** (o agua limpia si no lo hay) e introdúzcala **directamente por una
+        fosa nasal**, empujando despacio. Debe bajar con facilidad hasta el
+        estómago **sin resistencia**. Al llegar a la marca, **fije la
+        sonda con esparadrapo** en la nariz.
+      - **Confirme la colocación:** aspire una pequeña cantidad de contenido gástrico
+        y pruébelo en una **tira indicadora de pH** — un **pH ≤ 5.5 confirma la
+        colocación gástrica** (use una tira de pH numérica, **no papel tornasol**).
+      - **Si no se obtiene aspirado, o el pH no es concluyente, o hay
+        cualquier duda → haga una radiografía** (el patrón oro) antes de usar la
+        sonda. **NO confíe en inyectar aire y auscultar sobre el abdomen**
+        — esa prueba no distingue la colocación gástrica de la respiratoria o la esofágica.
+      - Con la sonda colocada, conecte una **jeringa de 20 ml (sin el
+        émbolo)** al extremo y **vierta el alimento o el líquido** en la jeringa,
+        dejando que fluya **por gravedad**.
+  - type: "prose"
+    title: "Si también se está dando oxígeno"
+    markdown: |
+      Se prefiere una **cánula nasal** para el oxígeno (que se sitúa en las narinas)
+      **donde la haya**, dejando las fosas nasales libres para la sonda de alimentación.
+      Si el **oxígeno se da por catéter nasofaríngeo** (lo estándar en
+      muchos entornos), pase **ambas sondas por la misma fosa nasal** y mantenga la
+      otra fosa permeable limpiando las costras y las secreciones — **o pase
+      la sonda de alimentación por la boca**.

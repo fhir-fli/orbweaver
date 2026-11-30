@@ -1,0 +1,48 @@
+# translated-from-sha256: 7c9c3921f8acc172fe2dab3b756ae69effa300896f3176bf8faa64424cf73bda
+topic:
+  id: "who-imci-5-2-acute"
+  title: "Diarrea aguda"
+  list_subtitle: "5.2 · evalúe la deshidratación (Cuadro 12)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["diarrea aguda", "deshidratación", "evaluación", "SRO", "pliegue cutáneo", "pediátrico"]
+  aliases:
+  - "Evaluación de la deshidratación"
+  category: "medical"
+  page_number: 127
+  blocks:
+  - type: "prose"
+    title: "Clasifique la deshidratación y luego elija un plan"
+    highlight: true
+    markdown: |
+      En **todo** niño con diarrea, clasifique la hidratación como **deshidratación
+      grave**, **algún grado de deshidratación** o **sin deshidratación** (Cuadro 12) y
+      dé el plan de tratamiento correspondiente. Valore el estado general, busque
+      **ojos hundidos**, haga el **pliegue cutáneo**, y ofrezca líquido para ver si el
+      niño está **sediento** o **bebe mal**.
+  - type: "prose"
+    title: "Cómo explorarlo"
+    markdown: |
+      - **Pliegue cutáneo:** pellizque la piel del abdomen; en la deshidratación regresa
+        **lentamente** (algún grado) o **muy lentamente, ≥ 2 s** (grave).
+      - **Ojos:** busque el aspecto **hundido**.
+      - **Bebida:** ofrezca líquido — **bebe con avidez / sediento** sugiere algún grado de
+        deshidratación; **bebe mal o no puede beber** sugiere grave.
+      - **Estado mental:** inquieto/irritable (algún grado) → **letárgico o
+        inconsciente** (grave).
+  - type: "table"
+    title: "Cuadro 12 · Clasificación de la gravedad de la deshidratación"
+    column_flex: [3, 5, 5]
+    columns: ["Clasificación", "Signos (dos o más)", "Tratamiento"]
+    rows:
+    - cells: ["**Deshidratación grave**", "**Letargia / inconsciencia**; ojos hundidos; no puede beber o bebe mal; **el pliegue cutáneo regresa muy lentamente (≥ 2 s)**", "**Plan C** — líquidos IV en el hospital ([§5.2.1](topic:who-imci-5-2-1-severe-dehydration))"]
+    - cells: ["**Algún grado de deshidratación**", "**Inquietud, irritabilidad**; ojos hundidos; **bebe con avidez, sediento**; el pliegue cutáneo regresa lentamente", "**Plan B** — SRO, luego revalore ([§5.2.2](topic:who-imci-5-2-2-some-dehydration))"]
+    - cells: ["**Sin deshidratación**", "No hay signos suficientes para clasificarla como algún grado de deshidratación o deshidratación grave", "**Plan A** — líquidos y alimentos en casa ([§5.2.3](topic:who-imci-5-2-3-no-dehydration))"]
+  - type: "prose"
+    title: "Cómo interpretar signos mixtos"
+    callout: true
+    markdown: |
+      La clasificación requiere **dos o más** signos de una categoría. Si un niño tiene
+      solo **un** signo de deshidratación grave junto con un signo de algún grado de
+      deshidratación (p. ej., **inquieto/irritable y bebe mal**), clasifíquelo
+      como **algún grado de deshidratación** — pero revalore con frecuencia, ya que la diarrea puede
+      progresar.

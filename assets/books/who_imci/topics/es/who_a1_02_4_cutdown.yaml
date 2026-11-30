@@ -1,0 +1,44 @@
+# translated-from-sha256: 611d93e3b3b26abf8b316359dd4dc8ee4d5bf4fcf8d6e221de30f53764a36605
+topic:
+  id: "who-imci-a1-2-4-cutdown"
+  title: "Venodisección"
+  list_subtitle: "A1.2.4 · vena safena mayor"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + IO-preferred"
+  tags: ["procedimientos", "venodisección", "vena safena", "anexo 1", "pediátrico"]
+  aliases:
+  - "Venodisección"
+  - "Venodisección de la safena"
+  category: "medical"
+  page_number: 343
+  blocks:
+  - type: "prose"
+    title: "Cuándo usarla"
+    highlight: true
+    markdown: |
+      La venodisección es **menos adecuada si la rapidez es esencial** (lleva
+      más tiempo que una vía intraósea o periférica). **Prefiera el
+      [acceso intraóseo](topic:who-imci-a1-2-2-intraosseous) en una
+      urgencia** — es más rápido e igual de fiable, y ha sustituido en gran medida
+      a la venodisección de la safena. Reserve la venodisección para cuando no haya agujas IO.
+  - type: "prose"
+    title: "Técnica"
+    markdown: |
+      - **Inmovilice** la pierna y limpie la piel. Identifique la
+        **vena safena mayor** — **medio través de dedo** (lactante) o **un través
+        de dedo** (niño mayor) **por encima y por delante del maléolo
+        medial**.
+      - Infiltre la piel con **lidocaína al 1%** y haga una incisión
+        **perpendicular** al trayecto de la vena. **Diseque de forma roma** el
+        tejido subcutáneo con una pinza hemostática.
+      - Identifique y libere un **segmento de vena de 1–2 cm**. Pase una **ligadura proximal y
+        otra distal**.
+      - **Ligue el extremo distal**, dejando los cabos largos.
+      - Haga un pequeño orificio en la parte superior de la vena expuesta e introduzca
+        la cánula, sujetando la ligadura distal para estabilizar la posición
+        de la vena.
+      - **Fije** la cánula con la ligadura superior.
+      - Conecte una jeringa con solución salina y asegúrese de que el líquido fluye libremente. Si
+        no, compruebe que la cánula está en la vena o retírela un poco.
+      - Anude la ligadura distal alrededor de la cánula, cierre la incisión cutánea
+        con **puntos sueltos**, fije la cánula a la piel y cúbrala
+        con un apósito estéril.

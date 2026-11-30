@@ -1,0 +1,46 @@
+# translated-from-sha256: 9d6822c1d7fddbdc9fd86cab74cd5cf2a5f89a87da0a893616140500a2737bb1
+topic:
+  id: "who-imci-4-3-2-abscess"
+  title: "Absceso pulmonar"
+  list_subtitle: "4.3.2 · cavidad de pared gruesa · antibióticos empíricos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["absceso pulmonar", "cavidad", "empiema", "cloxacilina", "respiratorio", "pediátrico"]
+  aliases:
+  - "Absceso pulmonar"
+  category: "medical"
+  page_number: 89
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una **cavidad circunscrita de pared gruesa** en el pulmón que contiene material
+      purulento por supuración y necrosis del parénquima pulmonar. Suele
+      aparecer en una **zona de neumonía no resuelta** — por aspiración
+      pulmonar, aclaramiento disminuido, fenómenos embólicos o diseminación
+      hematógena.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **fiebre**
+      - **dolor torácico pleurítico**
+      - **expectoración o hemoptisis**
+      - **pérdida de peso**
+      - A la exploración: menor movimiento torácico, ruidos respiratorios disminuidos,
+        matidez a la percusión, crepitantes, respiración bronquial.
+      - **Radiografía de tórax:** una cavidad solitaria de pared gruesa, con o sin
+        **nivel hidroaéreo**.
+      - **Ecografía / TC:** para localizar la lesión y guiar el drenaje o la
+        punción aspirativa.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      La elección del antibiótico suele ser **empírica**, según el organismo
+      supuesto.
+      - **Ampicilina** — o **cloxacilina / flucloxacilina 50 mg/kg** IM/IV
+        cada 6 h — **+ gentamicina 7.5 mg/kg** IM/IV una vez al día. Continúe como en
+        el empiema ([§4.3.1](topic:who-imci-4-3-1-effusion)) hasta **3 semanas**.
+      - **Manejo quirúrgico** en un absceso grande — sobre todo con
+        hemoptisis o deterioro clínico pese a antibióticos adecuados.
+        El drenaje suele ser un **drenaje percutáneo con tubo** o una
+        **punción aspirativa guiada por ecografía**.

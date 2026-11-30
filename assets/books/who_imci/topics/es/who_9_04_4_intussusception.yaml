@@ -1,0 +1,55 @@
+# translated-from-sha256: 4a4337e068344975e5abf939f9e68a65b715d687ff0a43b26c4caf6aca797a88
+topic:
+  id: "who-imci-9-4-4-intussusception"
+  title: "Invaginación intestinal"
+  list_subtitle: "9.4.4 · heces en jalea de grosella · enema guiado por ecografía"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Liu 2024 / Chukwu 2023"
+  tags: ["cirugía", "invaginación intestinal", "obstrucción intestinal", "enema", "pediátrico"]
+  aliases:
+  - "Invaginación intestinal"
+  category: "medical"
+  page_number: 284
+  blocks:
+  - type: "prose"
+    title: "Un segmento se introduce en el siguiente"
+    highlight: true
+    markdown: |
+      Una forma de obstrucción intestinal en la que un segmento del intestino **se introduce
+      en el siguiente** — sobre todo en la **unión ileocecal**. Suele darse
+      en niños **< 2 años**, pero puede aparecer en niños mayores.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **Temprano:** dolor abdominal cólico con vómitos; el niño llora de
+        dolor, se dobla y encoge las piernas.
+      - **Tardío:** palidez, distensión, dolor a la palpación, **diarrea con sangre
+        ('heces en jalea de grosella')** y deshidratación. Las heces en jalea de
+        grosella son un signo **tardío**, presente solo en el **~30–60%** — su
+        **ausencia no descarta** la invaginación; no deje que retrase el
+        diagnóstico.
+      - Una **masa abdominal palpable** (empieza en la fosa ilíaca derecha, puede
+        extenderse a lo largo del trayecto del colon).
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      **Organice una valoración urgente** por un cirujano con experiencia en cirugía pediátrica.
+      Pase a la operación si **fracasa la reducción con enema**. Si el intestino está
+      **isquémico o necrosado**, es necesaria la resección. Traslade al niño si no hay nadie
+      con experiencia en la reducción con enema o en las pruebas de imagen.
+
+      **De elección: enema con solución salina (hidrostático) guiado por ecografía** — mayor
+      éxito y menos perforaciones que con fluoroscopia, **sin radiación**,
+      **menor coste**, y la ecografía está más disponible que la fluoroscopia
+      (especialmente ventajoso aquí). El **enema de aire (neumático)** es una buena
+      alternativa donde lo haya.
+  - type: "prose"
+    title: "Enema de bario — recurso si no hay ecografía"
+    markdown: |
+      Si no es posible la reducción ecográfica/neumática, **reducción con enema
+      de bario bajo control radiológico**: una sonda de Foley de 35 ml sin lubricar en el
+      recto, con el balón inflado y las nalgas sujetas; el bario templado en solución salina fluye
+      por gravedad desde **1 m** de altura y entra en el colon bajo control radiológico. Un
+      **'menisco'** cóncavo confirma el diagnóstico; la presión de la columna la reduce lentamente
+      — la reducción solo es completa cuando **varias asas de intestino delgado se llenan**
+      de bario.

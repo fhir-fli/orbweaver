@@ -1,0 +1,78 @@
+# translated-from-sha256: 86a8c6beb7848622e09483eb5b22e451425d37d49714ea43cfb283dd7584b4ef
+topic:
+  id: "who-imci-3-8-bacterial-infection"
+  title: "Infección bacteriana grave"
+  list_subtitle: "3.8 · sepsis neonatal — signos y antibióticos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (WHO 2015/2019 PSBI)"
+  tags: ["sepsis neonatal", "infección bacteriana", "ampicilina", "gentamicina", "amoxicilina", "onfalitis", "pediátrico"]
+  aliases:
+  - "Sepsis neonatal"
+  category: "medical"
+  page_number: 54
+  blocks:
+  - type: "prose"
+    title: "Quién está en riesgo"
+    highlight: true
+    markdown: |
+      Los recién nacidos con **factores de riesgo documentados**
+      ([§3.4](topic:who-imci-3-4-infection-prevention)) tienen más probabilidad de
+      presentar una infección bacteriana grave. Todos los **signos de peligro**
+      ([§3.6](topic:who-imci-3-6-danger-signs)) son signos de ella, pero hay
+      otros.
+  - type: "prose"
+    title: "Signos"
+    markdown: |
+      Otros signos de infección bacteriana grave:
+      - **ictericia grave**
+      - **distensión abdominal grave**
+
+      **Signos de infección localizada:**
+      - **signos de neumonía** (§4.2)
+      - **pústulas cutáneas numerosas o graves**
+      - **enrojecimiento umbilical que se extiende a la piel periumbilical**
+      - **ombligo que supura pus**
+      - **fontanela abombada** (vea
+        [Meningitis · §3.9](topic:who-imci-3-9-meningitis))
+      - **articulaciones dolorosas, tumefacción articular, menor movilidad**, e
+        irritabilidad al manipular esas zonas
+  - type: "prose"
+    title: "Tratamiento antibiótico"
+    markdown: |
+      Dé **antibióticos empíricos** ante la sospecha de sepsis neonatal.
+      - **Ingrese** en el hospital.
+      - Cuando sea posible, haga una **punción lumbar y obtenga hemocultivos
+        antes** de iniciar los antibióticos.
+      - Primera línea: **ampicilina (o penicilina) + gentamicina** (dosis
+        §3.14).
+      - Con mayor riesgo de **estafilococo** (pústulas cutáneas extensas,
+        absceso u onfalitis con signos de sepsis): dé **cloxacilina +
+        gentamicina**.
+      - Trate durante **al menos 7–10 días**, guiándose por la **respuesta clínica y
+        los resultados del cultivo**.
+      - Si **no mejora en 2–3 días**, cambie los antibióticos o remita.
+  - type: "prose"
+    title: "Cuando la referencia no es factible (pautas de PSBI de la OMS)"
+    markdown: |
+      Sigue prefiriéndose la ampicilina + gentamicina en el hospital. Si la familia
+      **no puede llegar al hospital**, la OMS permite el tratamiento **ambulatorio** según
+      la gravedad ([clasificación · §3.6](topic:who-imci-3-6-danger-signs)):
+      - **Enfermedad crítica** → igualmente **remita**; si es imposible, dé
+        **gentamicina inyectable una vez al día + ampicilina inyectable dos veces
+        al día** hasta que la referencia sea posible o durante **≥ 7 días**.
+      - **Infección grave clínica** → **gentamicina inyectable una vez al día
+        durante 2 días + amoxicilina oral 50 mg/kg dos veces al día durante 7 días**.
+      - **Neumonía grave** (respiración rápida aislada, 7–59 días) → **amoxicilina
+        oral 50 mg/kg dos veces al día durante 7 días** sola.
+  - type: "prose"
+    title: "Otros tratamientos"
+    markdown: |
+      - Si está **somnoliento o inconsciente**, asegúrese de que no hay **hipoglucemia**;
+        si la hay, dé **2 ml/kg de glucosa al 10% IV**
+        ([glucosa IV](topic:who-imci-chart10-glucose)).
+      - Trate las convulsiones con **fenobarbital**
+        ([§3.7](topic:who-imci-3-7-convulsions)).
+      - Si **supura pus de los ojos**, vea §3.12.
+      - En una **zona palúdica** con fiebre, haga un **frotis de sangre** — el paludismo
+        neonatal es **muy raro**; si se confirma, trate con **artesunato o
+        quinina**.
+      - Para los cuidados de soporte, vea §3.10.

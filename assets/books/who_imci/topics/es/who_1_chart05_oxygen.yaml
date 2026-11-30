@@ -1,0 +1,75 @@
+# translated-from-sha256: b637149d3fa015a44de54dde137cbf70bb7a94a374d6b1f3db1ffb9547ea8d8f
+topic:
+  id: "who-imci-chart5-oxygen"
+  title: "Cómo administrar oxígeno"
+  list_subtitle: "Cuadro 5 de AIEPI · cánulas nasales / catéter nasal"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · OxyKids 2026 / Oxy-PICU 2024 / SSC peds 2026 / COAST 2021"
+  tags: ["oxígeno", "cánulas nasales", "catéter nasal", "hipoxia", "aiepi", "pediátrico"]
+  aliases:
+  - "Oxigenoterapia"
+  - "Cánulas nasales"
+  - "Catéter nasal"
+  category: "medical"
+  page_number: 11
+  blocks:
+  - type: "prose"
+    title: "Administre oxígeno"
+    highlight: true
+    markdown: |
+      Administre oxígeno mediante **cánulas nasales** o un **catéter nasal**.
+  - type: "prose"
+    title: "Cánulas nasales"
+    markdown: |
+      - Coloque las cánulas **justo dentro de las fosas nasales** y fíjelas con esparadrapo.
+  - type: "image"
+    path: "assets/books/who_imci/images/who_chart05_2.png"
+    caption: "Cánulas nasales colocadas, fijadas con esparadrapo"
+    size: "full"
+  - type: "prose"
+    title: "Catéter nasal"
+    markdown: |
+      - Use una sonda de **6 French** en recién nacidos / lactantes pequeños,
+        y de **8 French** en lactantes mayores y niños.
+      - Mida con el catéter la distancia desde el lateral de la fosa nasal hasta el
+        **borde interno de la ceja** — esto da una profundidad
+        **nasofaríngea** (no orofaríngea).
+      - Introduzca el catéter hasta esa profundidad.
+      - Fíjelo con esparadrapo.
+  - type: "image"
+    path: "assets/books/who_imci/images/who_chart05_1.png"
+    caption: "Catéter nasal — mida desde el lateral de la fosa nasal hasta el borde interno de la ceja"
+    size: "full"
+  - type: "prose"
+    title: "Flujo"
+    callout: true
+    markdown: |
+      - Inicie el flujo de oxígeno a **1–2 litros/min**
+      - Inicie el oxígeno si la saturación de oxígeno es **< 90%**
+      - Busque una saturación de oxígeno **≥ 90%**, pero **evite la hiperoxia**
+      - (vea la sección 10.7, p. 312)
+  - type: "prose"
+    title: "Objetivos — evidencia emergente"
+    markdown: |
+      - **Umbral frente a objetivo:** el nivel para **iniciar** el oxígeno sigue siendo
+        **SpO₂ < 90%**. La cifra de 88–92% de abajo es el **objetivo una vez que el
+        niño recibe oxígeno** — un techo para evitar la hiperoxia, **no** un
+        umbral de inicio más bajo.
+      - **No sobreoxigene.** Los ensayos recientes favorecen un
+        **objetivo conservador de SpO₂ de 88–92%** frente a objetivos más altos
+        (>94%):
+        - **OxyKids** (2026): en niños **no ventilados** en la
+          planta, un **umbral de 88%** acortó el tiempo hasta el alta
+          (27.6 frente a 46.6 h) sin aumento de efectos adversos — el
+          ensayo más pertinente para este entorno.
+        - **Oxy-PICU** (2024): el objetivo conservador de 88–92% dio mejor
+          supervivencia libre de soporte orgánico en niños ventilados.
+        - **Surviving Sepsis Campaign 2026 (pediátrica):** objetivo de
+          **88–92%** frente a >94% en niños intubados con sepsis
+          tras la reanimación.
+  - type: "prose"
+    title: "Si fracasa el oxígeno de bajo flujo"
+    markdown: |
+      - Si se dispone de ella, considere la **cánula nasal de alto flujo (CNAF)** a
+        **hasta 2 L/kg/min** (esta velocidad por peso se aplica sobre todo a
+        **lactantes y niños pequeños**) en los niños en los que fracasa el oxígeno
+        estándar de bajo flujo — un paso **antes de la CPAP**.

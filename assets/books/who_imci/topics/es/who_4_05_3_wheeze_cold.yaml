@@ -1,0 +1,22 @@
+# translated-from-sha256: bf50dd28baf49c8e0f52e71de9b3005ab3b5e14fa1470efcfd60af7239329d51
+topic:
+  id: "who-imci-4-5-3-wheeze-cold"
+  title: "Sibilancias con tos o resfriado"
+  list_subtitle: "4.5.3 · viral · salbutamol inhalado en casa"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["sibilancias", "viral", "salbutamol", "lactante", "respiratorio", "pediátrico"]
+  aliases:
+  - "Sibilancias virales"
+  category: "medical"
+  page_number: 101
+  blocks:
+  - type: "prose"
+    title: "La mayoría de las primeras sibilancias son virales"
+    highlight: true
+    markdown: |
+      La mayoría de los **primeros episodios de sibilancias en niños < 2 años** se asocian
+      a **tos y resfriado**. Es **poco** probable que estos niños tengan
+      antecedentes familiares de atopia (fiebre del heno, eccema, rinitis alérgica), y sus
+      episodios de sibilancias se vuelven **menos frecuentes a medida que crecen**. Si
+      molestan, las sibilancias pueden tratarse con **salbutamol inhalado en
+      casa** ([§4.5.2](topic:who-imci-4-5-2-asthma) para la administración).

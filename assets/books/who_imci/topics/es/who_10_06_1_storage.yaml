@@ -1,0 +1,24 @@
+# translated-from-sha256: bd1c2b0643be7713f986fea2c7b046f0c3445ab5590e913147c3dcc941b07501
+topic:
+  id: "who-imci-10-6-1-storage"
+  title: "Conservación de la sangre"
+  list_subtitle: "10.6.1 · analizada · no caducada · < 2 h fuera de la nevera"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "transfusión de sangre", "conservación", "pediátrico"]
+  aliases:
+  - "Conservación de la sangre"
+  category: "medical"
+  page_number: 308
+  blocks:
+  - type: "prose"
+    title: "Use sangre segura y no caducada"
+    highlight: true
+    markdown: |
+      - Use sangre que haya sido **analizada y resultado negativa** para
+        las infecciones transmisibles por transfusión.
+      - **No** use sangre que haya **superado su fecha de caducidad** o que haya estado **fuera
+        de la nevera más de 2 h**.
+      - La **transfusión rápida de gran volumen (> 15 ml/kg por h)** de sangre conservada a
+        **4 °C** puede causar **hipotermia**, sobre todo en lactantes pequeños — **use un
+        calentador de sangre donde exista** en las transfusiones de gran volumen o rápidas,
+        sobre todo en **recién nacidos y lactantes pequeños**.

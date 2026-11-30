@@ -1,0 +1,62 @@
+# translated-from-sha256: b71da55f0c0eeb0e9dc7986b2dabd9ce2f11b91ac083f30bab2902da7b55c586
+topic:
+  id: "who-imci-chart6-positioning"
+  title: "Posición del niño inconsciente"
+  list_subtitle: "Cuadro 6 de AIEPI · restricción del movimiento espinal / posición de recuperación"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · ACS/NAEMSP SMR + 2024 AHA First Aid + WMS 2024"
+  tags: ["inconsciente", "posición", "posición de recuperación", "traumatismo cervical", "columna cervical", "aiepi", "pediátrico"]
+  aliases:
+  - "Posición de recuperación"
+  - "Estabilización del cuello"
+  - "Niño inconsciente"
+  category: "medical"
+  page_number: 12
+  blocks:
+  - type: "prose"
+    title: "Si se sospecha traumatismo cervical"
+    highlight: true
+    markdown: |
+      El objetivo es la **restricción del movimiento espinal (RME)** — limitar el movimiento;
+      los dispositivos rígidos no inmovilizan de verdad y son temporales.
+
+      - **Restrinja el movimiento del cuello** y mantenga al niño
+        **acostado boca arriba**.
+      - **Fije con esparadrapo la frente y el mentón del niño** a los lados de una
+        **tabla firme** para asegurar esta posición.
+      - Impida que el cuello se mueva **sujetando la cabeza del niño**
+        (p. ej., con **bolsas de un litro de líquido IV** a cada lado).
+      - Si el niño **vomita**, gírelo de lado, manteniendo la
+        **cabeza alineada con el cuerpo**.
+        - Use la **posición lateral de trauma** si es posible (menos
+          movimiento cervical).
+  - type: "image"
+    path: "assets/books/who_imci/images/who_chart06_1.png"
+    caption: "Frente y mentón fijados con esparadrapo a una tabla firme, impidiendo que el cuello se mueva"
+    size: "full"
+  - type: "prose"
+    title: "Precauciones con la tabla"
+    callout: true
+    markdown: |
+      - **Retire la tabla rígida en cuanto sea posible** — riesgo de
+        lesión por presión.
+      - El **occipucio grande** del niño fuerza el cuello en **flexión**
+        sobre una tabla plana. **Acolche bajo el tronco** (no la cabeza) para
+        lograr una alineación neutra, sobre todo **por debajo de ~8 años**.
+      - **Los collarines cervicales se ajustan mal en los niños pequeños** — prefiera
+        la **estabilización manual alineada** si hay alguien disponible.
+  - type: "prose"
+    title: "Si no se sospecha traumatismo cervical"
+    highlight: true
+    markdown: |
+      - **Gire al niño de lado** para reducir el riesgo de aspiración.
+      - Mantenga el **cuello ligeramente extendido**, y estabilícelo colocando la
+        **mejilla sobre una mano**.
+      - **Flexione una pierna** para estabilizar la posición del cuerpo.
+  - type: "image"
+    path: "assets/books/who_imci/images/who_chart06_2.png"
+    caption: "Posición de recuperación — niño de lado, cuello ligeramente extendido, una pierna flexionada para estabilizar el cuerpo"
+    size: "full"
+  - type: "prose"
+    title: "Tras colocarlo"
+    markdown: |
+      - **Revalore con frecuencia la vía aérea y la respiración.**

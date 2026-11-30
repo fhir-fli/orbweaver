@@ -1,0 +1,67 @@
+# translated-from-sha256: f8a457cce3c1b118675c7a07d445e5f97777885309e85b7abe603495f33b9d90
+topic:
+  id: "who-imci-10-5-anaemia"
+  title: "Manejo de la anemia"
+  list_subtitle: "10.5 · no grave: hierro · grave → transfusión según la fiebre"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "anemia", "hierro", "transfusión", "pediátrico"]
+  aliases:
+  - "Manejo de la anemia"
+  - "Anemia"
+  category: "medical"
+  page_number: 307
+  blocks:
+  - type: "prose"
+    title: "Anemia no grave"
+    highlight: true
+    markdown: |
+      **La OMS define la anemia** en niños de **6–59 meses** como **Hb < 11 g/dl**
+      (moderada < 10, **grave < 7 g/dl**). El Libro de Bolsillo usa **Hb < 9.3 g/dl**
+      (aproximadamente **EVF < 27%**) como **umbral para iniciar el tratamiento con hierro en casa** en
+      niños pequeños (**< 6 años**). Inicie el tratamiento cuando la Hb esté por debajo —
+      **salvo que el niño tenga desnutrición aguda grave** (el hierro se suspende durante
+      la fase de estabilización).
+      - Dé **tratamiento con hierro en casa** — una **tableta diaria de hierro y folato** o **jarabe
+        de hierro**, que aporte **2–3 mg/kg/día de hierro elemental**.
+      - Pida a los padres que **vuelvan a los 14 días**. El **ciclo estándar es de 3
+        meses** — se tarda **2–4 semanas** en corregir la anemia y **1–3
+        meses** en reponer las reservas de hierro.
+      - Si el niño tiene **≥ 1 año** y no ha recibido **mebendazol** en los
+        6 meses anteriores, dé **una dosis de mebendazol (500 mg)** por posible
+        anquilostoma o tricocéfalo.
+      - Aconseje a la madre sobre **buenas prácticas de alimentación**.
+  - type: "prose"
+    title: "Anemia grave — transfunda"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Dé una **transfusión de sangre lo antes posible** a:
+      - **todos los niños con EVF ≤ 12% o Hb ≤ 4 g/dl**, y
+      - **niños con anemia menos grave (EVF 13–18%; Hb 4–6 g/dl)** que **además**
+        tengan cualquiera de: **deshidratación, choque, alteración de la
+        conciencia, insuficiencia cardíaca, respiración profunda y dificultosa** clínicamente detectables, o
+        **parasitemia palúdica muy alta (> 10% de los hematíes)**.
+
+      **El volumen de la transfusión se guía ahora por la fiebre** (ensayo TRACT, niños
+      africanos) — transfunda en **3–4 h**:
+      - **Afebril (T < 37.5 °C):** dé el **volumen mayor — sangre total
+        30 ml/kg (o concentrado de hematíes 20 ml/kg)** — **reduce** la mortalidad.
+      - **Febril (T ≥ 37.5 °C):** dé el **volumen menor — sangre total 20 ml/kg
+        (o concentrado de hematíes 10 ml/kg)** — los volúmenes mayores **aumentaron** la mortalidad en
+        los niños febriles.
+
+      Se prefiere el concentrado de hematíes a la sangre total donde exista. Controle la **FR y el
+      pulso cada 15 min** — si cualquiera aumenta o aparece insuficiencia cardíaca (crepitantes
+      basales, hepatomegalia, PVY elevada), transfunda **más despacio** y
+      dé **furosemida IV 1–2 mg/kg** (máx. 20 mg). Repita la transfusión si la
+      Hb sigue baja.
+  - type: "prose"
+    title: "Anemia en la desnutrición aguda grave"
+    markdown: |
+      En los niños con **desnutrición aguda grave**, la **sobrecarga de líquidos es una complicación
+      frecuente y grave**. Dé **concentrado de hematíes (o sangre total) a
+      10 ml/kg (no 20 ml/kg)**, y **no repita** la transfusión según
+      la Hb ni en los **4 días** siguientes.

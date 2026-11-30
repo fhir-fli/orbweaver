@@ -1,0 +1,81 @@
+# translated-from-sha256: 1a5bbf4a86b6d216b0244e979f88c7334e39b4534aaec1ccfdd8b212dbd2c04c
+topic:
+  id: "who-imci-4-8-heart-failure"
+  title: "Insuficiencia cardíaca"
+  list_subtitle: "4.8 · oxígeno · furosemida · evite la sobrecarga de líquidos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["insuficiencia cardíaca", "furosemida", "digoxina", "oxígeno", "ieca", "enalapril", "milrinona", "cardíaco", "pediátrico"]
+  aliases:
+  - "Insuficiencia cardíaca"
+  category: "medical"
+  page_number: 120
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      La insuficiencia cardíaca causa **respiración rápida y dificultad respiratoria**.
+      Las causas de fondo incluyen la **cardiopatía congénita** (habitualmente en los
+      primeros meses de vida), la fiebre reumática aguda, las arritmias cardíacas,
+      la miocarditis, la pericarditis supurativa con constricción, la endocarditis
+      infecciosa, la glomerulonefritis aguda, la anemia grave, la neumonía grave
+      y la desnutrición grave. Puede **precipitarse o empeorar por la sobrecarga
+      de líquidos** — sobre todo con grandes volúmenes de líquido IV.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Signos más frecuentes:
+      - **taquicardia** — FC **> 160/min** (< 12 meses), **> 120/min**
+        (12 meses–5 años)
+      - **ritmo de galope** con crepitantes basales
+      - **hígado aumentado y doloroso**
+      - lactantes: respiración rápida (o sudoración), sobre todo al alimentarse; niños
+        mayores: edema de pies/manos/cara, o **PVY elevada**
+      - **palidez palmar intensa** si la causa es una anemia grave
+      - un **soplo cardíaco** (cardiopatía reumática/congénita, endocarditis)
+      - radiografía de tórax: corazón aumentado de tamaño o de forma anormal
+      - **presión arterial elevada** → considere una glomerulonefritis aguda
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      El tratamiento depende de la enfermedad de fondo (siga las guías
+      pediátricas). Medidas principales en un niño **sin** desnutrición
+      grave:
+      - **Oxígeno** si FR ≥ 70/min, dificultad respiratoria, cianosis central o
+        SpO₂ baja — busque mantener la **SpO₂ > 90%**.
+      - **Furosemida 1 mg/kg** — debe aumentar la diuresis en 2 h (adminístrela
+        **IV** para una acción más rápida). Si no es eficaz, **2 mg/kg** y repita a las
+        12 h; después suele bastar una dosis diaria de **1–2 mg/kg por vía oral**.
+      - **Digoxina** — considérela (vea el Anexo 2).
+      - **Potasio:** no es necesario con furosemida sola a corto plazo; si se da **digoxina
+        + furosemida**, o furosemida durante **> 5 días**, dé potasio oral
+        **3–5 mmol/kg/día**.
+  - type: "prose"
+    title: "Tratamiento crónico y soporte en el bajo gasto agudo"
+    markdown: |
+      Más allá de las medidas agudas con diurético/oxígeno de arriba, la insuficiencia cardíaca crónica
+      por miocardiopatía o cardiopatía congénita/valvular se maneja con el
+      **tratamiento médico basado en las guías** — inícielo una vez que el niño esté
+      estabilizado, con orientación del especialista:
+      - **IECA** — **enalapril** o **captopril** (una piedra angular del
+        tratamiento crónico de la IC; vigile la función renal, el potasio y la presión
+        arterial).
+      - **Betabloqueante** — **carvedilol**, una vez que el niño esté euvolémico y estable.
+      - **Antagonista mineralocorticoide** — **espironolactona**.
+      - **Sacubitrilo/valsartán (ARNI)** está ahora aprobado en niños ≥ 1 año
+        con IC sintomática y disfunción sistólica donde se disponga de él.
+      - En la **descompensación aguda con bajo gasto cardíaco**, la **milrinona** es
+        el inotrópico-vasodilatador preferido (por delante de la dopamina/dobutamina)
+        donde exista atención con monitorización.
+  - type: "prose"
+    title: "Cuidados de soporte y vigilancia"
+    markdown: |
+      - Mantenga al niño **semisentado**, con la cabeza y los hombros elevados y las
+        piernas colgando.
+      - Alivie la fiebre con **paracetamol** para reducir el trabajo cardíaco.
+      - Considere una **transfusión** si hay anemia grave.
+      - **Reduzca al mínimo los líquidos IV** (la sobrecarga empeora la insuficiencia).
+      - Control de enfermería **cada 6 h** (cada 3 h mientras reciba oxígeno), médico una vez al
+        día; vigile las frecuencias respiratoria y cardíaca, el tamaño del hígado y el peso corporal.
+        Continúe el tratamiento hasta que las frecuencias sean normales y el hígado ya no esté
+        aumentado.

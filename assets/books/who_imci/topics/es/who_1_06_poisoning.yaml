@@ -1,0 +1,53 @@
+# translated-from-sha256: 32f5b9e012e89db82d841fa8af164b5752faf951a17f290f9a1188226bced895
+topic:
+  id: "who-imci-1-6-poisoning"
+  title: "Intoxicaciones frecuentes"
+  list_subtitle: "1.6 · sospeche, diagnostique, criterios de ingreso"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · pending OpenEvidence review"
+  tags: ["intoxicación", "ingestión", "tóxico", "sobredosis", "aiepi", "pediátrico"]
+  aliases:
+  - "Intoxicación"
+  - "Sobredosis"
+  - "Ingestión tóxica"
+  category: "medical"
+  page_number: 26
+  blocks:
+  - type: "prose"
+    title: "Sospeche una intoxicación"
+    highlight: true
+    markdown: |
+      **Sospeche una intoxicación ante cualquier enfermedad inexplicada en un niño previamente
+      sano.** Tenga en cuenta que los **medicamentos tradicionales** pueden ser una
+      fuente de intoxicación. Consulte a un **centro de toxicología** o un texto de pediatría
+      para los agentes concretos — aquí solo se dan los principios para los tóxicos frecuentes.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Base el diagnóstico en la **anamnesis, la exploración y las pruebas**:
+      - Averigüe el **agente, la cantidad y la hora** de la ingestión. Intente
+        identificar el agente exacto — **pida ver el envase**. Compruebe que
+        **no hubo otros niños** implicados. Los síntomas varían mucho según el
+        agente.
+      - Busque **quemaduras en la boca o a su alrededor** o **estridor** (lesión de la vía aérea
+        alta/laríngea) → sugiere ingestión de un **corrosivo**.
+  - type: "prose"
+    title: "A quién ingresar / observar"
+    highlight: true
+    markdown: |
+      - **Ingrese** a todo niño que haya ingerido deliberadamente **hierro,
+        plaguicidas, paracetamol o ácido acetilsalicílico, narcóticos, antidepresivos,
+        antagonistas del calcio o betabloqueantes** (la ingestión de una sola pastilla por un niño pequeño
+        puede ser mortal), o una **pila de botón** — y a todo niño al que otra persona haya dado un
+        tóxico **intencionadamente**.
+      - **Corrosivos o derivados del petróleo:** observe **≥ 6 h** antes
+        del alta — las quemaduras esofágicas y el edema pulmonar por aspiración pueden
+        ser tardíos. **Algunos agentes** (paraquat, formulaciones de liberación
+        prolongada) requieren **≥ 24 h**.
+  - type: "prose"
+    title: "Después, consulte"
+    markdown: |
+      - [Principios para los tóxicos ingeridos](topic:who-imci-1-6-1-ingested)
+      - [Contaminación de piel y ojos](topic:who-imci-1-6-2-skin-eye)
+      - [Tóxicos inhalados](topic:who-imci-1-6-3-inhaled)
+      - [Tóxicos específicos](topic:who-imci-1-6-4-specific)
+      - [Prevención](topic:who-imci-1-6-5-prevention)

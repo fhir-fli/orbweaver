@@ -1,0 +1,145 @@
+# translated-from-sha256: b81270c01a61290ec33eb8b81c2533e281a0273ab4ff56fe3fab6cee8115194b
+topic:
+  id: "who-imci-8-2-1-arv-drugs"
+  title: "Fármacos antirretrovirales"
+  list_subtitle: "8.2.1 · basado en INI · dolutegravir de primera línea"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "TAR", "dolutegravir", "INI", "INTI", "inhibidor de la proteasa", "pediátrico"]
+  aliases:
+  - "Fármacos ARV"
+  - "Pauta de primera línea"
+  - "Dolutegravir"
+  category: "medical"
+  page_number: 233
+  blocks:
+  - type: "prose"
+    title: "El dolutegravir es el fármaco ancla preferido"
+    highlight: true
+    markdown: |
+      El TAR de primera línea consiste en **dos INTI más un fármaco ancla**. El ancla de elección
+      es ahora un **inhibidor de la transferencia de cadenas de la integrasa (INI)** — el **dolutegravir
+      (DTG)** — en **casi todos los niños**. El ensayo **ODYSSEY** (707 niños)
+      mostró que el TAR basado en DTG fue **superior** a la atención estándar tanto en primera como en
+      segunda línea, y el DTG está aprobado desde las **≥ 4 semanas de edad y ≥ 3 kg**, con
+      **comprimidos dispersables** para los niños pequeños.
+  - type: "prose"
+    title: "Ahora hay cuatro clases de fármacos"
+    markdown: |
+      - **INI** — inhibidores de la transferencia de cadenas de la integrasa (**ancla preferida**)
+      - **INTI** — inhibidores de la transcriptasa inversa análogos de nucleósidos (la base)
+      - **INNTI** — inhibidores de la transcriptasa inversa no nucleósidos (**relegados** de la primera línea)
+      - **IP** — inhibidores de la proteasa (ahora sobre todo de segunda línea)
+  - type: "table"
+    title: "Cuadro 24 · Fármacos para niños (actualizado)"
+    columns: ["Clase", "Fármaco", "Notas"]
+    column_flex: [3, 4, 6]
+    rows:
+    - cells: ["INI", "Dolutegravir (DTG)", "Ancla preferida, todas las edades ≥ 4 sem y ≥ 3 kg"]
+    - cells: ["INI", "Bictegravir (BIC)", "≥ 2 años y ≥ 14 kg, como BIC/FTC/TAF (Biktarvy)"]
+    - cells: ["INI", "Raltegravir (RAL)", "Recién nacidos < 4 sem"]
+    - cells: ["INTI", "Abacavir (ABC)", "Base de INTI preferida — cribe HLA-B*5701 **donde sea posible**; si no puede hacerse la prueba, aconseje y vigile en lugar de no darlo"]
+    - cells: ["INTI", "Lamivudina (3TC)", "Base"]
+    - cells: ["INTI", "Emtricitabina (FTC)", "Base (= clase de la 3TC)"]
+    - cells: ["INTI", "Zidovudina (ZDV)", "INTI alternativo"]
+    - cells: ["INTI", "Tenofovir alafenamida (TAF)", "Sustituye al TDF — mejor seguridad renal/ósea"]
+    - cells: ["INTI", "Tenofovir DF (TDF)", "Se mantiene, pero se prefiere el TAF"]
+    - cells: ["INNTI", "Efavirenz (EFV)", "Relegado — ya no es de primera línea preferida"]
+    - cells: ["INNTI", "Nevirapina (NVP)", "Relegada — sobre todo en recién nacidos"]
+    - cells: ["IP", "Darunavir/r (DRV/r)", "IP preferido en segunda línea ≥ 3 años"]
+    - cells: ["IP", "Lopinavir/r (LPV/r)", "Relegado de la primera línea"]
+    - cells: ["IP", "Atazanavir (ATV)", "IP alternativo"]
+  - type: "prose"
+    title: "Estavudina (d4T) — retirada"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **NO use estavudina (d4T).** La OMS recomienda su **eliminación** completa por
+      una toxicidad mitocondrial inaceptable (lipodistrofia, acidosis láctica,
+      neuropatía periférica) — la toxicidad fue de **50.6 por 1000 pacientes-año** frente a
+      **1.6** con abacavir. El producto se ha retirado.
+  - type: "table"
+    title: "Cuadro 25 · Pautas de primera línea según el peso/la edad (actualizado)"
+    columns: ["Grupo", "Pauta preferida"]
+    column_flex: [4, 6]
+    rows:
+    - cells: ["Recién nacido < 4 sem", "Basada en RAL o NVP (datos de DTG limitados < 4 sem)"]
+    - cells: ["≥ 4 sem y ≥ 3 kg", "DTG + ABC + 3TC (alt.: DTG + ZDV + 3TC)"]
+    - cells: ["≥ 6 kg (~3 meses)", "CDF dispersable DTG/ABC/3TC (Triumeq PD)"]
+    - cells: ["≥ 2 años y ≥ 14 kg", "DTG + ABC + 3TC, o BIC/FTC/TAF (Biktarvy)"]
+    - cells: ["≥ 25 kg", "DTG/ABC/3TC (Triumeq) o BIC/FTC/TAF en un solo comprimido"]
+  - type: "prose"
+    title: "Notas sobre las pautas"
+    markdown: |
+      - **Cribe HLA-B*5701 donde sea posible** antes de iniciar una
+        pauta con abacavir. **Si es positivo, no use abacavir** — use una
+        base con ZDV o TAF en su lugar.
+      - **Donde no haya prueba, inicie el abacavir con una consejería
+        estructurada y vigilancia estrecha durante las primeras 6 semanas. No lo deje de dar
+        por falta de la prueba.** El alelo es raro en la mayor parte del África
+        subsahariana — prácticamente ausente en las poblaciones de África Occidental, ~1.5–3.3% en
+        la mayoría de los grupos de África Oriental y Austral — así que el número necesario a cribar para
+        prevenir una reacción es alto y el cribado previo a menudo no es
+        coste-efectivo aquí. ⚠️ **No es uniforme**: algunos grupos de África Oriental
+        alcanzan frecuencias europeas o mayores (masáis de Kenia > 6%, hasta ~13%),
+        así que **el origen étnico no sustituye a la prueba donde la prueba pueda
+        hacerse.** La reacción también es clínicamente menos frecuente en los pacientes
+        africanos negros (2–3% frente a 5–8% en los pacientes blancos antes de que existiera el cribado).
+      - Tras una sospecha de reacción de hipersensibilidad, **no lo reintroduzca nunca** —
+        la reexposición puede causar una hipotensión potencialmente mortal y la muerte en cuestión de
+        horas, con independencia del estado HLA.
+      - **Cribe la hepatitis B antes de iniciar cualquier pauta con 3TC** —
+        puede producirse una reactivación grave del VHB si más adelante se suspende la 3TC.
+      - **DTG + ABC + 3TC** es la pauta preferida en todas las edades; la combinación
+        de dosis fija dispersable (**Triumeq PD**) la hace viable desde **≥ 6 kg /
+        ~3 meses** en entornos con recursos limitados.
+      - El enfoque de 2013 **"basado en LPV/r para niños < 3 años"** está **obsoleto**
+        — el DTG ha sustituido al LPV/r como ancla preferida.
+      - Para las dosis exactas por banda de peso, vea el **Anexo 2 / las guías nacionales de ARV
+        pediátricos**.
+  - type: "prose"
+    title: "⚠ Inicio de abacavir sin prueba — qué advertir y cuándo suspender"
+    callout: true
+    markdown: |
+      **Periodo de riesgo:** la hipersensibilidad suele aparecer **en las primeras 6 semanas**,
+      y puede aparecer tras una sola dosis.
+
+      **Advierta al cuidador que vuelva si hay** un **exantema**, o síntomas de **dos o más**
+      de estos grupos:
+      - **fiebre**
+      - **generales** — malestar, cansancio, dolores
+      - **gastrointestinales** — náuseas, vómitos, diarrea, dolor abdominal
+      - **respiratorios** — disnea, tos, dolor de garganta
+
+      **Umbral para suspender:** si se sospecha hipersensibilidad, **suspenda el abacavir
+      de inmediato aunque sea posible otro diagnóstico** — neumonía,
+      gastroenteritis, otra reacción farmacológica. Ante la duda, suspenda.
+
+      **Regla absoluta: nunca reinicie el abacavir, ni ningún producto que lo contenga,
+      tras una sospecha de reacción** — sea cual sea el resultado del HLA.
+  - type: "prose"
+    title: "La CDF dispersable (Triumeq PD) — un listón más alto"
+    markdown: |
+      El principio es el mismo, pero el listón práctico para usar la
+      CDF en un solo comprimido sin prueba es **más alto**, porque un resultado positivo no puede
+      aprovecharse a posteriori dentro de una combinación de dosis fija. Las orientaciones
+      pediátricas son más firmes: un **HLA-B*5701 negativo antes de iniciar Triumeq PD**,
+      y cuando el resultado es desconocido o positivo — o no hay CDF —
+      la alternativa es **DTG + ZDV + 3TC**.
+      - **Prueba disponible →** cribe. Negativa, use Triumeq PD; positiva, use una
+        base con ZDV o TAF.
+      - **Prueba no disponible →** sopese la mejora de la adherencia de la CDF dispersable
+        una vez al día frente a no poder descartar el alelo. **Donde
+        pueda revisar de forma fiable al niño durante las primeras 6 semanas**, iniciar
+        la CDF con consejería es coherente con la opción de aconsejar y vigilar.
+        **Donde el seguimiento precoz sea incierto, prefiera DTG + ZDV + 3TC**
+        y elimine el riesgo.
+  - type: "prose"
+    title: "Dosificación por banda de peso"
+    markdown: |
+      Los niños metabolizan muchos ARV **más rápido** que los adultos y necesitan dosis
+      equivalentes más altas. **Las dosis deben aumentarse a medida que el niño crece**, o hay
+      riesgo de infradosificación y resistencia. La dosificación es por **banda de peso**
+      (lo más práctico), superficie corporal o peso.

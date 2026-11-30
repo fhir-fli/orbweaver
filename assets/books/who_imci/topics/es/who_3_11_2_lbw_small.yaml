@@ -1,0 +1,112 @@
+# translated-from-sha256: 8bef3b5e4da7ff567f796e81b5722c6da76f78c63786a43d2e5c137e78d76ffb
+topic:
+  id: "who-imci-3-11-2-lbw-small"
+  title: "BPN < 2.0 kg (< 35 sem)"
+  list_subtitle: "3.11.2 · cuidados especiales · MMC · alimentación · apnea"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2022 WHO immediate KMC)"
+  tags: ["muy bajo peso al nacer", "método madre canguro", "alimentación del prematuro", "apnea", "cafeína", "recién nacido", "pediátrico"]
+  aliases:
+  - "Muy bajo peso al nacer"
+  - "Método madre canguro"
+  category: "medical"
+  page_number: 58
+  blocks:
+  - type: "prose"
+    title: "Ingrese en cuidados especiales"
+    highlight: true
+    markdown: |
+      Todos los lactantes con una **gestación < 35 semanas** o un **peso al nacer < 2.0
+      kg** deben ingresar en una **unidad de cuidados especiales** — tienen riesgo de
+      hipotermia, problemas de alimentación, apnea, síndrome de dificultad respiratoria
+      y enterocolitis necrosante (**cuanto más pequeño el lactante, mayor el
+      riesgo**). Sopese los riesgos del hospital (p. ej., la infección
+      intrahospitalaria) frente al beneficio de una mejor atención. Vea al lactante **al
+      menos dos veces al día** para valorar la alimentación, el aporte de líquidos y la presencia
+      de cualquier **signo de peligro** ([§3.6](topic:who-imci-3-6-danger-signs)) o
+      signo de **infección bacteriana grave**
+      ([§3.8](topic:who-imci-3-8-bacterial-infection)).
+  - type: "prose"
+    title: "Prevención de la hipotermia — método madre canguro"
+    markdown: |
+      A los recién nacidos de bajo peso al nacer (**< 2000 g**) se les debe aplicar el **método
+      madre canguro lo antes posible tras el nacimiento** — inícielo **incluso antes de
+      la estabilización clínica completa** donde existan cuidados básicos del recién nacido
+      (empezar pronto reduce la mortalidad), y asegúrelo en todo momento, de día y
+      de noche:
+      - Vista al lactante solo con **pañal, gorro y calcetines**.
+      - Coloque al lactante **piel con piel** sobre el pecho de la madre, entre sus
+        senos, con la cabeza girada hacia un lado.
+      - **Sujete** al lactante a la madre con un paño.
+      - **Cubra** a la madre y al lactante con la ropa de la madre.
+      - Anime a la madre a **dar el pecho con frecuencia**.
+
+      Busque una temperatura central de **36–37 °C**, con los pies calientes y
+      rosados. Si la madre no puede aplicarlo, puede usarse una **incubadora** limpia
+      (lavada con desinfectante, de diseño básico y usada de forma adecuada).
+  - type: "prose"
+    title: "Alimentación"
+    markdown: |
+      Muchos lactantes de bajo peso al nacer pueden **succionar del pecho** — dé el pecho a
+      los que puedan. A los que no puedan se les debe dar **leche materna extraída
+      con taza y cuchara**; reduzca las tomas con taza a medida que se establece la succión
+      del pecho. A los lactantes que no puedan alimentarse con taza y cuchara se les deben dar
+      **tomas intermitentes en bolo por sonda gástrica**. Alimente al lactante con la
+      **leche de su propia madre**; en situaciones excepcionales dé **leche humana
+      de donante** (si existe un banco de leche seguro), y **fórmula solo si ninguna de las dos** es
+      posible.
+  - type: "prose"
+    title: "Alimentación — lactantes < 1.5 kg"
+    markdown: |
+      Estos lactantes tienen el **mayor** riesgo de problemas de alimentación y de
+      enterocolitis necrosante.
+      - **Día 1:** dé **10 ml/kg/día** de alimentación enteral (preferiblemente LME),
+        y el resto del líquido a **50 ml/kg/día IV**; si está bien y no lleva vía IV,
+        dé **2–4 ml de LME cada 2 h** por sonda nasogástrica (según el peso).
+      - Si **no tolera la alimentación enteral**, dé líquidos IV a **60 ml/kg/día**
+        el día 1 (bureta pediátrica de 100 ml: 60 gotas = 1 ml, así que **1 gota/min
+        = 1 ml/h**).
+      - **Mida la glucemia cada 6 h** hasta que se establezca la alimentación enteral —
+        sobre todo si tiene apneas, está letárgico o convulsiona. Los lactantes de muy bajo
+        peso al nacer pueden necesitar **glucosa al 10%** (añada 10 ml de glucosa al 50% a 90 ml de
+        glucosa al 4.3% + suero salino al 0.18%, o use glucosa al 10% en agua).
+      - **Inicie la alimentación enteral** cuando el lactante esté estable, sin distensión
+        ni dolor abdominal, con ruidos intestinales presentes, meconio expulsado y sin
+        apneas.
+      - Al empezar las tomas de leche, inicie con **2–4 ml cada 1–2 h** por
+        sonda orogástrica/nasogástrica (a algunos se les alimenta con taza y cuchara o
+        cuentagotas — esterilícelos antes). Use LME siempre que sea posible. Si tolera los 2–4 ml
+        (sin vómitos, sin distensión, aspirado gástrico < la mitad de la
+        toma), aumente **1–2 ml por toma al día**. Reduzca o suspenda
+        las tomas si hay signos de mala tolerancia. Intente establecer la alimentación
+        en los primeros **5–7 días** para poder retirar el goteo IV.
+      - Las tomas pueden aumentar en las primeras 2 semanas hasta **150–180 ml/kg/día**
+        (cada 3 h: 19–23 ml para un lactante de 1 kg, 28–34 ml para uno de 1.5 kg);
+        recalcule a medida que el lactante crece.
+  - type: "prose"
+    title: "Suplementos y hierro"
+    markdown: |
+      Dé suplementos diarios una vez que el lactante acepte la **alimentación enteral
+      completa**:
+      - **vitamina D 400 UI**
+      - **calcio 120–140 mg/kg**
+      - **fósforo 60–90 mg/kg**
+      - En los **lactantes de MBPN (< 1.5 kg)** alimentados con leche materna, añada **fortificante
+        de leche humana** donde lo haya para cubrir las necesidades de proteínas y minerales.
+
+      Inicie el **hierro 2–4 mg/kg/día a las 2 semanas de edad** (el **extremo superior para los
+      más pequeños**), y continúelo hasta los **6–12 meses**.
+  - type: "prose"
+    title: "Prevención de la apnea"
+    markdown: |
+      - Dé **citrato de cafeína** (preferido) o **aminofilina** para prevenir
+        la apnea en los prematuros.
+      - **Citrato de cafeína:** carga de **20 mg/kg** por boca o IV (administrada lentamente
+        en 30 min); mantenimiento de **5 mg/kg/día** a partir de 24 h después, aumentado
+        si persiste la apnea hasta un **máximo de 10 mg/kg/día** (citrato de cafeína;
+        = 5 mg/kg/día de cafeína base). Continúe **4–5 días** después de que cese
+        la apnea.
+      - **Aminofilina** (si no hay cafeína): carga de **6 mg/kg IV en
+        20 min**, luego **2.5 mg/kg cada 12 h**.
+      - Use un **monitor de apnea** si lo hay; si no, un **pulsioxímetro**
+        con la alarma de hipoxemia activada puede ayudar a detectar la apnea si el recién nacido
+        respira aire ambiente.

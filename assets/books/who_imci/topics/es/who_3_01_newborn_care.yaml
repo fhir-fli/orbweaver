@@ -1,0 +1,44 @@
+# translated-from-sha256: 90dae19262b01f8770658b4618a6121e1206aaf41ff1efaabc7f384af93b3e13
+topic:
+  id: "who-imci-3-1-newborn-care"
+  title: "Cuidados esenciales del recién nacido en el parto"
+  list_subtitle: "3.1 · cuidados de soporte sencillos en el parto y después"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2025 AHA/AAP & ERC, 2023 WHO/UNICEF)"
+  tags: ["recién nacido", "parto", "atención neonatal", "piel con piel", "lactancia materna", "cuidado del cordón", "pediátrico"]
+  aliases:
+  - "Atención del recién nacido"
+  - "Atención del parto"
+  category: "medical"
+  page_number: 46
+  blocks:
+  - type: "prose"
+    title: "Sobre este capítulo"
+    highlight: true
+    markdown: |
+      Orientación sobre los **cuidados esenciales del recién nacido** y el manejo de los problemas
+      de los recién nacidos y lactantes pequeños, **del nacimiento a los 2 meses** — reanimación
+      neonatal, sepsis y otras infecciones bacterianas, y lactantes prematuros /
+      de bajo peso al nacer. Las dosis de los fármacos se tabulan al final (§3.14).
+  - type: "prose"
+    title: "La mayoría de los recién nacidos solo necesitan un soporte sencillo"
+    markdown: |
+      - **Seque** al lactante con una toalla limpia.
+      - **Obsérvelo** mientras lo seca (vea
+        [Cuadro 12 · §3.2](topic:who-imci-3-2-resuscitation)).
+      - Mantenga al lactante en **contacto piel con piel** con la madre.
+      - **Cúbralo** para evitar la pérdida de calor.
+      - **Retrase el pinzamiento del cordón ≥ 1 min** en todo lactante que no necesite
+        reanimación (el beneficio es mayor a los **≥ 120 s** en los prematuros;
+        **≥ 30 s** es el mínimo a término). **No ordeñe el cordón
+        en los lactantes < 28 semanas** — aumenta el riesgo de hemorragia
+        intraventricular.
+      - **Fomente la lactancia materna en la primera hora.**
+  - type: "prose"
+    title: "El piel con piel los mantiene calientes"
+    markdown: |
+      El contacto piel con piel y la lactancia precoz son las mejores formas de mantener
+      al lactante **caliente** y prevenir la **hipoglucemia**. Los recién nacidos a término y
+      de bajo peso al nacer **≥ 1000 g** clínicamente estables y
+      sin complicaciones deben ponerse piel con piel con la madre poco
+      después del nacimiento (con personal con experiencia para los más pequeños), una vez
+      **bien secados** para prevenir la hipotermia.

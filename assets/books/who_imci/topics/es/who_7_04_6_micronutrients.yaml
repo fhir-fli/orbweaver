@@ -1,0 +1,58 @@
+# translated-from-sha256: 49f4c00acf3c8b0fe8065a2a39bb4ee0abc6d84bc7a5cb95d656b8e8a282f0a0
+topic:
+  id: "who-imci-7-4-6-micronutrients"
+  title: "Paso 6 · Déficits de micronutrientes"
+  list_subtitle: "7.4.6 · vitamina A · SIN hierro en la estabilización"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["micronutrientes", "DAG", "vitamina A", "hierro", "zinc", "ácido fólico", "cobre", "pediátrico"]
+  aliases:
+  - "Micronutrientes en la DAG"
+  category: "medical"
+  page_number: 208
+  blocks:
+  - type: "prose"
+    title: "Los alimentos premezclados ya contienen micronutrientes"
+    highlight: true
+    markdown: |
+      Todos los niños con DAG tienen **déficits de vitaminas y minerales**.
+      Las multivitaminas, la **vitamina A, el ácido fólico, el zinc y el cobre ya
+      están presentes** en la F-75, la F-100 y el alimento terapéutico listo para el consumo — cuando
+      se usan sobres premezclados, **no se necesitan dosis adicionales**.
+  - type: "prose"
+    title: "🛑 NO dé hierro en la fase de estabilización"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Aunque la anemia es frecuente, **NO dé hierro al principio** — **espere hasta que
+      el niño tenga buen apetito y empiece a ganar peso** (habitualmente la
+      **segunda semana**), porque **dar hierro precozmente puede empeorar las
+      infecciones**. Inicie **hierro 3 mg/kg al día tras 2 días con la fórmula de recuperación
+      F-100**. **NO dé hierro si el niño recibe alimento terapéutico listo
+      para el consumo (ATLC).**
+  - type: "prose"
+    title: "Vitamina A"
+    markdown: |
+      Dé vitamina A el **día 1**, y **repítala los días 2 y 15 SOLO si** el
+      niño tiene **signos oculares de déficit de vitamina A** (p. ej., ulceración corneal),
+      **sarampión**, o **diarrea grave o persistente**.
+
+      🛑 **En los demás casos no dé la dosis alta.** Un niño con F-75, F-100 o ATLC
+      ya recibe vitamina A en la toma, y la suplementación a dosis altas además de
+      una alimentación adecuada causa **más enfermedades respiratorias y diarreicas** — dé solo la
+      dosis diaria baja.
+      - **< 6 meses:** **50 000 U**
+      - **6–12 meses:** **100 000 U**
+      - **> 12 meses:** **200 000 U**
+  - type: "prose"
+    title: "Si NO usa alimentos terapéuticos premezclados"
+    markdown: |
+      Dé estos micronutrientes a diario durante **al menos 2 semanas**:
+      - **Ácido fólico 5 mg el día 1**, luego **1 mg al día**
+      - **Jarabe multivitamínico 5 ml**
+      - **Zinc 2 mg/kg al día**
+      - **Cobre 0.3 mg/kg al día**
+      - **Hierro 3 mg/kg al día** — pero solo **después** de la fase de estabilización
+        (vea la alerta roja de arriba).

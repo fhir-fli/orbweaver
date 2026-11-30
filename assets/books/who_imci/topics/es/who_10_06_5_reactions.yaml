@@ -1,0 +1,82 @@
+# translated-from-sha256: 75d726737392d8232bc1dbc19f39f5c5bba1f700f447b76e0ce899f248fd7ae6
+topic:
+  id: "who-imci-10-6-5-reactions"
+  title: "Reacciones transfusionales"
+  list_subtitle: "10.6.5 · leve · moderada · potencialmente mortal · TACO/TRALI"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "reacción transfusional", "hemólisis", "anafilaxia", "pediátrico"]
+  aliases:
+  - "Reacciones transfusionales"
+  category: "medical"
+  page_number: 310
+  blocks:
+  - type: "prose"
+    title: "Primer paso ante cualquier reacción"
+    highlight: true
+    markdown: |
+      Si se produce una reacción transfusional, **compruebe primero las etiquetas de la bolsa y
+      la identidad del paciente.** Si hay cualquier discrepancia, **detenga la
+      transfusión de inmediato y avise al banco de sangre.**
+  - type: "prose"
+    title: "Reacción leve (hipersensibilidad leve)"
+    markdown: |
+      **Signos:** exantema pruriginoso.
+      - **Enlentezca la transfusión.**
+      - Dé **clorfenamina 0.1 mg/kg IM**, si la hay.
+      - **Continúe a la velocidad normal** si no hay progresión tras 30 min.
+      - Si los síntomas persisten, trátela como una reacción **moderadamente grave**.
+  - type: "prose"
+    title: "Reacción moderadamente grave"
+    callout: true
+    markdown: |
+      Debida a hipersensibilidad moderada, reacciones no hemolíticas, pirógenos o
+      contaminación bacteriana. **Signos:** exantema pruriginoso intenso (urticaria), rubefacción,
+      **fiebre > 38 °C** (puede haber estado presente antes), escalofríos, inquietud, aumento
+      de la frecuencia cardíaca.
+      - **Detenga la transfusión;** retire el equipo IV pero **no la cánula**; inicie
+        una nueva infusión con **suero salino normal**.
+      - Dé **hidrocortisona 2–4 mg/kg IV (máx. 100 mg)** o **clorfenamina
+        0.25 mg/kg IM**, si la hay.
+      - Dé un **broncodilatador** si hay sibilancias.
+      - **Envíe al banco de sangre:** el equipo de administración usado, una muestra de sangre de
+        otro sitio del cuerpo y la orina recogida durante 24 h.
+      - Si hay **mejoría**, reinicie la transfusión despacio con sangre nueva
+        y observe atentamente. Si **no hay mejoría en 15 min**, trátela como una reacción
+        **potencialmente mortal**.
+  - type: "prose"
+    title: "Reacción potencialmente mortal"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Debida a hemólisis, contaminación bacteriana con choque séptico, sobrecarga de líquidos
+      o anafilaxia. **Signos:** fiebre > 38 °C, escalofríos, inquietud, aumento de la frecuencia
+      cardíaca, **respiración rápida**, **orina negra o rojo oscuro (hemoglobinuria)**,
+      **sangrado inexplicado**, **confusión**, **colapso**. (En un niño
+      inconsciente, el sangrado incontrolado o el choque pueden ser los únicos signos.)
+      - **Detenga la transfusión;** mantenga la cánula y pase **suero salino normal IV.**
+      - **Mantenga la vía aérea y dé oxígeno.**
+      - **Trate el choque.**
+      - **La adrenalina es la prioridad:** **0.01 mg/kg IM** (= **0.01 ml/kg de
+        1:1000**, **máx. 0.3 mg**), **repita cada 5–15 min** según necesidad.
+      - Dé un **broncodilatador** si hay sibilancias.
+      - **Hidrocortisona 1–2 mg/kg IV (máx. 100 mg)** — **solo como adyuvante**
+        (los corticoides **no tienen beneficio demostrado en la anafilaxia aguda** y actúan demasiado
+        despacio para sustituir a la adrenalina).
+      - **Informe al banco de sangre** lo antes posible.
+      - Mantenga el flujo sanguíneo renal con **furosemida 1 mg/kg.**
+      - Dé **antibióticos como en la septicemia.**
+  - type: "prose"
+    title: "TACO frente a TRALI — urgencias no hemolíticas"
+    markdown: |
+      Dos reacciones no infecciosas causan dificultad respiratoria **en las 6 h** siguientes a la
+      transfusión y se confunden con facilidad:
+      - **TACO (sobrecarga circulatoria):** sobrecarga de volumen — **PVY/PVC elevada,
+        hipertensión, balance hídrico positivo, edema pulmonar**. Trátela
+        **enlenteciendo/deteniendo la transfusión, con oxígeno y diuréticos (furosemida).**
+      - **TRALI (lesión pulmonar aguda):** **hipoxemia con infiltrados bilaterales**
+        pero **sin** sobrecarga de líquidos (presiones de llenado normales/bajas). Trátela con
+        **cuidados de soporte y una estrategia restrictiva de líquidos** — **los diuréticos no
+        ayudan.**

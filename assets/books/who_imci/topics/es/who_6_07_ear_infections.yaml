@@ -1,0 +1,25 @@
+# translated-from-sha256: 213fa5d64d7280dfef6a8106eeee9985c20e22db3b07c012f20fcc3c889a7895
+topic:
+  id: "who-imci-6-7-ear-infections"
+  title: "Infecciones de oído"
+  list_subtitle: "6.7 · mastoiditis · otitis media"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["infección de oído", "otitis media", "mastoiditis", "pediátrico"]
+  aliases:
+  - "Infección de oído"
+  category: "medical"
+  page_number: 182
+  blocks:
+  - type: "prose"
+    title: "Infecciones de oído y fiebre"
+    highlight: true
+    markdown: |
+      Las infecciones de oído son una causa frecuente de fiebre y van de las graves a
+      las crónicas:
+      - **Mastoiditis** ([§6.7.1](topic:who-imci-6-7-1-mastoiditis)) — una
+        infección bacteriana de la apófisis mastoides; puede causar meningitis o
+        absceso cerebral.
+      - **Otitis media aguda** ([§6.7.2](topic:who-imci-6-7-2-acute-otitis)) —
+        dolor de oído o pus durante < 2 semanas.
+      - **Otitis media crónica** ([§6.7.3](topic:who-imci-6-7-3-chronic-otitis)) —
+        supuración de pus durante ≥ 2 semanas.

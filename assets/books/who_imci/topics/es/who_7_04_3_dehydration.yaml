@@ -1,0 +1,102 @@
+# translated-from-sha256: ced91cb97ec28797b10b63615b0bbb7a1a3dd875fdc37ae6bf647890c6e86341
+topic:
+  id: "who-imci-7-4-3-dehydration"
+  title: "Paso 3 · Deshidratación"
+  list_subtitle: "7.4.3 · SRO o ReSoMal · rehidrate despacio"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["deshidratación", "DAG", "ReSoMal", "SRO-OMS", "GASTROSAM", "rehidratación", "sobrecarga de líquidos", "pediátrico"]
+  aliases:
+  - "Deshidratación en la DAG"
+  category: "medical"
+  page_number: 203
+  blocks:
+  - type: "prose"
+    title: "El diagnóstico es difícil — no la sobreestime"
+    highlight: true
+    markdown: |
+      La deshidratación tiende a **sobrediagnosticarse y su gravedad a sobreestimarse**
+      en la DAG — los signos clínicos no son fiables. **Asuma que todos los niños con diarrea
+      acuosa o diuresis reducida tienen algún grado de deshidratación.** Tenga en cuenta que un volumen
+      circulatorio/una perfusión deficientes **pueden coexistir con el edema**.
+  - type: "prose"
+    title: "🛑 Rehidrate despacio — la sobrehidratación puede matar"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **Rehidrate despacio y vigile continuamente.** **La sobrehidratación es
+      peligrosa** en la DAG y puede causar la **muerte por insuficiencia cardíaca**. **NO
+      dé bolos rápidos de líquidos** — en el ensayo **FEAST**, los bolos aumentaron la
+      mortalidad en niños africanos enfermos. Prefiera la **vía oral / por SNG**;
+      la **rehidratación IV controlada** se reserva para los niños que **no pueden** tomar
+      líquidos por boca/SNG o que están en **choque** (vea abajo).
+  - type: "prose"
+    title: "Tratamiento — primero por boca / SNG"
+    markdown: |
+      Rehidrate **por boca o por SNG**, más despacio que en un niño bien
+      nutrido. Use **ReSoMal** O **SRO-OMS estándar de osmolaridad reducida** (ambas son
+      aceptables — vea la nota de evidencia de abajo):
+      - **5 ml/kg cada 30 min durante las primeras 2 h**, luego
+      - **5–10 ml/kg por h durante las 4–10 h siguientes**, en horas alternas **con la
+        fórmula F-75** (la cantidad exacta depende de cuánto quiera el niño, de las
+        pérdidas fecales y de los vómitos).
+      - Si **a las 10 h aún necesita rehidratación**, dé **F-75 de inicio**
+        en lugar del líquido de rehidratación, a las mismas horas/el mismo volumen.
+      - **No puede beber / tomar por SNG, o está en choque:** dé **rehidratación IV
+        controlada** — **Ringer lactato con dextrosa al 5%**, o
+        solución de Darrow a media concentración con dextrosa al 5% (o, si no hay ninguna, suero salino al 0.45%
+        con dextrosa al 5%) — administrada **durante horas, NO en bolo** (vea el Capítulo 1
+        y la nota de evidencia).
+  - type: "prose"
+    title: "Nueva evidencia de ensayos — GASTROSAM"
+    callout: true
+    markdown: |
+      Los ensayos **GASTROSAM** (del grupo FEAST) pusieron a prueba los dos dogmas
+      clásicos de la rehidratación en la DAG:
+      - **Solución:** **la SRO-OMS de osmolaridad reducida fue equivalente a ReSoMal** (mismos
+        resultados, sin diferencias en el sodio a las 24 h), y **ReSoMal causó más
+        hiponatremia grave**. Puede usarse cualquiera de las dos — **puede preferirse la SRO-OMS**
+        donde no haya ReSoMal o preocupe la hiponatremia.
+      - **Vía IV:** la rehidratación IV **controlada** (100 ml/kg en **3–8 h**,
+        NO en bolo) no mostró **exceso de mortalidad ni episodios de sobrecarga de líquidos,
+        edema pulmonar o insuficiencia cardíaca** frente a la rehidratación oral. La vía IV
+        es por tanto **segura cuando la vía oral/SNG no es factible** — pero **los bolos rápidos
+        siguen contraindicados** (FEAST).
+  - type: "table"
+    title: "Receta de ReSoMal con la SRO estándar de la OMS"
+    column_flex: [5, 4]
+    columns: ["Ingrediente", "Cantidad"]
+    rows:
+    - cells: ["Agua", "2 litros"]
+    - cells: ["SRO de la OMS", "Un sobre para 1 litro"]
+    - cells: ["Sacarosa", "50 g"]
+    - cells: ["Solución de electrolitos/minerales", "40 ml"]
+  - type: "prose"
+    markdown: |
+      ReSoMal contiene **≈ 45 mmol de sodio, 40 mmol de potasio y 3 mmol de
+      magnesio por litro**. Si se usa **ReSoMal comercial**, siga las
+      instrucciones del fabricante. La solución de electrolitos/minerales es la misma
+      que se usa para enriquecer la F-75/F-100
+      ([§7.4.7](topic:who-imci-7-4-7-initial-refeeding)).
+  - type: "prose"
+    title: "Vigilancia — esté atento a la sobrehidratación"
+    markdown: |
+      Durante la rehidratación, **la frecuencia respiratoria y el pulso deben bajar** y el niño
+      empezar a orinar. Revalore **cada 30 min durante 2 h**, y luego cada hora durante las
+      4–10 h siguientes. **Esté atento a la sobrehidratación** — muy peligrosa, puede causar
+      insuficiencia cardíaca. Compruebe: **ganancia de peso** (no debe ser rápida/excesiva);
+      aumento de la frecuencia respiratoria; aumento del pulso; aumento de la frecuencia miccional;
+      hígado que aumenta de tamaño; frecuencia de las deposiciones/los vómitos. **Si la frecuencia respiratoria sube
+      5/min y el pulso 25/min, SUSPENDA el líquido de rehidratación** y revalore
+      al cabo de 1 h.
+  - type: "prose"
+    title: "Prevención"
+    markdown: |
+      Ante una diarrea acuosa persistente, prevenga la deshidratación como en los niños bien
+      nutridos, usando **ReSoMal o SRO-OMS de osmolaridad reducida**:
+      - si toma el pecho, **continúe la lactancia materna**
+      - **inicie la realimentación** con F-75 de inicio
+      - dé **50–100 ml** del líquido de rehidratación tras cada deposición acuosa para
+        reponer las pérdidas.

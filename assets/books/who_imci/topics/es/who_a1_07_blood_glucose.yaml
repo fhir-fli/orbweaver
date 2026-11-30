@@ -1,0 +1,57 @@
+# translated-from-sha256: 4b853d4e8a4d3ee37e2ea8e09be1028456da2748342c0db03073510e2654d16b
+topic:
+  id: "who-imci-a1-7-blood-glucose"
+  title: "Medición de la glucemia"
+  list_subtitle: "A1.7 · tiras reactivas a pie de cama"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + glucometer / WHO EDL"
+  tags: ["procedimientos", "glucemia", "glucómetro", "tira reactiva", "hipoglucemia", "anexo 1", "pediátrico"]
+  aliases:
+  - "Glucemia"
+  - "Glucómetro"
+  category: "medical"
+  page_number: 350
+  blocks:
+  - type: "prose"
+    title: "Glucómetro a pie de cama"
+    highlight: true
+    markdown: |
+      Mida la glucemia a pie de cama con un **glucómetro y sus tiras
+      reactivas** — ahora el método estándar, muy disponible incluso en
+      entornos con recursos limitados (en la Lista de Pruebas Diagnósticas Esenciales de la OMS).
+      Las marcas difieren ligeramente — **siga las instrucciones de la caja y el prospecto**. (Las antiguas
+      tiras de **lectura visual** con escala de colores aún existen pero son **mucho menos
+      exactas** — prefiera un medidor.)
+  - type: "prose"
+    title: "Técnica"
+    markdown: |
+      - Introduzca la tira reactiva en el medidor y enciéndalo.
+      - Haga una **punción en el talón** (recién nacido/lactante) o en el **dedo** (niño
+        mayor) con una lanceta.
+      - Toque la tira con la **gota de sangre** — la tira **se llena
+        automáticamente** (no hace falta limpiarla).
+      - Lea el **resultado digital** en **~5–10 s**.
+      - La **glucosa capilar** puede diferir de la glucosa **venosa/plasmática** en
+        aproximadamente un **10–15%**.
+  - type: "prose"
+    title: "Exactitud — lea con cuidado"
+    callout: true
+    markdown: |
+      Las lecturas del medidor pueden alterarse por **un hematocrito alto o bajo**
+      (importante en la policitemia o la anemia neonatales), **temperaturas
+      extremas**, la **altitud** y algunos **medicamentos**. Los medidores
+      profesionales deben cumplir la exactitud de la **ISO 15197**. Considere **real una lectura baja o
+      límite en un niño enfermo** — **actúe de inmediato** y confírmela
+      con una glucemia de **laboratorio** cuando sea posible; no espere.
+  - type: "prose"
+    title: "Qué se considera hipoglucemia"
+    markdown: |
+      **Una glucemia < 2.5 mmol/L (< 45 mg/dL)** — o **< 3.0 mmol/L
+      (< 54 mg/dL) en la desnutrición grave** — es **hipoglucemia**: trátela de
+      inmediato ([Cuadro 10](topic:who-imci-chart10-glucose)).
+  - type: "prose"
+    title: "Conservación"
+    markdown: |
+      Las tiras reactivas **se deterioran con la humedad** — guárdelas en una **caja
+      cerrada** y **vuelva a cerrarla inmediatamente** después de sacar una. Use las
+      tiras **antes de su fecha de caducidad** y manténgalas lejos de **temperaturas
+      extremas**.

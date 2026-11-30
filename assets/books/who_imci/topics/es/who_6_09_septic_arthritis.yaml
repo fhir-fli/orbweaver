@@ -1,0 +1,78 @@
+# translated-from-sha256: 44b3c4a98715c4c73d2f1b5f1abbb2b434f41cca38d4325c6f8792be67549bee
+topic:
+  id: "who-imci-6-9-septic-arthritis"
+  title: "Artritis séptica u osteomielitis"
+  list_subtitle: "6.9 · aspirado · cefalosporina · 10–14 días"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["artritis séptica", "osteomielitis", "cefalosporina", "kingella kingae", "staphylococcus aureus", "salmonella", "pediátrico"]
+  aliases:
+  - "Artritis séptica"
+  - "Osteomielitis"
+  category: "medical"
+  page_number: 186
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Infección aguda de un **hueso o una articulación**, habitualmente por **diseminación
+      hematógena**; a veces desde un foco adyacente o por una herida penetrante.
+      Ocasionalmente se afectan varios huesos o articulaciones.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **Aguda:** el niño tiene aspecto de enfermo, está febril y **se niega a mover** el
+        miembro/la articulación afectados o a apoyar el peso sobre la pierna. **Osteomielitis** —
+        tumefacción y dolor a la palpación sobre el hueso. **Artritis séptica** — una **articulación
+        caliente, tumefacta y dolorosa** con menor amplitud de movimiento.
+      - **Crónica:** a veces se presenta como una enfermedad crónica (menos enfermo, signos locales
+        menos marcados, puede no tener fiebre); los **trayectos fistulosos que supuran** sugieren
+        **osteomielitis tuberculosa**.
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      - **Las radiografías no ayudan al principio.**
+      - Si hay una sospecha fundada de artritis séptica, introduzca una **aguja
+        estéril** (en condiciones estrictamente asépticas, tras lidocaína al 1%) y
+        **aspire la articulación**. Si hay pus, use una **aguja de calibre grueso** para
+        obtener una muestra; busque leucocitos y haga **cultivo**.
+      - **Microorganismos:** **Staphylococcus aureus** (> 3 años); en los niños más
+        pequeños **H. influenzae tipo b, Streptococcus pneumoniae o S.
+        pyogenes del grupo A**; **Salmonella** en las zonas palúdicas y en la
+        drepanocitosis. En los niños de **6 meses–4 años**, **Kingella kingae** es ahora una
+        causa frecuente — es **sensible a las cefalosporinas y a la ampicilina pero
+        resistente a la cloxacilina/vancomicina**, así que una **cefalosporina de primera
+        generación** es una buena elección empírica (cubre tanto S. aureus como
+        K. kingae).
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      Elija el antibiótico según el microorganismo y las sensibilidades; si no:
+      - **Cloxacilina o flucloxacilina IM/IV 50 mg/kg cada 6 h** (niños
+        > 3 años); si no la hay, **cloranfenicol**. Se prefiere una **cefalosporina de
+        primera generación** (p. ej., cefazolina IV y luego cefalexina oral)
+        en los niños de **6 meses–4 años** para cubrir **Kingella kingae**.
+        También pueden usarse la **clindamicina** o una cefalosporina de 2.ª/3.ª generación.
+      - **Ciclo parenteral corto y luego oral:** dé **2–4 días de antibióticos
+        parenterales**, y luego — una vez que el niño mejore con una **PCR en descenso**
+        — pase a un tratamiento **oral equivalente** durante el resto.
+      - **Duración total (no complicada):** **10–14 días en la artritis séptica**;
+        **3–4 semanas en la osteomielitis**. La evidencia de ECA muestra que estos ciclos cortos
+        son tan eficaces como las pautas largas anteriores.
+      - **Casos complicados** (S. aureus virulento, osteomielitis adyacente, mala
+        respuesta): prolongue a **3–4 semanas** (artritis séptica) o **6 semanas**
+        (osteomielitis).
+      - **Artritis séptica:** evacúe el pus por **aspiración**. Si la tumefacción reaparece
+        tras la aspiración, o la infección responde mal → exploración **quirúrgica**,
+        drenaje del pus y resección del hueso necrótico.
+      - **NO añada corticoides** — los posibles daños superan el
+        escaso beneficio observado en estudios pequeños (guía PIDS/IDSA 2023).
+      - **Osteomielitis tuberculosa** (inicio lento, curso crónico, mala
+        respuesta): trátela según el **programa nacional de TB**; la cirugía casi
+        nunca es necesaria, ya que los abscesos ceden con el tratamiento antituberculoso.
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      **Reposo** del miembro o la articulación afectados; si es la pierna, sin apoyar el peso
+      hasta que no duela. Trate el dolor o la fiebre alta que causan malestar con
+      **paracetamol**.

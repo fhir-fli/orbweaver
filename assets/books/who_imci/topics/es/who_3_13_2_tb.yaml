@@ -1,0 +1,38 @@
+# translated-from-sha256: 9a986078fb9c8eeb04b4d0178d78f7880ef26db66da69bf6648e4c520784fce8
+topic:
+  id: "who-imci-3-13-2-tb"
+  title: "Lactante de madre con TB"
+  list_subtitle: "3.13.2 · profilaxis con isoniazida, retrase la BCG"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2024 Lancet TB consensus)"
+  tags: ["tuberculosis", "isoniazida", "rifampicina", "bcg", "profilaxis", "recién nacido", "pediátrico"]
+  aliases:
+  - "TB materna"
+  category: "medical"
+  page_number: 68
+  blocks:
+  - type: "prose"
+    title: "Cuándo se aplica"
+    highlight: true
+    markdown: |
+      Si la madre tiene **tuberculosis pulmonar activa** y recibió tratamiento
+      **< 2 meses antes del parto**, o la TB se diagnosticó **después** del
+      parto.
+  - type: "prose"
+    title: "Manejo"
+    markdown: |
+      - **Tranquilice a la madre**: es seguro que amamante a su lactante; pídale
+        que use una **mascarilla quirúrgica** mientras pueda seguir siendo
+        contagiosa.
+      - **No administre la vacuna BCG al nacer.**
+      - Primero **descarte la TB activa** en el lactante (evaluación ± radiografía de tórax).
+        Si los hallazgos sugieren **enfermedad activa**, inicie el **tratamiento
+        antituberculoso completo** (vea §4).
+      - Si no, dé el **tratamiento preventivo de la TB (TPT)**:
+        - **De elección: 3 meses de isoniazida + rifampicina (3HR)** en una
+          combinación de dosis fijas adaptada a niños.
+        - Si el lactante recibe **tratamiento antirretroviral o profilaxis
+          posnatal del VIH**, use en su lugar **6–9 meses de isoniazida sola**
+          (la rifampicina interacciona con los antirretrovirales).
+      - **Revalore a las 6 semanas** — anote la ganancia de peso y revalore.
+      - Administre la **BCG una vez completado el TPT** (en entornos de alta incidencia); si
+        ya se dio la BCG, **repítala** tras el TPT.

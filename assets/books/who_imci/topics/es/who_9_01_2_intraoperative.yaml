@@ -1,0 +1,106 @@
+# translated-from-sha256: c6e7d5e0f0fae24c7249e66cea81f5aa76eb837a20f4f5118685970e603e1d8c
+topic:
+  id: "who-imci-9-1-2-intraoperative"
+  title: "Cuidados intraoperatorios"
+  list_subtitle: "9.1.2 · anestesia · ketamina · vía aérea con balón"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "anestesia", "ketamina", "vía aérea", "intubación", "pediátrico"]
+  aliases:
+  - "Cuidados intraoperatorios"
+  - "Anestesia pediátrica"
+  category: "medical"
+  page_number: 258
+  blocks:
+  - type: "prose"
+    title: "Haga que el procedimiento sea indoloro"
+    highlight: true
+    markdown: |
+      Los lactantes y los niños sienten el dolor igual que los adultos, pero pueden expresarlo
+      de otra forma. **Haga que el procedimiento sea lo menos doloroso posible.**
+  - type: "prose"
+    title: "Anestesia local (procedimientos menores)"
+    markdown: |
+      En los procedimientos menores en niños que colaboran, infiltre un anestésico
+      local:
+      - **Lidocaína** — un techo prudente es **3 mg/kg**; para la infiltración
+        los máximos aceptados son **4.5 mg/kg sola** y **7 mg/kg con
+        epinefrina** (indique cuál). No la repita en 2 h.
+      - **Bupivacaína 0.5–2.5 mg/kg** (al 0.25% o al 0.5%; máx. 1 ml/kg al 0.25% o
+        0.5 ml/kg al 0.5% = 2.5 mg/kg).
+  - type: "prose"
+    title: "Ketamina (procedimientos cortos y dolorosos)"
+    markdown: |
+      La ketamina es un anestésico excelente cuando no se necesita relajación muscular.
+      - **Inducción: 5–8 mg/kg IM** o **1–2 mg/kg IV** en 60 s — efecto en
+        **2–3 min IV** o **3–5 min IM**.
+      - **Refuerzo: 1–2 mg/kg IM** o **0.5–1 mg/kg IV** si el niño responde a un
+        estímulo doloroso.
+      - **Procedimientos más largos (infusión IV):** recién nacido — 0.5–2 mg/kg de carga y luego
+        500 µg/kg/h en continuo (hasta 2 mg/kg/h); lactante/niño — 0.5–2 mg/kg
+        de carga y luego 0.5–2.5 mg/kg/h.
+
+      Al terminar, coloque al niño en **decúbito lateral** y supervise la
+      recuperación en un lugar tranquilo.
+  - type: "prose"
+    title: "Neurotoxicidad anestésica — uso prolongado"
+    callout: true
+    markdown: |
+      **Advertencia de la FDA:** los anestésicos que bloquean el NMDA / potencian el GABA (incluida la
+      **ketamina**) pueden causar **apoptosis neuronal en el cerebro en desarrollo** cuando
+      se usan durante **> 3 horas** en niños menores de unos **3 años** (o en el tercer
+      trimestre). En los procedimientos breves el beneficio supera este riesgo — pero
+      evite la anestesia **prolongada** innecesaria en los más pequeños; sopese el
+      momento de la cirugía programada.
+  - type: "prose"
+    title: "Vía aérea"
+    markdown: |
+      La **vía aérea de menor diámetro** de los niños los hace especialmente propensos a la
+      obstrucción — a menudo necesitan intubación para proteger la vía aérea. Los niños pequeños
+      también mueven mal las columnas pesadas de aire, así que **los vaporizadores de adultos
+      son inaceptables**.
+  - type: "prose"
+    title: "Ahora se prefieren los tubos con balón a todas las edades"
+    callout: true
+    markdown: |
+      **PALS 2025 de la AHA/AAP: use TET con balón en lugar de sin balón** en lactantes y
+      niños — menos recambios del tubo, sin aumento de las complicaciones de la vía aérea.
+      - **Diámetro interno con balón ≈ (edad ÷ 4) + 3.5** (unos **0.5 mm menos**
+        que los tamaños sin balón de abajo).
+      - Mantenga la **presión del balón < 20 cmH₂O** y vigílela.
+
+      Los tamaños sin balón de abajo siguen siendo una referencia útil (fórmula sin balón
+      **(edad ÷ 4) + 4**).
+  - type: "table"
+    title: "Cuadro 28 · Tamaño del tubo endotraqueal según la edad (referencia sin balón)"
+    columns: ["Edad", "Tamaño del tubo (mm)"]
+    column_flex: [5, 4]
+    rows:
+    - cells: ["Lactante prematuro", "2.5–3.0"]
+    - cells: ["Recién nacido", "3.5"]
+    - cells: ["1 año", "4.0"]
+    - cells: ["2 años", "4.5"]
+    - cells: ["2–4 años", "5.0"]
+    - cells: ["5 años", "5.5"]
+    - cells: ["6 años", "6"]
+    - cells: ["6–8 años", "6.5"]
+    - cells: ["8 años", "Con balón 5.5"]
+    - cells: ["10 años", "Con balón 6.0"]
+  - type: "prose"
+    title: "Reglas prácticas para el tamaño del tubo"
+    markdown: |
+      En los niños con nutrición normal **> 2 años**:
+      **diámetro interno (mm) = (edad ÷ 4) + 4**. Otra guía es el diámetro
+      del **dedo meñique** del niño. Tenga siempre disponibles tubos **un tamaño mayor y
+      uno menor**. Un tubo sin balón debe tener una **pequeña fuga de aire**.
+      Ausculte con el estetoscopio para confirmar **ruidos respiratorios simétricos** en ambos lados.
+  - type: "prose"
+    title: "Hipotermia"
+    callout: true
+    markdown: |
+      Los niños pequeños pierden calor con rapidez (mayor superficie relativa, mal
+      aislamiento) — la hipotermia afecta al **metabolismo de los fármacos, la anestesia y la
+      coagulación**. Mantenga el quirófano a **> 28 °C** en los lactantes/niños pequeños y cubra
+      las partes expuestas. El estándar de atención añade ahora **dispositivos de calentamiento activo**
+      (mantas de aire forzado, colchones térmicos), **líquidos IV/de irrigación calentados**,
+      y **vigilancia continua de la temperatura central** (termómetro de lectura baja).
+      Evite los procedimientos > 1 h cuando sea posible.

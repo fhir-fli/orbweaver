@@ -1,0 +1,60 @@
+# translated-from-sha256: 6f4ced0496318bf46a8bd3129c5738db1e78f3bd75bf332d6971336d9a5ca1e7
+topic:
+  id: "who-imci-2-3-examination"
+  title: "Enfoque y exploración clínica"
+  list_subtitle: "2.3 · observe primero, lo más invasivo al final"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07-02"
+  tags: ["exploración", "observación", "frecuencia respiratoria", "pulsioximetría", "punto de atención", "pediátrico"]
+  aliases:
+  - "Exploración clínica"
+  category: "medical"
+  page_number: 42
+  blocks:
+  - type: "prose"
+    title: "Explore por completo, pero sin alterar al niño"
+    highlight: true
+    markdown: |
+      Explore al niño **por completo** para no pasar por alto ningún signo — pero, a diferencia
+      de los adultos, **organícelo para no alterar al niño**:
+      - **No altere al niño innecesariamente.**
+      - **Deje al niño en brazos de la madre o cuidador.**
+      - Haga la **parte más invasiva (cabeza y cuello) al final**.
+  - type: "prose"
+    title: "1. Observe antes de tocar"
+    markdown: |
+      Registre esto antes de molestar al niño:
+      - ¿El niño **habla, llora o emite algún sonido**?
+      - ¿**Alerta, interesado, mirando a su alrededor** — o **somnoliento / irritable**?
+      - ¿**Vomita**? ¿Puede **succionar o mamar**?
+      - ¿Está **cianótico o pálido**?
+      - ¿**Dificultad respiratoria** — músculos accesorios, **tiraje subcostal**,
+        **respiración rápida**?
+      - **Cuente la frecuencia respiratoria.** Respiración rápida:
+        **≥60/min (<2 meses) · ≥50/min (2–12 meses) · ≥40/min (12–59 meses)**.
+        Pida a la madre que descubra con cuidado el tórax, o que dé el pecho, para
+        que el niño se calme primero.
+  - type: "prose"
+    title: "2. Después, contacto mínimamente molesto"
+    markdown: |
+      Palpe el **pulso**, ausculte el **tórax** — se obtiene poco del tórax de un
+      niño que llora.
+  - type: "prose"
+    title: "3. Los signos que molestan, al final"
+    markdown: |
+      Deje para el final: **temperatura, turgencia cutánea, llenado capilar, presión
+      arterial, garganta y oídos**. Mida la **SpO₂ con pulsioxímetro en todo
+      niño con enfermedad aguda** — no solo en los que tienen signos respiratorios; la hipoxemia
+      es un predictor de muerte importante y a menudo silencioso, y los signos clínicos solos
+      la detectan mal. **Dé oxígeno y remita si la SpO₂ < 90%**, y luego
+      busque un objetivo de **88–92%** para evitar la hiperoxia (vea el
+      [Cuadro 5](topic:who-imci-chart5-oxygen)).
+  - type: "prose"
+    title: "Pruebas en el punto de atención"
+    markdown: |
+      Haga pruebas sencillas a la cabecera donde las haya:
+      - **Tira reactiva de glucosa** para una glucemia urgente
+        ([Cuadro 10](topic:who-imci-chart10-glucose) si está baja)
+      - **Prueba rápida de paludismo**
+      - **PCR en el punto de atención** donde la haya — una ayuda emergente para señalar
+        la infección bacteriana (aún no forma parte de AIEPI)
+      - cualquier otra prueba sencilla a la cabecera

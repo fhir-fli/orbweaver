@@ -1,0 +1,64 @@
+# translated-from-sha256: 3733221c92bec8b7aae629b683d1c58eab0f69980d58062575417477b8f50b08
+topic:
+  id: "who-imci-8-4-1-tuberculosis"
+  title: "Tuberculosis"
+  list_subtitle: "8.4.1 · misma pauta · iniciar con TAR · TPT (3HP/4R/3HR)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "TB", "tuberculosis", "isoniazida", "TPT", "rifapentina", "pediátrico"]
+  aliases:
+  - "VIH y TB"
+  - "Tratamiento preventivo de la TB"
+  - "Tratamiento preventivo con isoniazida"
+  category: "medical"
+  page_number: 243
+  blocks:
+  - type: "prose"
+    title: "Difícil de confirmar — considérela siempre"
+    highlight: true
+    markdown: |
+      En un niño con VIH sospechado o demostrado, **considere siempre la TB** — a
+      menudo es difícil de confirmar. Al principio, los signos se parecen a los de los niños
+      VIH negativos; la **TB pulmonar** sigue siendo la forma más frecuente. A medida que la inmunidad
+      disminuye, se vuelven más frecuentes la **TB diseminada, la TB miliar y la adenitis
+      tuberculosa**. Para el cribado, **se prefiere la prueba de la tuberculina (TST)
+      al IGRA en los niños < 5 años**.
+  - type: "prose"
+    title: "Trate la TB y luego inicie pronto el TAR — basado en DTG"
+    callout: true
+    markdown: |
+      Los niños infectados por el VIH con **TB activa** deben **iniciar el tratamiento antituberculoso
+      de inmediato**. Si aún no reciben TAR, inícielo **en cuanto lo toleren, dentro de
+      las primeras 8 semanas** del tratamiento antituberculoso — **con independencia** de los CD4 y del estadio.
+
+      Trate la TB con la **misma pauta de fármacos antituberculosos** que en los niños no infectados
+      (guías nacionales de TB, o el [§4.7.2](topic:who-imci-4-7-2-tuberculosis)).
+      **Ahora se prefiere el TAR basado en DTG** con TB — con **rifampicina**, **duplique
+      la dosis de DTG** (dos veces al día; ajustada al peso, sobre todo > 20 kg), en sustitución de los
+      antiguos enfoques basados en EFV/LPV-r.
+  - type: "prose"
+    title: "Tratamiento preventivo de la TB (TPT) — se prefieren las pautas cortas"
+    markdown: |
+      Cribe la TB en **todos** los niños infectados por el VIH (tos, fiebre, pérdida de peso,
+      contacto). Si **no hay TB activa**, dé TPT — las pautas cortas con rifamicinas
+      se **prefieren** ahora a 6–9 meses de isoniazida sola:
+      - **3HP** — **isoniazida + rifapentina semanales × 12 dosis** (niños ≥ 2 años
+        con un TAR compatible) — las mejores tasas de cumplimiento.
+      - **4R** — **rifampicina diaria × 4 meses** (todas las edades).
+      - **3HR** — **isoniazida + rifampicina diarias × 3 meses** (todas las edades).
+      - **Alternativa:** **6 o 9 meses de isoniazida diaria** (10 mg/kg/día) —
+        la única opción de 2013; vea al niño cada mes.
+
+      Tenga en cuenta las **interacciones rifamicina–TAR** (sobre todo con los INI): el DTG requiere
+      **dosis dos veces al día** con la rifampicina diaria.
+  - type: "prose"
+    title: "Quién debe recibir TPT"
+    markdown: |
+      Dé TPT a:
+      - lactantes/niños **expuestos a la TB** (contacto doméstico), sin enfermedad
+        activa, bien y con buen crecimiento.
+      - **todos los niños > 12 meses con VIH** que tengan una **TST/IGRA positiva o un
+        contacto con TB** — **con independencia de los antecedentes de exposición**.
+
+      (La restricción de 2013 solo a los niños expuestos/con TB improbable es **demasiado estrecha**.)
+      Los lactantes con VIH en los que la TB es improbable y que nunca han estado expuestos siguen necesitando
+      un cribado cuidadoso en lugar de un TPT automático.

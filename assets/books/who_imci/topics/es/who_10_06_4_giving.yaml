@@ -1,0 +1,52 @@
+# translated-from-sha256: ea6f0ec0c6d1ac260d62a6e2758b8fd0c6bed42533759af0970c2efb4ef6ecd1
+topic:
+  id: "who-imci-10-6-4-giving"
+  title: "Administración de una transfusión"
+  list_subtitle: "10.6.4 · compruebe primero · volumen según la fiebre · vigile"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "transfusión de sangre", "vigilancia", "furosemida", "pediátrico"]
+  aliases:
+  - "Administración de una transfusión de sangre"
+  category: "medical"
+  page_number: 309
+  blocks:
+  - type: "prose"
+    title: "Antes de la transfusión — compruebe que"
+    highlight: true
+    markdown: |
+      - La sangre es del **grupo correcto**, y el **nombre y número** del paciente
+        figuran **en la etiqueta y en el formulario** (en una urgencia, reduzca el riesgo
+        de incompatibilidad con pruebas cruzadas de sangre del mismo grupo o dando sangre
+        **O negativo** si la hay).
+      - La **bolsa de transfusión no tiene fugas**.
+      - La bolsa **no ha estado fuera de la nevera más de 2 h**, el
+        **plasma no está rosado** ni tiene coágulos grandes, y los **hematíes no
+        parecen morados o negros**.
+      - El niño **no tiene signos de insuficiencia cardíaca.** Si los tiene, dé **furosemida
+        1 mg/kg IV** al inicio de la transfusión (en un niño con volumen circulante
+        normal) — **no la inyecte en la bolsa de sangre.** **No se recomienda la furosemida
+        profiláctica de rutina** en cada transfusión.
+
+      Haga **registros basales** de la temperatura, la frecuencia respiratoria y el pulso.
+      **El volumen se guía ahora por la fiebre** (ensayo TRACT), y se da **en 3–4 h**:
+      - **Afebril (T < 37.5 °C):** **sangre total 30 ml/kg** (o concentrado de hematíes
+        20 ml/kg).
+      - **Febril (T ≥ 37.5 °C):** **sangre total 20 ml/kg** (o concentrado de hematíes
+        10 ml/kg) — los volúmenes mayores aumentaron la mortalidad en los niños febriles.
+  - type: "prose"
+    title: "Durante la transfusión"
+    callout: true
+    markdown: |
+      - Use un **dispositivo de infusión** para controlar la velocidad, si lo hay.
+      - Compruebe que la sangre fluye a la **velocidad correcta**.
+      - **Vigile si aparece una reacción transfusional**, con especial cuidado en los
+        **primeros 15 min**.
+      - Registre el aspecto general, la temperatura, el pulso y la FR **cada 30 min**.
+      - Registre las **horas de inicio y fin**, el **volumen** transfundido y cualquier
+        **reacción**. (Una **bureta** ayuda a medir el volumen, y se entablilla el brazo
+        para evitar que se flexione el codo.)
+  - type: "prose"
+    title: "Después de la transfusión"
+    markdown: |
+      **Revalore** al niño. Si se necesita más sangre, debe transfundirse una cantidad
+      similar y **repetirse la dosis de furosemida (si se dio).**

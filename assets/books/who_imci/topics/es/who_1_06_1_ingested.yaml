@@ -1,0 +1,101 @@
+# translated-from-sha256: 003ef5f5684f8897ca282436e50b2e56fdb6ffbc2d5cb57b12fe61b6164bb092
+topic:
+  id: "who-imci-1-6-1-ingested"
+  title: "Tóxicos ingeridos — principios"
+  list_subtitle: "1.6.1 · descontaminación, carbón activado, lavado gástrico"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + CTRC 2026"
+  tags: ["intoxicación", "ingestión", "carbón activado", "lavado gástrico", "descontaminación", "ipecacuana", "aiepi"]
+  aliases:
+  - "Carbón activado"
+  - "Lavado gástrico"
+  category: "medical"
+  page_number: 27
+  blocks:
+  - type: "prose"
+    title: "Evalúe primero"
+    highlight: true
+    markdown: |
+      Evalúe rápidamente los **signos de urgencia** — vía aérea, respiración, circulación
+      y **nivel de conciencia** — ya que algunos tóxicos **deprimen la
+      respiración, causan choque o inducen coma**. Busque
+      **hipoglucemia**; si no puede medir la glucosa y la conciencia está
+      disminuida, trate como hipoglucemia
+      ([Cuadro 10](topic:who-imci-chart10-glucose)).
+  - type: "prose"
+    title: "Descontaminación gástrica"
+    markdown: |
+      - Dé el carbón activado **pronto**, pero el antiguo límite de **"en 1 h" está
+        obsoleto** (CTRC 2026): adminístrelo **hasta 6 h** tras la ingestión en muchos
+        tóxicos, y **más allá de 6 h** cuando sea probable que la absorción continúe
+        (formulaciones de liberación modificada, farmacobezoares).
+      - **Sopese el beneficio frente al riesgo** — la descontaminación **no**
+        garantiza la eliminación completa.
+      - **El carbón activado NO sirve para el hierro, el litio, los alcoholes, los ácidos/álcalis
+        ni los metales** — no los adsorbe (use otras medidas, p. ej.,
+        irrigación intestinal total para el hierro/litio).
+  - type: "prose"
+    title: "⚠ Contraindicaciones de la descontaminación"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      - **Vía aérea no protegida** en un niño inconsciente (salvo que esté intubado
+        con el balón inflado).
+      - **Corrosivos o derivados del petróleo.**
+      - **Nunca use sal como emético** — puede ser **mortal**.
+  - type: "prose"
+    title: "Queroseno / gasolina o quemaduras en la boca"
+    markdown: |
+      Si el niño tragó **queroseno, gasolina o productos a base de gasolina**
+      (la mayoría de los plaguicidas van en disolventes derivados del petróleo) **o** tiene **quemaduras en la
+      boca/garganta** (lejía, limpiador de inodoros, ácido de batería):
+      - **NO provoque el vómito.** Dé **agua o leche** por boca.
+      - **Llame a un anestesista** para que valore la vía aérea.
+  - type: "prose"
+    title: "Carbón activado (preferido)"
+    markdown: |
+      Dé carbón activado si lo hay; **no provoque el vómito**.
+      Adminístrelo por boca o por SNG — asegúrese de que la SNG está en el **estómago,
+      no en la vía aérea**. Mézclelo en **8–10 volúmenes de agua** (p. ej., 5 g en
+      40 ml). Dé toda la dosis de una vez si la tolera, o divídala.
+  - type: "table"
+    title: "Cuadro 5 · Carbón activado por dosis"
+    columns: ["Edad", "Dosis"]
+    column_flex: [3, 2]
+    rows:
+    - cells: ["≤ 1 año", "0.5–1 g/kg"]
+    - cells: ["1–12 años", "25–50 g"]
+    - cells: ["Adolescentes y adultos", "25–100 g"]
+  - type: "prose"
+    title: "Si no hay carbón activado"
+    markdown: |
+      **NO provoque el vómito. La ipecacuana ya no se recomienda** (sin
+      beneficio; aumenta los efectos adversos — retirada por la AAP / AACT /
+      Cochrane 2018). En las formulaciones de **hierro, litio o liberación prolongada**,
+      considere la **irrigación intestinal total** si es posible.
+  - type: "prose"
+    title: "Lavado gástrico — rara vez indicado"
+    markdown: |
+      **No se recomienda de rutina** — recupera **< 30%** del tóxico
+      y conlleva un riesgo real. Resérvelo para **personal con experiencia** ante una
+      ingestión **reciente y potencialmente mortal** de un agente no corrosivo
+      ni derivado del petróleo:
+      - Tenga la **aspiración** preparada. Coloque al niño en **decúbito lateral izquierdo,
+        con la cabeza hacia abajo**.
+      - Pase una sonda de **24–28 French** **por la boca** (una SNG más pequeña
+        no deja pasar los comprimidos). Confirme que está en el estómago.
+      - Lave con **10 ml/kg de suero salino al 0.9%**; el volumen recuperado debe ser
+        ≈ el administrado; continúe hasta que salga claro.
+      - Puede necesitarse una intubación traqueal por el anestesista para reducir el
+        riesgo de aspiración.
+  - type: "prose"
+    title: "Después"
+    markdown: |
+      - Dé un **antídoto específico** si está indicado, y los cuidados generales.
+      - **Observe 4–24 h** según el tóxico.
+      - Mantenga a los niños inconscientes en **posición de recuperación**.
+      - Traslade (cuando sea seguro) si está inconsciente / empeora, o tiene
+        quemaduras de boca y garganta, dificultad respiratoria grave, cianosis o
+        insuficiencia cardíaca.

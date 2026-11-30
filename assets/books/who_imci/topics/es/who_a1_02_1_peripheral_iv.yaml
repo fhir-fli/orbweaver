@@ -1,0 +1,78 @@
+# translated-from-sha256: 1bcc6856557947466b7452afc3fb78db48554825b1c5be0cec6dff8596ac716d
+topic:
+  id: "who-imci-a1-2-1-peripheral-iv"
+  title: "Cánula IV periférica"
+  list_subtitle: "A1.2.1 · venas periféricas y del cuero cabelludo"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + CDC infection prevention"
+  tags: ["procedimientos", "cánula iv", "vena periférica", "vena del cuero cabelludo", "palomilla", "ecografía", "anexo 1", "pediátrico"]
+  aliases:
+  - "Cánula IV"
+  - "Vena del cuero cabelludo"
+  category: "medical"
+  page_number: 338
+  blocks:
+  - type: "prose"
+    title: "Vena periférica"
+    highlight: true
+    markdown: |
+      Elija una vena adecuada para una cánula o una **palomilla de calibre 21 o 23**.
+      - **Identifique una vena periférica accesible.** En los niños pequeños
+        **> 2 meses** suele ser la **vena cefálica** en la
+        fosa antecubital o la **cuarta vena interdigital** en el dorso
+        de la mano.
+      - Un ayudante mantiene el miembro **inmóvil** y hace de **torniquete**,
+        cerrando ligeramente los dedos alrededor del miembro para obstruir el retorno
+        venoso.
+      - **Donde sea posible, la guía ecográfica** mejora el éxito al primer intento
+        en los accesos difíciles.
+      - **Limpie** la piel con antiséptico (alcohol, yodo, isopropanol o
+        alcohol al 70%), y luego introduzca la cánula en la vena e inserte
+        la mayor parte de su longitud. **Fíjela bien con esparadrapo.**
+      - Aplique una **férula** con el miembro en buena posición (p. ej., codo
+        extendido, muñeca ligeramente flexionada).
+  - type: "prose"
+    title: "Vena del cuero cabelludo"
+    markdown: |
+      Las venas del cuero cabelludo se usan en los niños **< 2 años** y son las más adecuadas
+      en los lactantes pequeños.
+      - Busque una vena del cuero cabelludo — normalmente en la **línea media de la frente**, la
+        **zona temporal**, o **por encima o por detrás de la oreja**.
+      - **Rasure** si es necesario y limpie la piel. El ayudante ocluye
+        la vena **proximal al sitio de punción**. Llene una jeringa con
+        solución salina normal y purgue el equipo de palomilla; **desconecte la
+        jeringa** y deje el tubo abierto. Introduzca la aguja — el **reflujo lento
+        de sangre** por el tubo indica que está en la vena.
+      - Tenga cuidado de **no canalizar una arteria** (se reconoce a la palpación).
+        Si hay **salida pulsátil de sangre**, retire la aguja y presione
+        hasta que pare la hemorragia, y luego busque una vena.
+  - type: "prose"
+    title: "Cuidado de la cánula"
+    markdown: |
+      - **Fije** la cánula al introducirla — puede ser necesario **inmovilizar con férula**
+        las articulaciones vecinas para limitar el movimiento.
+      - Mantenga la piel que la cubre **limpia y seca**.
+      - **Lave y llene** la cánula con solución salina normal inmediatamente después de
+        la inserción inicial y después de cada inyección.
+      - **Cambie la cánula de forma sistemática** (p. ej., **cada 72–96 h**) si
+        sigue siendo necesaria, y **antes** si hay signos de flebitis o
+        infección.
+  - type: "prose"
+    title: "⚠ Complicaciones frecuentes"
+    callout: true
+    markdown: |
+      La **infección cutánea superficial** en el sitio de la cánula es la complicación
+      más frecuente y puede causar una **tromboflebitis**, que ocluye la vena
+      y provoca fiebre. **Retire** la cánula para limitar la extensión; aplique una
+      **compresa húmeda y tibia** durante 30 min cada 6 h. Si la **fiebre persiste
+      > 24 h**, dé un antibiótico eficaz frente a **Staphylococcus
+      aureus**.
+  - type: "prose"
+    title: "Fármacos IV por una cánula permanente"
+    markdown: |
+      - Conecte la jeringa con el fármaco al **puerto de inyección** de la
+        cánula e introduzca el fármaco. Una vez administrado, **lave con solución
+        salina normal** hasta expulsar toda la sangre y que el catéter quede lleno
+        de solución.
+      - **Si no puede usarse una vena periférica ni del cuero cabelludo** y los líquidos IV son
+        imprescindibles para mantener con vida al niño → **instaure una infusión
+        intraósea, use una vena central o haga una venodisección.**

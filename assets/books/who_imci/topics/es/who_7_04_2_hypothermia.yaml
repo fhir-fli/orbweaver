@@ -1,0 +1,53 @@
+# translated-from-sha256: feb8b4c9327acad00146d62a18348ffbd816cb4d64c6f1d5008baed6cbf88f4a
+topic:
+  id: "who-imci-7-4-2-hypothermia"
+  title: "Paso 2 · Hipotermia"
+  list_subtitle: "7.4.2 · recalentar · alimentar · tratar la infección"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["hipotermia", "DAG", "recalentamiento", "canguro", "pediátrico"]
+  aliases:
+  - "Hipotermia en la DAG"
+  category: "medical"
+  page_number: 202
+  blocks:
+  - type: "prose"
+    title: "Por qué importa"
+    highlight: true
+    markdown: |
+      La hipotermia es **muy frecuente** en los niños desnutridos y a menudo
+      indica una **hipoglucemia o una infección grave concomitantes**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Si la **temperatura axilar es < 35 °C** o no se registra en un
+      termómetro normal, **asuma hipotermia**. Donde haya un termómetro de
+      lectura baja, tome la **temperatura rectal (< 35.5 °C)** para
+      confirmarla.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      Trate de rutina a **todos** los niños hipotérmicos por **hipoglucemia e
+      infección**.
+      - **Alimente de inmediato**, y luego **cada 2 h** (salvo que haya distensión abdominal);
+        rehidrate primero si está deshidratado.
+      - **Recaliente:** vista al niño (sobre todo la cabeza); cúbralo con una manta
+        caliente y coloque un calefactor o una lámpara cerca (**sin apuntar directamente
+        al niño**), O coloque al niño sobre el **pecho/abdomen desnudo de la madre
+        (piel con piel)** y cúbralo.
+      - Mantenga al niño **alejado de las corrientes de aire**.
+      - Dé **antibióticos IV o IM adecuados**
+        ([§7.4.5](topic:who-imci-7-4-5-infection)).
+  - type: "prose"
+    title: "Vigilancia y prevención"
+    markdown: |
+      - Tome la **temperatura rectal cada 2 h** hasta que suba a **> 36.5 °C**
+        (cada 30 min si se usa un calefactor). Mantenga al niño tapado en todo
+        momento, sobre todo por la noche; mantenga la cabeza cubierta.
+      - **Busque hipoglucemia** siempre que encuentre hipotermia.
+      - **Prevenga:** alimente cada 2–3 h de día y de noche; atiéndalo en una zona cálida
+        y sin corrientes de aire; use el **método canguro** en los lactantes; evite
+        exponer al niño al frío (baños, exploraciones); cambie enseguida los pañales/la ropa/la
+        ropa de cama mojados. **No use una bolsa de agua caliente ni una
+        lámpara fluorescente**; use un calefactor, una lámpara incandescente o una **cuna
+        térmica radiante con precaución y vigilancia continua de la temperatura** (riesgo de
+        sobrecalentamiento/quemaduras).

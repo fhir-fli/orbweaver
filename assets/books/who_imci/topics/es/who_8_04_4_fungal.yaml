@@ -1,0 +1,76 @@
+# translated-from-sha256: e2150e64dc38e6f75c21e0aeaf93a8b221daa61fa1d3b8716eb3e8d155ea6fc0
+topic:
+  id: "who-imci-8-4-4-fungal"
+  title: "Infecciones fúngicas"
+  list_subtitle: "8.4.4 · candidiasis · meningitis criptocócica"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "candidiasis", "muguet", "meningitis criptocócica", "flucitosina", "pediátrico"]
+  aliases:
+  - "Candidiasis esofágica"
+  - "Meningitis criptocócica"
+  category: "medical"
+  page_number: 246
+  blocks:
+  - type: "prose"
+    title: "Candidiasis oral y esofágica"
+    highlight: true
+    markdown: |
+      **Candidiasis oral (muguet):** suspensión de nistatina (100 000 U/ml) **1–2 ml en la
+      boca 4 veces al día durante 7 días**; si no la hay, **violeta de genciana al 1%** o **gel de
+      miconazol al 2%**. En la candidiasis oral **moderada a grave o refractaria**, use
+      **fluconazol 3–6 mg/kg una vez al día**.
+
+      Sospeche una **candidiasis esofágica** ante dificultad/dolor al tragar,
+      rechazo a comer, salivación excesiva o llanto durante las tomas — ± muguet
+      visible. Si no hay muguet, dé un tratamiento de prueba con **fluconazol**, y
+      descarte otras causas (CMV, herpes simple, linfoma, rara vez Kaposi).
+  - type: "prose"
+    title: "Candidiasis — dosis de antifúngicos"
+    markdown: |
+      - **Fluconazol 3–6 mg/kg una vez al día por vía oral durante 7 días** (salvo si hay hepatopatía
+        activa).
+      - **Anfotericina B 0.5 mg/kg una vez al día IV durante 10–14 días** en los niños que
+        no responden al tratamiento oral, no toleran la medicación oral, o tienen riesgo
+        de candidiasis diseminada (p. ej., leucopenia).
+  - type: "prose"
+    title: "Meningitis criptocócica — diagnóstico con CrAg"
+    highlight: true
+    markdown: |
+      Sospeche criptococo en todo niño infectado por el VIH con signos de meningitis —
+      a menudo **subaguda**, con cefalea crónica o solo cambios del estado mental.
+      El **antígeno criptocócico (CrAg)** en **suero y LCR** — por **ensayo de flujo
+      lateral** — es **más sensible** que la tinta china y es la prueba recomendada.
+  - type: "prose"
+    title: "Inducción (2 semanas)"
+    callout: true
+    markdown: |
+      - **De elección:** anfotericina B desoxicolato **1 mg/kg/día** (o
+        **anfotericina B liposomal 3–4 mg/kg/día**) **+ flucitosina
+        25 mg/kg cuatro veces al día (100 mg/kg/día)** — el antiguo límite superior de 150 mg/kg/día
+        ya no se usa, la toxicidad medular de la flucitosina es
+        dependiente de la dosis.
+      - Se prefiere la anfotericina **liposomal** si hay **insuficiencia renal** o
+        riesgo de ella.
+      - **Recursos limitados (adultos):** dosis única de **anfotericina B liposomal
+        10 mg/kg + flucitosina + fluconazol 1200 mg/día** (AMBITION) — **aún no
+        validada en niños**.
+      - Si **no hay flucitosina:** anfotericina B ± **fluconazol a dosis
+        altas**.
+  - type: "prose"
+    title: "Consolidación y mantenimiento"
+    markdown: |
+      - **Consolidación (≥ 8 semanas):** **fluconazol 12 mg/kg/día (máx. 800 mg)**.
+      - **Mantenimiento (profilaxis secundaria):** **fluconazol 6 mg/kg/día
+        (máx. 200 mg)** durante un **mínimo de 1 año**. Puede suspenderse en un niño **≥ 6 años**
+        con **CD4 ≥ 100/mm³** y **carga viral indetectable** tras ≥ 3 meses de TAR.
+  - type: "prose"
+    title: "Retrase el TAR durante la inducción"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **NO inicie el TAR durante las 2 semanas de inducción.** Retrase el TAR hasta el
+      **final de la inducción** — iniciarlo antes aumenta el riesgo de un **SIRI
+      mortal**.

@@ -1,0 +1,64 @@
+# translated-from-sha256: 2dc4af98a955163740624859dd940c2da1451d4ae73c72e74436d2e9f7c8ee8e
+topic:
+  id: "who-imci-6-10-dengue"
+  title: "Dengue"
+  list_subtitle: "6.10 · Aedes · NS1/IgM · sin aspirina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["dengue", "arbovirus", "aedes", "antígeno NS1", "fuga plasmática", "vacuna", "pediátrico"]
+  aliases:
+  - "Fiebre del dengue"
+  category: "medical"
+  page_number: 188
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Causado por un **arbovirus transmitido por mosquitos Aedes**. Muy
+      estacional en Asia y Sudamérica, y cada vez más en África. La
+      enfermedad empieza con **fiebre aguda, dolor retroorbitario y temperaturas
+      altas continuas durante 2–7 días**. La mayoría de los niños se recuperan; una **pequeña
+      proporción desarrolla enfermedad grave**. En la recuperación suele observarse un **exantema
+      macular o confluente que se blanquea**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Sospeche dengue en una zona de riesgo si la fiebre ha durado **> 2 días**.
+      Pueden aparecer cefalea, dolor detrás de los ojos, dolor articular y muscular, dolor abdominal,
+      vómitos y/o exantema, pero **no siempre están presentes** — puede
+      ser difícil de distinguir de otras infecciones infantiles frecuentes.
+
+      **Pruebas de confirmación** (donde las haya):
+      - **Prueba rápida de antígeno NS1** — más sensible en los **primeros 5 días** de
+        la enfermedad.
+      - **IgM contra el dengue** — detectable desde aproximadamente el **día 4**.
+      - Combinar **NS1 + IgM** en una sola muestra identifica **≥ 90%** de
+        los casos. La **RT-PCR** es la prueba de referencia para el diagnóstico agudo.
+  - type: "prose"
+    title: "Tratamiento — dengue no grave"
+    markdown: |
+      La mayoría de los niños pueden manejarse **en casa** si la familia tiene buen acceso a la
+      atención.
+      - **Aconseje volver de inmediato** si hay cualquiera de: dolor abdominal intenso,
+        vómitos persistentes, extremidades frías y sudorosas, letargia o inquietud,
+        sangrado (p. ej., heces negras o vómitos en posos de café).
+      - Fomente los **líquidos orales** (agua limpia o SRO) para reponer las pérdidas.
+      - El **paracetamol** es el antipirético recomendado. **La aspirina está totalmente
+        contraindicada** (inhibición plaquetaria irreversible → sangrado).
+        **Evite el ibuprofeno y otros AINE** según la OMS, aunque la evidencia
+        reciente sugiere que el ibuprofeno a dosis bajas puede ser seguro en el dengue no grave.
+      - **Haga seguimiento diario** hasta que la temperatura sea normal; mida el **EVF
+        a diario** si es posible; vigile los signos de enfermedad grave.
+      - **Ingrese** a todo niño con signos de enfermedad grave (sangrado mucoso o
+        grave, choque, alteración del estado mental, convulsiones o ictericia) o un
+        aumento rápido y marcado del EVF
+        ([§6.10.1](topic:who-imci-6-10-1-severe-dengue)).
+  - type: "prose"
+    title: "Prevención — control del vector y vacunas"
+    markdown: |
+      El pilar es el **control del vector Aedes** (eliminar el agua estancada, usar
+      mosquiteros/repelentes). Hay ya dos vacunas disponibles en los países endémicos:
+      **TAK-003 (Qdenga)** — aprobada en varios países **sin** requisito de
+      serología previa — y **CYD-TDV (Dengvaxia)** — solo para personas
+      **seropositivas** de **6–16 años**. Siga la política nacional
+      de vacunación.

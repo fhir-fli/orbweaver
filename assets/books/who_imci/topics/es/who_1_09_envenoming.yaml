@@ -1,0 +1,27 @@
+# translated-from-sha256: 8649149da4196984a5206174ed3ec108efa084dd31fbed4be36b8f1056ceb4c1
+topic:
+  id: "who-imci-1-9-envenoming"
+  title: "Envenenamiento"
+  list_subtitle: "1.9 · mordeduras y picaduras de serpiente, escorpión y otros"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · pending OpenEvidence review"
+  tags: ["envenenamiento", "mordedura de serpiente", "escorpión", "antiveneno", "aiepi", "pediátrico"]
+  aliases:
+  - "Envenenamiento"
+  - "Antiveneno"
+  category: "medical"
+  page_number: 34
+  blocks:
+  - type: "prose"
+    title: "Causas frecuentes de envenenamiento"
+    highlight: true
+    markdown: |
+      Las mordeduras y picaduras de animales venenosos son frecuentes en algunas regiones.
+      El manejo es complejo — conozca los **animales locales frecuentes**, reconozca
+      **precozmente el envenenamiento clínicamente relevante**, y use tanto el tratamiento
+      **sintomático como el específico** (antiveneno).
+  - type: "prose"
+    title: "Consulte"
+    markdown: |
+      - [Mordedura de serpiente](topic:who-imci-1-9-1-snake-bite)
+      - [Picadura de escorpión](topic:who-imci-1-9-2-scorpion)
+      - [Otras fuentes de envenenamiento](topic:who-imci-1-9-3-other)

@@ -1,0 +1,56 @@
+# translated-from-sha256: b350592463104a7ef4b8c0778a45060a4cb6cd6ec342509c8753e0543f89e53a
+topic:
+  id: "who-imci-4-4-cough-cold"
+  title: "Tos o resfriado"
+  list_subtitle: "4.4 · viral autolimitado · sin antibióticos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["resfriado común", "tos", "viral", "cuidados de soporte", "miel", "respiratorio", "pediátrico"]
+  aliases:
+  - "Resfriado común"
+  category: "medical"
+  page_number: 90
+  blocks:
+  - type: "prose"
+    title: "Autolimitado — solo soporte"
+    highlight: true
+    markdown: |
+      Infecciones **virales autolimitadas** y frecuentes que solo necesitan cuidados
+      de soporte. **No deben darse antibióticos.** Puede haber sibilancias o estridor,
+      sobre todo en los lactantes. La mayoría de los episodios terminan en **14 días** — una tos
+      que dura **≥ 14 días** puede ser TB, asma, tos ferina o VIH sintomático
+      ([tos crónica §4.7](topic:who-imci-4-7-chronic-cough)).
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Características frecuentes:
+      - **tos**
+      - **secreción nasal**
+      - **respiración bucal**
+      - **fiebre**
+
+      **Ausentes:** signos generales de peligro; signos de neumonía grave o de
+      neumonía; estridor con el niño tranquilo.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - Atención **ambulatoria**.
+      - **Alivie la garganta** y la tos con un **remedio seguro** (p. ej., una
+        bebida tibia y dulce). En un niño de **≥ 1 año**, la **miel** (2.5–5 ml) es un
+        remedio calmante seguro que alivia algo la tos nocturna. **Nunca
+        dé miel a menores de 1 año** — riesgo de **botulismo del lactante**.
+      - **Fiebre alta (≥ 39 °C)** que causa malestar → **paracetamol**.
+      - **Limpie la nariz** antes de las tomas con un paño empapado en agua y
+        retorcido en forma de mecha puntiaguda.
+      - Líquidos normales más **leche materna / líquidos adicionales**; los sorbos pequeños y
+        frecuentes se toleran mejor con fiebre.
+      - **NO dé:** antibióticos (no son eficaces, no previenen la
+        neumonía); remedios con **atropina, codeína/derivados de la codeína o
+        alcohol**; **mucolíticos**; **gotas nasales medicamentosas**.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Aconseje a la madre que:
+      - **alimente al niño**
+      - vigile la **respiración rápida o dificultosa** y vuelva si aparece
+        cualquiera de ellas
+      - vuelva si el niño **empeora** o no puede beber ni mamar

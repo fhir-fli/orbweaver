@@ -1,0 +1,49 @@
+# translated-from-sha256: 185bd7d109c8693474ec2d3d632fb088be9ad97e3733030b12cde54eeead2651
+topic:
+  id: "who-imci-6-3-2-meningococcal-epidemics"
+  title: "Epidemias meningocócicas"
+  list_subtitle: "6.3.2 · ceftriaxona · cloranfenicol oleoso"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["meningocócica", "epidemia", "ceftriaxona", "cloranfenicol oleoso", "MenAfriVac", "vacuna", "quimioprofilaxis", "pediátrico"]
+  aliases:
+  - "Meningitis meningocócica"
+  category: "medical"
+  page_number: 170
+  blocks:
+  - type: "prose"
+    title: "Durante una epidemia confirmada"
+    highlight: true
+    markdown: |
+      Durante una **epidemia meningocócica confirmada**, **no** es necesario hacer
+      una punción lumbar a todo niño con **signos petequiales o purpúricos**
+      (característicos de la infección meningocócica) — trate de forma presuntiva.
+  - type: "prose"
+    title: "Tratamiento según la edad"
+    markdown: |
+      - **0–23 meses:** adapte el tratamiento a la edad y esfuércese por **descartar
+        otras causas** de meningitis.
+      - **≥ 2–5 años:** **Neisseria meningitidis** es el patógeno más
+        probable — está justificado el tratamiento presuntivo.
+
+      **Se prefiere la ceftriaxona donde esté disponible:**
+      - **Ceftriaxona 100 mg/kg/día IM o IV una vez al día** — durante **5 días**
+        (niños de 2 meses–5 años) o **≥ 7 días** (0–2 meses); **o**
+      - **Cloranfenicol oleoso 100 mg/kg IM** en dosis única (máx. **3 g**) —
+        una alternativa cuando no hay ceftriaxona o la cadena de frío / el acceso IV
+        es limitado.
+        Si no mejora a las 24 h, dé una segunda dosis (100 mg/kg) o cambie
+        a ceftriaxona. La suspensión es espesa y cuesta empujarla por la
+        aguja — si es así, divida la dosis en dos inyecciones, una en cada
+        nalga.
+  - type: "prose"
+    title: "Salud pública"
+    markdown: |
+      En las epidemias, informe a las familias de la posibilidad de **casos secundarios**
+      para que busquen tratamiento con prontitud. La **quimioprofilaxis** debe darse solo
+      a quienes estén en **contacto estrecho** con un caso.
+
+      **Vacunación:** **MenAfriVac** (conjugada del serogrupo A) ha reducido de forma espectacular
+      la meningitis por serogrupo A en todo el cinturón africano de la meningitis. Una nueva
+      **vacuna conjugada pentavalente (ACWXY)** está ya precalificada por la OMS y
+      cubre los demás serogrupos epidémicos (C, W, X, Y). Siga las guías nacionales
+      de vacunación.

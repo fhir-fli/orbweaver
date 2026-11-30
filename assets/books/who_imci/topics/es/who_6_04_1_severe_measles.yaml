@@ -1,0 +1,82 @@
+# translated-from-sha256: 17b5c1101071f179c0f04531a47540288b967a18bd7257133770074f36901823
+topic:
+  id: "who-imci-6-4-1-severe-measles"
+  title: "Sarampión grave complicado"
+  list_subtitle: "6.4.1 · ingreso · vitamina A · complicaciones"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["sarampión grave", "vitamina A", "neumonía", "opacidad corneal", "úlceras bucales", "ribavirina", "pediátrico"]
+  aliases:
+  - "Sarampión grave"
+  category: "medical"
+  page_number: 175
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      En un niño con sarampión, **cualquiera** de estos signos indica **sarampión grave
+      complicado**: **no puede beber ni mamar**, **vomita
+      todo**, o **convulsiones**. A la exploración, busque complicaciones:
+      letargia/inconsciencia; **opacidad corneal**; úlceras bucales profundas o
+      extensas; **neumonía**; deshidratación por diarrea; **estridor (crup
+      sarampionoso)**; desnutrición grave. **Estos niños necesitan tratamiento hospitalario.**
+  - type: "prose"
+    title: "Tratamiento con vitamina A"
+    callout: true
+    markdown: |
+      Dé **vitamina A oral a todos los niños con sarampión** salvo que ya hayan
+      recibido un tratamiento adecuado en esta enfermedad. Désela **en el momento del diagnóstico** y **al
+      día siguiente**; si hay algún signo ocular de déficit de vitamina A, dé una
+      **tercera dosis 2–4 semanas después** en el seguimiento. Dosis según la edad:
+      - **< 6 meses:** **50 000 UI**
+      - **6–11 meses:** **100 000 UI**
+      - **1–5 años:** **200 000 UI**
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      - **Fiebre:** paracetamol si la temperatura es ≥ 39 °C y causa malestar.
+      - **Nutrición:** valore el estado — pese y registre en la curva (rehidrate antes
+        de pesar); continúe la lactancia materna; fomente comidas pequeñas y frecuentes;
+        busque y trate las úlceras bucales.
+      - **Antiviral:** **no hay antiviral de rutina** para el sarampión — el tratamiento es
+        de soporte. La **ribavirina** se ha usado **caso por caso** en niños
+        **gravemente inmunodeprimidos** con sarampión potencialmente mortal,
+        pero la evidencia es limitada y **no es una recomendación general**.
+  - type: "prose"
+    title: "Complicaciones"
+    markdown: |
+      - **Neumonía:** dé antibióticos a todos los que tengan signos de neumonía — más
+        del **50%** de las neumonías sarampionosas tienen sobreinfección bacteriana
+        ([§4.2](topic:who-imci-4-2-pneumonia)).
+      - **Otitis media** ([§6.7.2](topic:who-imci-6-7-2-acute-otitis)).
+      - **Diarrea:** trate la deshidratación y la diarrea con sangre o persistente
+        ([Capítulo 5](topic:who-imci-5-1-diarrhoea)).
+      - **Crup sarampionoso** ([§4.6.1](topic:who-imci-4-6-1-croup)): cuidados
+        de soporte — **NO dé corticoides**.
+      - **Problemas oculares:** conjuntivitis/lesión corneal por la infección, el déficit de vitamina
+        A o remedios nocivos — dé **vitamina A** (arriba) y trate
+        cualquier infección. Secreción acuosa clara → sin tratamiento. **Pus** → limpie
+        con agua limpia y algodón, aplique **pomada oftálmica de tetraciclina 3 veces
+        al día durante 7 días**; **nunca use pomada con corticoides**; use un parche ocular
+        protector; remita al oftalmólogo si no mejora.
+      - **Úlceras bucales:** limpie con **agua con sal** limpia (una pizca de sal en
+        una taza) al menos 4 veces al día; aplique **violeta de genciana al 0.25%**; si son graves/
+        malolientes dé **bencilpenicilina IM/IV (50 000 U/kg cada 6 h)** y
+        **metronidazol oral (7.5 mg/kg 3 veces al día) durante 5 días**; alimentación por SNG si
+        la ingesta está reducida.
+      - **Neurológicas (encefalitis):** convulsiones, somnolencia excesiva o
+        coma — evalúe también la deshidratación, y trate ([Cuadro 9](topic:who-imci-chart9-diazepam)).
+      - **Desnutrición aguda grave** (Capítulo 7).
+  - type: "prose"
+    title: "Vigilancia, seguimiento y salud pública"
+    markdown: |
+      - **Vigile:** temperatura dos veces al día; busque a diario las complicaciones
+        anteriores.
+      - **Seguimiento:** la recuperación suele retrasarse semanas (sobre todo en los
+        desnutridos); dé la **tercera dosis de vitamina A antes del alta** si
+        no se ha dado ya.
+      - **Salud pública:** aísle a los niños ingresados durante **≥ 4 días tras el inicio del
+        exantema** (más tiempo en los desnutridos/inmunodeprimidos). Vacune a los demás
+        niños > 6 meses de la sala (incluidos los VIH positivos); un lactante
+        vacunado a los 6–9 meses **debe** recibir de nuevo la dosis sistemática después
+        de los 9 meses. Compruebe y vacune al personal según sea necesario.

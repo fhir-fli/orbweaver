@@ -1,0 +1,54 @@
+# translated-from-sha256: 5fcbfa174de15c71fef63150255291e96a4dea29e4a31b455a8ace30b0b6ccd5
+topic:
+  id: "who-imci-9-2-4-myelomeningocoele"
+  title: "Mielomeningocele"
+  list_subtitle: "9.2.4 · reparación prenatal · apósito estéril · ácido fólico"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "mielomeningocele", "espina bífida", "ácido fólico", "recién nacido", "pediátrico"]
+  aliases:
+  - "Mielomeningocele"
+  - "Espina bífida"
+  category: "medical"
+  page_number: 267
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Un **pequeño saco que protruye a través de un defecto óseo** del cráneo o de las vértebras
+      — la localización más frecuente es la **región lumbar**. Puede asociarse a
+      **problemas neurológicos** (déficits intestinales, vesicales y motores de los miembros inferiores),
+      **hidrocefalia**, y una **malformación de Chiari II** (presente en casi todos
+      los casos).
+  - type: "prose"
+    title: "Reparación prenatal — remita para consejería"
+    callout: true
+    markdown: |
+      Cuando la espina bífida se diagnostica **intraútero**, remita para **consejería
+      prenatal**. La **reparación fetal a las 19–26 semanas** (ensayo MOMS) aproximadamente
+      **reduce a la mitad la necesidad de una derivación VP** (~40% frente a 82%), **revierte la herniación
+      del rombencéfalo** en la mayoría, y **duplica la marcha independiente** frente a la reparación
+      posnatal — en centros especializados en cirugía fetal (los abordajes fetoscópicos
+      reducen la morbilidad materna).
+  - type: "prose"
+    title: "Tratamiento posnatal"
+    callout: true
+    markdown: |
+      - Aplique un **apósito estéril**.
+      - **Ciérrelo en las 48 h siguientes al nacimiento** (práctica estándar); dé antibióticos si
+        la cirugía va a retrasarse más de 48 h.
+      - Si está **roto / como profilaxis**: **ampicilina** (50 mg/kg IM/IV
+        cada 6 h) + **gentamicina** (5–7.5 mg/kg una vez al día) — esta combinación tiene
+        buen respaldo (infección 6% frente a 45%); la **bencilpenicilina** (100–150 mg/kg
+        al día en dos dosis divididas) es una alternativa — durante **5 días**.
+      - **Valoración** por un cirujano con experiencia en cirugía pediátrica.
+  - type: "prose"
+    title: "Atención a largo plazo y prevención"
+    markdown: |
+      - **Valoración urológica** — la **vejiga neurógena** es frecuente; a menudo se necesita
+        **sondaje vesical intermitente limpio (SIL)**. La profilaxis antibiótica sistemática
+        **no** es necesaria en la mayoría de los recién nacidos (resérvela para la hidronefrosis de
+        alto grado o los que hacen SIL).
+      - **Prevención:** **ácido fólico periconcepcional** materno (**400–800 µg/
+        día**, o **4 mg/día** en las mujeres de alto riesgo) reduce mucho los defectos
+        del tubo neural.

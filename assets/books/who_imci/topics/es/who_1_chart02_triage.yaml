@@ -1,0 +1,124 @@
+# translated-from-sha256: c9386f67da917858afc388881dce973ea1bcf1939faec61808023c679f39a08e
+topic:
+  id: "who-imci-chart2-triage"
+  title: "Triaje de todos los niños enfermos"
+  list_subtitle: "Cuadro 2 de AIEPI · tabla de gravedad"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013; fluid rate → Chart 7 (FEAST)"
+  tags: ["triaje", "aiepi", "pediátrico", "urgencia", "etat"]
+  category: "medical"
+  pages:
+  - page_number: 5
+    blocks:
+    - type: "prose"
+      title: "Signos de urgencia"
+      highlight: true
+      markdown: |
+        Si algún signo es positivo: **pida ayuda**, evalúe y reanime,
+        administre el o los tratamientos, extraiga sangre para el laboratorio de urgencia (glucosa, frotis
+        de paludismo, Hb).
+    - type: "prose"
+      title: "Columna cervical"
+      callout: true
+      markdown: |
+        - **No** mueva el cuello si es posible una lesión
+          de la columna cervical
+        - Pero **sí abra la vía aérea**
+    - type: "table"
+      title: "Evalúe y trate"
+      columns: ["Evalúe", "Trate"]
+      rows:
+      - severity: "emergency"
+        cells:
+        - |
+          **Vía aérea y respiración** (cualquier signo positivo)
+          - Respiración obstruida o ausente
+          - Cianosis central
+          - Dificultad respiratoria grave
+        - |
+          **Si aspiró un cuerpo extraño:**
+          - Maneje la vía aérea en el niño que se atraganta (Cuadro 3)
+
+          **Si no aspiró un cuerpo extraño:**
+          - Maneje la vía aérea (Cuadro 4)
+          - Dé oxígeno (Cuadro 5)
+          - Asegúrese de que el niño esté abrigado
+      - severity: "emergency"
+        cells:
+        - |
+          **Circulación** (signos positivos)
+          Piel fría con:
+          - Llenado capilar de más de 3 s, **y**
+          - Pulso débil y rápido
+
+          **Busque desnutrición grave.**
+        - |
+          - Detenga cualquier sangrado
+          - Dé oxígeno (Cuadro 5)
+          - Asegúrese de que el niño esté abrigado
+
+          **Si no hay desnutrición grave:**
+          - Coloque una vía IV e inicie los líquidos — velocidad según el **Cuadro 7** (depende del estado hemodinámico, tras FEAST)
+          - Si no se puede colocar una vía IV periférica, coloque una vía intraósea o en la yugular externa (vea las pp. 340, 342)
+
+          **Si hay desnutrición grave:**
+          - Si está letárgico o inconsciente: dé glucosa IV (Cuadro 10); coloque una vía IV y dé líquidos (Cuadro 8)
+          - Si no está letárgico ni inconsciente: dé glucosa por boca o por sonda nasogástrica; pase de inmediato a la evaluación y el tratamiento completos
+  - page_number: 6
+    blocks:
+    - type: "table"
+      title: "Evalúe y trate (continuación)"
+      columns: ["Evalúe", "Trate"]
+      rows:
+      - severity: "emergency"
+        cells:
+        - |
+          **Coma / convulsiones** (si hay coma o convulsión)
+          - Coma
+          - Convulsionando (ahora)
+        - |
+          - Maneje la vía aérea (Cuadro 4)
+          - Si convulsiona, dé diazepam por vía rectal (Cuadro 9)
+          - Coloque en posición al niño inconsciente; si se sospecha traumatismo de cabeza/cuello, estabilice primero el cuello (Cuadro 6)
+          - Dé glucosa IV (Cuadro 10)
+      - severity: "emergency"
+        cells:
+        - |
+          **Deshidratación grave** (solo en un niño con diarrea)
+          Diarrea más **dos cualesquiera** de:
+          - Letargia
+          - Ojos hundidos
+          - Pliegue cutáneo que regresa muy lentamente
+          - No puede beber o bebe mal
+
+          **Busque desnutrición grave.**
+        - |
+          - Asegúrese de que el niño esté abrigado.
+
+          **Si no hay desnutrición grave:**
+          - Coloque una vía IV e inicie los líquidos rápidamente según el Cuadro 11 + plan C de tratamiento de la diarrea en el hospital (Cuadro 13, p. 131)
+
+          **Si hay desnutrición grave:**
+          - **No** coloque una vía IV
+          - Pase de inmediato a la evaluación + tratamiento completos (vea §1.4, p. 19)
+    - type: "prose"
+      title: "Signos de prioridad"
+      markdown: |
+        Estos niños necesitan **evaluación y tratamiento rápidos**:
+        - Lactante pequeño (< 2 meses)
+        - Temperatura muy alta
+        - Traumatismo u otra afección quirúrgica urgente
+        - Palidez (intensa)
+        - Intoxicación (antecedente de)
+        - Dolor (intenso)
+        - Dificultad respiratoria
+        - Inquieto, continuamente irritable o letárgico
+        - Referencia (urgente)
+        - Desnutrición: emaciación grave visible
+        - Edema de ambos pies
+        - Quemaduras (mayores)
+
+        Si un niño tiene un traumatismo u otros problemas quirúrgicos, busque ayuda quirúrgica o siga las guías quirúrgicas.
+    - type: "prose"
+      title: "No urgente"
+      markdown: |
+        Continúe con la evaluación y el tratamiento según la prioridad del niño.

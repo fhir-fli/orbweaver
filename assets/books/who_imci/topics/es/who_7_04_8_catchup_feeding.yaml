@@ -1,0 +1,122 @@
+# translated-from-sha256: ae03771519988229abbe4d5c141d3d6e1ffbbe7ce065a030c09b1f3ee157e91b
+topic:
+  id: "who-imci-7-4-8-catchup-feeding"
+  title: "Paso 8 · Alimentación para el crecimiento de recuperación"
+  list_subtitle: "7.4.8 · F-100 / ATLC · evite la insuficiencia cardíaca"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["alimentación de recuperación", "DAG", "F-100", "ATLC", "rehabilitación", "insuficiencia cardíaca", "ganancia de peso", "pediátrico"]
+  aliases:
+  - "F-100"
+  - "ATLC"
+  category: "medical"
+  page_number: 210
+  blocks:
+  - type: "prose"
+    title: "Cuando el niño está preparado (fase de rehabilitación)"
+    highlight: true
+    markdown: |
+      La mayoría de los niños en la fase de recuperación pueden **manejarse de forma ambulatoria**.
+      Signos de que un niño ha llegado a la fase de rehabilitación:
+      - **vuelta del apetito**
+      - **ningún episodio de hipoglucemia** (metabólicamente estable)
+      - **edema reducido o desaparecido**.
+  - type: "prose"
+    title: "Transición F-75 → F-100"
+    markdown: |
+      Haga una **transición gradual** en **2–3 días**:
+      - **Sustituya la F-75 por la misma cantidad de F-100** (100 kcal y 2.9 g de
+        proteínas por 100 ml — vea la receta en el
+        [§7.4.7](topic:who-imci-7-4-7-initial-refeeding)) **durante 2 días**.
+      - El **tercer día**, aumente cada toma sucesiva en **10 ml** hasta que
+        quede algo sin comer — habitualmente con una ingesta de unos **200 ml/kg al
+        día**.
+      - Tras la transición dé **tomas frecuentes, en cantidad ilimitada** y
+        **4–6 g de proteínas/kg al día**, con el objetivo energético revisado de abajo.
+  - type: "prose"
+    title: "Actualización de la OMS de 2023 — objetivo energético revisado"
+    callout: true
+    markdown: |
+      La **guía de la OMS de 2023 rebajó** el objetivo energético de recuperación desde los
+      antiguos **150–220 kcal/kg/día**:
+      - **150–185 kcal/kg/día** mientras el niño **sigue con desnutrición
+        grave**, y luego
+      - **100–130 kcal/kg/día** hasta el **alta** (cuando ya no tiene desnutrición
+        grave).
+
+      El antiguo techo más alto (220) no se apoyaba en un beneficio y puede añadir
+      estrés metabólico. **Se prefiere el ATLC a la F-100** en la rehabilitación —
+      acorta la recuperación (≈ 7 frente a 10 días en una cohorte) y permite pasar antes a la atención
+      ambulatoria. El **cuadro de sobres de abajo está dosificado con los objetivos de 2023**;
+      se ha eliminado la columna retirada de 200 kcal/kg/día.
+  - type: "prose"
+    title: "Si usa alimento terapéutico listo para el consumo (ATLC)"
+    markdown: |
+      - Empiece con **comidas pequeñas pero regulares** y anime al niño a comer
+        a menudo (**al principio 8 comidas/día, después 5–6 comidas/día**).
+      - Si el niño no puede comerse toda la ración de ATLC durante la transición, **complete
+        con F-75** la toma.
+      - Si el niño **no puede tomar al menos la mitad** del ATLC recomendado en 12 h,
+        **suspenda el ATLC y dé F-75**; vuelva a intentar el ATLC en 1–2 días.
+      - Si aún toma el pecho, **ofrézcale leche materna antes de cada toma de ATLC**.
+  - type: "table"
+    title: "ATLC al día (sobres de 92 g, de 500 kcal cada uno)"
+    column_flex: [3, 4, 4]
+    columns: ["Peso (kg)", "150–185 kcal/kg/d (aún con desnutrición grave)", "100–130 kcal/kg/d (hasta el alta)"]
+    rows:
+    - cells: ["**4.0–4.9**", "1.5", "1"]
+    - cells: ["**5.0–6.9**", "2", "1.5"]
+    - cells: ["**7.0–8.4**", "2.5", "1.5–2"]
+    - cells: ["**8.5–9.4**", "3", "2"]
+    - cells: ["**9.5–10.4**", "3", "2"]
+    - cells: ["**10.5–11.9**", "3.5", "2.5"]
+    - cells: ["**≥ 12.0**", "4", "2.5–3"]
+  - type: "prose"
+    markdown: |
+      Los sobres se redondean al medio sobre más cercano desde el punto medio de la banda.
+      **Compruébelo con la tarjeta de raciones del programa terapéutico ambulatorio (OTP) nacional** — los programas redondean
+      de forma distinta.
+  - type: "prose"
+    title: "🛑 Evite causar insuficiencia cardíaca"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Vigile la **insuficiencia cardíaca congestiva precoz**: pulso rápido, respiración
+      rápida, crepitantes pulmonares basales, hígado que aumenta de tamaño, ritmo de galope,
+      presión venosa yugular elevada. **Si suben tanto el pulso como la respiración**
+      (la respiración **5/min** y el pulso **25/min**) y el aumento se
+      **mantiene en dos lecturas consecutivas cada 4 horas**:
+      - **Reduzca la toma a 100 ml/kg al día durante 24 h**, y luego aumente
+        gradualmente: **115 ml/kg/día** durante las 24 h siguientes → **130 ml/kg/día** durante
+        las 48 h siguientes → y después aumente cada toma en **10 ml** como antes.
+  - type: "prose"
+    title: "Evalúe la evolución — cálculo de la ganancia de peso"
+    markdown: |
+      Pese al niño **cada mañana antes de comer** y registre el peso en la curva.
+      Calcule la ganancia de peso **cada 3 días en g/kg al día**:
+      - **Paso 1** — ganancia de peso en gramos (p. ej., 6300 − 6000 = **300 g** en
+        3 días)
+      - **Paso 2** — ganancia diaria media (300 ÷ 3 = **100 g/día**)
+      - **Paso 3** — divida por el peso medio en kg (100 ÷ 6.15 = **16.3 g/kg
+        al día**).
+
+      Interpretación (rehabilitación **hospitalaria**):
+      - **escasa (< 5 g/kg/día)** → el niño necesita una **revaloración completa**
+      - **moderada (5–10 g/kg/día)** → compruebe que se cumplen los objetivos de ingesta y que no
+        se ha pasado por alto una infección
+      - **buena (> 10 g/kg/día)** → continúe.
+
+      La ganancia de peso **ambulatoria** es normalmente **más lenta** (habitualmente
+      **2–4 g/kg/día**) que el objetivo hospitalario — no juzgue la evolución ambulatoria
+      con el umbral de 10 g/kg/día.
+  - type: "prose"
+    title: "Alta del tratamiento nutricional"
+    markdown: |
+      El alta requiere **AMBOS** criterios antropométricos — **WHZ ≥ −2 Y
+      PB ≥ 125 mm** — con **ausencia de edema durante al menos 2 semanas**
+      ([§7.6.2](topic:who-imci-7-6-2-discharge-criteria)). La **guía de la OMS de 2023
+      sustituyó** la regla antigua de dar el alta según el indicador que
+      se usó al ingreso: la evidencia agrupada (21 estudios) muestra que el alta con un solo criterio
+      deja **emaciación residual** y **2–3 veces más recaídas**.

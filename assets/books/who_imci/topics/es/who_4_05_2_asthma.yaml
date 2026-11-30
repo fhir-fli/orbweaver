@@ -1,0 +1,117 @@
+# translated-from-sha256: 40f6426f50f2d9151c0a9ef58558a61d18d19dafbed030287a01b971aa0cdc5d
+topic:
+  id: "who-imci-4-5-2-asthma"
+  title: "Asma"
+  list_subtitle: "4.5.2 · broncodilatador · corticoides · oxígeno"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["asma", "salbutamol", "prednisolona", "adrenalina", "sulfato de magnesio", "aminofilina", "respiratorio", "pediátrico"]
+  aliases:
+  - "Asma"
+  category: "medical"
+  page_number: 96
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una enfermedad **inflamatoria crónica** con **obstrucción reversible de las vías
+      aéreas** — episodios recurrentes de sibilancias, a menudo con tos, que
+      responden a los **broncodilatadores y antiinflamatorios**. Los antibióticos
+      se dan **solo** cuando hay signos de neumonía.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Sibilancias/tos/opresión torácica recurrentes, peores **de noche y de madrugada**.
+      A la exploración: FR rápida/creciente; hiperinsuflación; hipoxia
+      (SpO₂ ≤ 90%); tiraje subcostal; uso de músculos accesorios;
+      espiración prolongada con sibilancias audibles; **entrada de aire reducida o nula**
+      (potencialmente mortal); **ausencia de fiebre**; **buena respuesta a un
+      broncodilatador**. Si hay dudas, dé un broncodilatador de acción rápida y
+      busque la mejoría (pueden hacer falta varias dosis).
+  - type: "prose"
+    title: "Tratamiento — según la gravedad"
+    markdown: |
+      - **Primer episodio de sibilancias, sin dificultad** → casa, cuidados de soporte; no
+        es necesario un broncodilatador.
+      - **Dificultad respiratoria (asma aguda grave) o sibilancias recurrentes** →
+        salbutamol (IDM + cámara espaciadora, o nebulizador, o adrenalina IM).
+        Revalore a los **15 min**: si la dificultad se resolvió y no hay respiración rápida →
+        casa con salbutamol inhalado mediante IDM + cámara espaciadora; si persiste → **ingrese**.
+      - **Potencialmente mortal** (cianosis central, SpO₂ ≤ 90%, tórax silente, no puede
+        beber/hablar, agotado/confuso) → **ingrese**; oxígeno, broncodilatador de acción
+        rápida y una **primera dosis de corticoides**.
+  - type: "prose"
+    title: "Oxígeno"
+    markdown: |
+      Dé oxígeno para mantener la **SpO₂ > 95%** en todo niño con asma que esté
+      cianótico (SpO₂ ≤ 90%) o cuya dificultad respiratoria le impida
+      hablar, comer o mamar.
+  - type: "prose"
+    title: "Broncodilatador de acción rápida — cómo administrarlo"
+    markdown: |
+      - **Salbutamol nebulizado:** **2.5 mg** (**0.5 ml** de la solución de 5 mg/ml)
+        + **2–4 ml** de suero salino estéril; nebulice hasta que casi se acabe.
+        Adminístrelo **con más frecuencia** si la respuesta es mala; en el asma grave /
+        potencialmente mortal dé **nebulizaciones continuas, una tras otra**
+        hasta que mejore, luego **cada 4 h** y más adelante **cada 6–8 h**. Fuente de flujo
+        ≥ 6–9 L/min (oxígeno en los casos graves).
+      - **Salbutamol con IDM + cámara espaciadora:** **2 inhalaciones (200 µg)** en la cámara,
+        el niño respira 3–5 veces; repita hasta **6 inhalaciones (< 5 años)** o **12 inhalaciones
+        (> 5 años)**, revalore y repita según sea necesario. Se puede fabricar una cámara con un
+        vaso de plástico o una botella de 1 litro; una **mascarilla facial** en la cámara ayuda a
+        los lactantes.
+      - **Adrenalina IM** (si no hay ninguna de las anteriores): **0.01 ml/kg de 1:1000**
+        (= 0.01 mg/kg, máx. **0.3 ml**), medida con una jeringa de 1 ml, inyectada
+        **IM en la cara anterolateral del muslo** (más rápida y fiable que la
+        subcutánea); repítala **una vez** a los 15 min si no hay mejoría.
+  - type: "prose"
+    title: "Corticoides"
+    markdown: |
+      En una crisis **grave o potencialmente mortal**, dé **prednisolona oral
+      1–2 mg/kg/día** — máx. **20 mg/día en menores de 2 años**, **30 mg/día a los 2–5 años**,
+      40–60 mg en un niño mayor — durante **3–5 días**. Repita
+      la dosis si el niño vomita; considere corticoides IV si no retiene la vía oral.
+      No es necesario reducir gradualmente los ciclos cortos (7–14 días). **La hidrocortisona
+      IV (4 mg/kg cada 4 h) no aporta beneficio** y es solo para
+      niños que no pueden retener la medicación oral.
+  - type: "prose"
+    title: "Sulfato de magnesio"
+    markdown: |
+      El sulfato de magnesio IV puede aportar beneficio en el asma grave ya tratada
+      con broncodilatadores y corticoides — tiene un **mejor perfil de
+      seguridad que la aminofilina**. Dé **sulfato de magnesio al 50% en bolo de
+      0.1 ml/kg (50 mg/kg) IV en 20 min**.
+  - type: "prose"
+    title: "Aminofilina — último recurso"
+    callout: true
+    markdown: |
+      **No se recomienda** en el asma leve a moderada. Resérvela para un niño que
+      **no** mejora tras varias dosis de un broncodilatador de acción rápida
+      más prednisolona oral. Ingrese idealmente en cuidados intermedios/UCI con monitorización
+      continua. **Carga de 5–6 mg/kg** (máx. 300 mg) IV en **≥ 20 min**
+      (preferiblemente 1 h), luego **5 mg/kg cada 6 h**. **Omita la dosis de carga** si
+      se dio aminofilina/cafeína en las 24 h previas. **Suspéndala
+      de inmediato** si el niño vomita, tiene un **pulso > 180/min**, cefalea
+      o una convulsión — es peligrosa en sobredosis o si se administra demasiado rápido.
+  - type: "prose"
+    title: "Salbutamol oral y antibióticos"
+    markdown: |
+      - El **salbutamol oral** (jarabe/comprimidos) **no** se recomienda para las sibilancias graves
+        o persistentes — use solo salbutamol inhalado; el oral es para un niño
+        lo bastante bien como para irse a casa. Dosis: **1 mes–2 años: 100 µg/kg** (máx. 2 mg) hasta
+        4 veces al día; **2–6 años: 1–2 mg** hasta 4 veces al día.
+      - Los **antibióticos** **no** se dan de rutina en el asma ni en un
+        niño con sibilancias y respiración rápida pero sin fiebre — solo si hay fiebre
+        persistente y otros signos de neumonía
+        ([§4.2](topic:who-imci-4-2-pneumonia)).
+  - type: "prose"
+    title: "Seguimiento y atención a largo plazo"
+    markdown: |
+      Vigilancia: enfermería cada 3–6 h a medida que el niño mejora, médico una vez al día;
+      vigile la insuficiencia respiratoria. Si empeora de repente, radiografía de tórax para
+      descartar un neumotórax (la hiperinsuflación puede simularlo — tenga cuidado).
+      El asma es crónica y recurrente: al alta prescriba **salbutamol
+      inhalado mediante IDM + cámara espaciadora** y enseñe a usarlo. Haga un **plan a largo plazo**
+      según la frecuencia/gravedad de los síntomas (broncodilatador intermitente o
+      regular, corticoides inhalados, o ciclos intermitentes de corticoides orales),
+      siguiendo las guías nacionales o especializadas actualizadas.

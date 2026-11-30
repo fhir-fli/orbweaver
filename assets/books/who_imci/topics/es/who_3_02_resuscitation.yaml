@@ -1,0 +1,203 @@
+# translated-from-sha256: ca0169812c2601d05be837fc0a02df79328a38e5b6aced37b8c1352a37c95049
+topic:
+  id: "who-imci-3-2-resuscitation"
+  title: "Reanimación neonatal"
+  list_subtitle: "3.2 · Cuadro 12 · secar, estimular, ventilar, guiado por la FC"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2025 AHA/AAP Part 5)"
+  tags: ["reanimación neonatal", "cuadro 12", "vpp", "bolsa y mascarilla", "compresiones torácicas", "asfixia", "pediátrico"]
+  aliases:
+  - "Cuadro 12"
+  - "Reanimación del recién nacido"
+  category: "medical"
+  page_number: 47
+  blocks:
+  - type: "prose"
+    title: "Cuándo puede necesitarse la reanimación"
+    highlight: true
+    markdown: |
+      Algunos lactantes necesitan reanimación — los hijos de madres con **enfermedad
+      crónica**, una **muerte fetal/neonatal previa**, **preeclampsia**, un
+      **embarazo múltiple**, parto **prematuro**, **presentación anómala**, un
+      **prolapso de cordón**, **rotura de membranas**, **trabajo de parto prolongado** o
+      **líquido amniótico teñido de meconio**. A menudo **no se puede prever** — esté
+      preparado en **cada** parto y siga el **Cuadro 12**.
+  - type: "flowchart"
+    variant: "cycle"
+    nodes:
+    - title: "Seque al lactante de inmediato con un paño limpio. Manténgalo caliente con contacto piel con piel y cubierto."
+    - shape: "decision"
+      title: "¿Respira o llora, con buen tono muscular o movimientos vigorosos?"
+      down_label: "No"
+      branches:
+      - label: "Sí"
+        side: "right"
+        box:
+          title: "Cuidados de rutina"
+          severity: "non_urgent"
+          bullets:
+          - "Vea la sección 3.1"
+    - shape: "decision"
+      title: "A · Tras la estimulación, ¿respira el lactante?"
+      down_label: "No respira, o boquea"
+      bullets:
+      - "Estimule frotando la espalda 2 a 3 veces"
+      - "Aspire solo si había líquido teñido de meconio, o la boca o la nariz están llenas de secreciones"
+      branches:
+      - label: "Respira"
+        side: "right"
+        box:
+          title: "Cuidados de rutina, y observe de cerca la respiración"
+          severity: "non_urgent"
+    - shape: "decision"
+      title: "B · Tras 30–60 s de ventilación, ¿respira bien el lactante?"
+      down_label: "Tras 30–60 s"
+      bullets:
+      - "PIDA AYUDA"
+      - "Traslade a la zona de reanimación neonatal"
+      - "Coloque la cabeza y el cuello ligeramente extendidos"
+      - "Inicie la ventilación con presión positiva con mascarilla y bolsa autoinflable en el plazo de 1 min tras el nacimiento"
+      - "Asegúrese de que el tórax se mueve adecuadamente"
+      branches:
+      - label: "Respira bien"
+        side: "right"
+        box:
+          title: "Observe de cerca si sigue respirando bien"
+          severity: "non_urgent"
+    - id: "hr_check"
+      shape: "decision"
+      title: "C · Compruebe la frecuencia cardíaca (FC) con un estetoscopio"
+      down_label: "FC ≥ 60/min"
+      branches:
+      - label: "FC < 60/min"
+        side: "left"
+        box:
+          title: "Compresiones torácicas hasta FC ≥ 100/min"
+          severity: "emergency"
+          bullets:
+          - "Vea la figura de la p.48"
+          - "Dé una concentración de oxígeno más alta"
+          - "Si la FC sigue < 60/min, considere otro soporte ventilatorio, adrenalina IV o la referencia donde sea posible"
+          - "Si no hay FC durante > 10 min, o sigue < 60/min durante 20 min, suspenda (sección 3.2.2, p.50)"
+        loop_to: "hr_check"
+        loop_label: "si FC > 100/min"
+    - shape: "decision"
+      title: "¿La frecuencia cardíaca es de 60–100/min, o superior a 100/min?"
+      branches:
+      - label: "FC 60–100/min"
+        side: "left"
+        box:
+          title: "Tome medidas correctoras de la ventilación"
+          severity: "priority"
+          bullets:
+          - "Siga ventilando a 40 respiraciones por min"
+          - "Considere una concentración de oxígeno más alta"
+          - "Aspire, si es necesario"
+          - "Revalore cada 1–2 min"
+      - label: "FC > 100/min"
+        side: "right"
+        box:
+          title: "Siga ventilando a 40 respiraciones por min"
+          severity: "priority"
+          bullets:
+          - "Cada 1–2 min pare para ver si respira espontáneamente"
+          - "Deje de ventilar cuando la frecuencia respiratoria sea > 30 respiraciones por min"
+          - "Dé los cuidados posreanimación (sección 3.2.1, p.50)"
+  - type: "prose"
+    title: "Con qué gas ventilar"
+    callout: true
+    markdown: |
+      La ventilación con presión positiva debe iniciarse con **aire** en los lactantes
+      de **gestación > 32 semanas**. En los **muy prematuros** es preferible
+      iniciar con **oxígeno al 30%** si es posible.
+  - type: "prose"
+    title: "Cuadro 12 — primeros pasos"
+    markdown: |
+      - **Seque** de inmediato con un paño limpio; mantenga caliente con contacto **piel con piel**
+        y cubra.
+      - **Busque:** respiración o llanto, y buen tono muscular / movimientos
+        vigorosos.
+      - **Si es así → cuidados de rutina** ([§3.3](topic:who-imci-3-3-routine-care))
+        y observe.
+      - **Si no →** estimule **frotando la espalda 2–3 veces**. **Aspire
+        solo** si había **líquido teñido de meconio** o la boca/nariz está
+        llena de secreciones.
+  - type: "prose"
+    title: "No respira o boquea → ventile"
+    markdown: |
+      - **PIDA AYUDA.** Pase a la zona de reanimación.
+      - Coloque la cabeza y el cuello **ligeramente extendidos**.
+      - Inicie la **ventilación con presión positiva** con mascarilla + bolsa
+        autoinflable **en el plazo de 1 min tras el nacimiento**; asegúrese de que el **tórax se mueve**
+        adecuadamente.
+      - Empiece con el **oxígeno eficaz más bajo** y ajuste a la SpO₂
+        objetivo: **21% (aire)** en los lactantes **≥ 35 semanas**; **21–30%** en
+        **32–34⁺⁶ semanas**; **≥ 30%** (hasta 100% si es necesario) en
+        **< 32 semanas**.
+      - A los **30–60 s**, compruebe la **frecuencia cardíaca** con un estetoscopio.
+  - type: "table"
+    title: "Frecuencia cardíaca tras 30–60 s de ventilación"
+    columns: ["Frecuencia cardíaca", "Acción"]
+    column_flex: [2, 5]
+    rows:
+    - cells: ["< 60/min", "Siga ventilando e **inicie las compresiones torácicas**; dé **oxígeno al 100%**; asegure la vía aérea; dé **adrenalina IV/IO**. Si **no hay frecuencia cardíaca tras 20 min** de reanimación de alta calidad → considere **reorientar la atención** (individualice — vea Suspensión)."]
+    - cells: ["60–100/min", "Tome **medidas correctoras** de la ventilación; siga ventilando a **40/min**; considere más O₂; aspire si es necesario; **revalore cada 1–2 min**."]
+    - cells: ["> 100/min", "Siga a **40 respiraciones/min**; cada 1–2 min pare para comprobar si hay **respiración espontánea**; deténgase cuando la **FR > 30/min**; dé los cuidados posreanimación."]
+  - type: "prose"
+    title: "A · Vía aérea"
+    markdown: |
+      - Mantenga la cabeza **ligeramente extendida** para abrir la vía aérea — **no
+        hiperextienda el cuello**.
+      - **No aspire de rutina.** Aspire solo si hay
+        líquido **teñido de meconio** **y** el lactante **no** llora ni
+        se mueve.
+      - Aspire **primero la boca y luego la nariz**, bajo **visión directa** —
+        no profundamente en la garganta (puede causar **apnea o bradicardia**).
+  - type: "prose"
+    title: "B · Respiración"
+    markdown: |
+      - Mascarilla del tamaño **1** para un lactante de peso normal, **0** para los
+        pequeños (**< 2.5 kg**) — debe cubrir **nariz y boca**.
+      - Ventile a **40–60 respiraciones/min**; el **tórax debe moverse** con
+        cada presión.
+      - En un lactante muy pequeño, no mueva demasiado el tórax
+        (riesgo de **neumotórax**).
+  - type: "prose"
+    title: "C · Circulación"
+    markdown: |
+      - Dé **compresiones torácicas** si la FC es **< 60/min tras 30–60 s** de
+        ventilación con un movimiento torácico adecuado.
+      - **90 compresiones con 30 respiraciones/min** — **3 compresiones : 1 respiración
+        cada 2 s**.
+      - Coloque los **pulgares justo por debajo de la línea intermamilar** sobre el esternón;
+        comprima **un tercio** del diámetro anteroposterior del tórax.
+      - **Aumente al 100% de oxígeno** durante las compresiones, y luego redúzcalo cuando
+        se recupere la frecuencia cardíaca.
+      - **Asegure la vía aérea** — se prefiere un **tubo endotraqueal** durante
+        las compresiones (una **mascarilla laríngea** es una alternativa a partir de
+        **≥ 34 semanas**).
+      - Dé **adrenalina (epinefrina)** si la FC sigue **< 60/min**:
+        **IV/IO 0.01–0.03 mg/kg** (endotraqueal **0.05–0.1 mg/kg** solo
+        mientras se obtiene el acceso IV/IO). Si se sospecha pérdida de sangre, dé
+        un **bolo de volumen de 10–20 mL/kg** (suero salino normal o sangre).
+  - type: "prose"
+    title: "Cuidados posreanimación (3.2.1)"
+    anchor: "post-resuscitation"
+    markdown: |
+      Los lactantes que necesitaron reanimación corren riesgo de **deterioro** después de que sus
+      constantes vitales se normalicen. Una vez establecidas la ventilación y la circulación:
+      - **Detenga la ventilación.**
+      - **Devuélvalo a la madre** para el contacto piel con piel lo antes posible.
+      - **Vigile de cerca** las dificultades respiratorias y los signos de asfixia;
+        anticipe la necesidad de más cuidados.
+  - type: "prose"
+    title: "Suspensión de la reanimación (3.2.2)"
+    anchor: "cessation"
+    markdown: |
+      La decisión de suspender es **individualizada**, no basada solo en el tiempo —
+      sopese la **edad gestacional**, la **causa**, los **recursos**
+      disponibles (incluida la hipotermia terapéutica,
+      [§3.5](topic:who-imci-3-5-hie)), y los **deseos de los padres**. En
+      general, considere **reorientar la atención** si **no hay latido cardíaco
+      detectable tras 20 min** de reanimación de alta calidad.
+      **Registre** el evento y explique a los padres que el lactante ha
+      muerto; déjeles **sostener al lactante** si lo desean.

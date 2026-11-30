@@ -1,0 +1,106 @@
+# translated-from-sha256: 96ef95dc1d6fca1c9cd9b86385399ef754e7033e8cde035b0fd18fb1b90e6cd7
+topic:
+  id: "who-imci-5-1-diarrhoea"
+  title: "Niño que consulta por diarrea"
+  list_subtitle: "5.1 · anamnesis · exploración · diferencial (Cuadro 11)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["diarrea", "deshidratación", "SRO", "zinc", "cólera", "disentería", "ondansetrón", "rotavirus", "diagnóstico diferencial", "pediátrico"]
+  aliases:
+  - "Diarrea"
+  - "Diarrea"
+  category: "medical"
+  page_number: 125
+  blocks:
+  - type: "prose"
+    title: "Sobre este capítulo"
+    highlight: true
+    markdown: |
+      Este capítulo abarca la **diarrea aguda** (con deshidratación grave, algún grado de
+      deshidratación o sin deshidratación), la **diarrea persistente** y la **disentería** en niños de
+      **1 semana – 5 años**. Los **tres elementos esenciales** del manejo de toda
+      diarrea son la **rehidratación**, la **suplementación con zinc** y la
+      **alimentación continuada** (más la consejería sobre la prevención).
+
+      En la diarrea hay una pérdida excesiva de agua y electrolitos (sodio,
+      potasio, bicarbonato) en las heces líquidas. La **deshidratación** aparece cuando
+      estas pérdidas no se reponen. El plan de rehidratación se elige según el
+      **grado de deshidratación**. **Todos** los niños con diarrea deben recibir
+      **zinc**.
+
+      Use **SRO de osmolaridad reducida** (osmolaridad total ≈ **245 mOsm/L**;
+      Na⁺ 75, glucosa 75 mmol/L) — el estándar de la OMS/UNICEF desde 2002. Frente a
+      la fórmula antigua reduce el **volumen de las heces, los vómitos y la necesidad de
+      líquidos IV no programados**, y reduce la mortalidad por diarrea en ~69%.
+  - type: "prose"
+    title: "La alimentación importa — rompa el ciclo de la desnutrición"
+    markdown: |
+      Durante la diarrea, la menor ingesta y la menor absorción se combinan con
+      unas mayores necesidades de nutrientes → **pérdida de peso y retraso del crecimiento**.
+      La desnutrición hace la diarrea más grave, más prolongada y más
+      frecuente. Rompa este círculo vicioso dando **alimentos ricos en nutrientes
+      durante el episodio y después**.
+  - type: "prose"
+    title: "Sin antidiarreicos — antibióticos solo para causas específicas"
+    callout: true
+    markdown: |
+      **Los antibióticos NO se usan** salvo en la **diarrea con sangre** (probable
+      shigelosis), la **sospecha de cólera con deshidratación grave** y otras
+      infecciones graves no intestinales (p. ej., neumonía, IVU). Los fármacos
+      antiprotozoarios rara vez están indicados.
+
+      **Los fármacos "antidiarreicos" y los antieméticos NO deben darse** a los niños
+      pequeños con diarrea aguda o persistente o disentería — **no**
+      previenen la deshidratación ni mejoran la nutrición, y algunos tienen efectos adversos **peligrosos,
+      a veces mortales**.
+
+      **La única excepción basada en la evidencia es el ondansetrón** — una sola dosis de **0.15
+      mg/kg (máx. 4 mg), oral o IV** para los vómitos que **impiden la
+      rehidratación oral**. Mejora el éxito de las SRO y reduce el uso de la vía IV y
+      los ingresos. Los antieméticos más antiguos (**metoclopramida, proclorperazina,
+      prometazina**) siguen **contraindicados** en los niños pequeños.
+  - type: "prose"
+    title: "Anamnesis"
+    markdown: |
+      Es esencial una **historia alimentaria** cuidadosa. Pregunte también por:
+      - la **frecuencia** de las deposiciones
+      - el **número de días** de diarrea
+      - **sangre** en las heces
+      - un **brote de cólera** en la zona
+      - tratamiento reciente con **antibióticos** u otros fármacos
+      - crisis de **llanto con palidez** en un lactante (→ invaginación intestinal).
+  - type: "prose"
+    title: "Exploración"
+    markdown: |
+      Busque:
+      - **signos de algún grado de deshidratación o de deshidratación grave:** inquietud o irritabilidad;
+        letargia o disminución de la conciencia; **ojos hundidos**; el pliegue cutáneo regresa
+        **lentamente o muy lentamente**; sediento/bebe con avidez, o bebe mal o
+        no puede beber
+      - **sangre** en las heces
+      - signos de **desnutrición grave**
+      - una **masa abdominal**
+      - **distensión abdominal**.
+
+      **No es necesaria la microscopía ni el cultivo de heces de rutina** en los niños
+      con diarrea **sin sangre**.
+  - type: "prose"
+    title: "Prevención"
+    markdown: |
+      - La **vacuna contra el rotavirus** para **todos los lactantes** (recomendada por la OMS en todo el mundo
+        desde 2009) es la medida de prevención más eficaz frente a la **diarrea grave
+        por rotavirus** — su introducción ha reducido notablemente las hospitalizaciones
+        por rotavirus.
+      - Además: lactancia materna exclusiva hasta los 6 meses, agua y alimentos seguros,
+        lavado de manos, saneamiento, y vitamina A / vacunación contra el sarampión.
+  - type: "table"
+    title: "Cuadro 11 · Diagnóstico diferencial en un niño con diarrea"
+    column_flex: [2, 5]
+    columns: ["Diagnóstico", "A favor"]
+    rows:
+    - cells: ["**Diarrea aguda (acuosa)**", "Más de tres deposiciones blandas al día; **sin sangre** en las heces"]
+    - cells: ["**Cólera**", "Diarrea acuosa profusa con deshidratación grave durante un brote de cólera; coprocultivo positivo para **Vibrio cholerae O1 u O139**"]
+    - cells: ["**Disentería**", "**Sangre mezclada con las heces** (vista o referida)"]
+    - cells: ["**Diarrea persistente**", "Diarrea que dura **≥ 14 días**"]
+    - cells: ["**Diarrea con desnutrición grave**", "Cualquier diarrea con signos de desnutrición aguda grave (§7.4)"]
+    - cells: ["**Diarrea con uso reciente de antibióticos**", "Ciclo reciente de antibióticos orales de amplio espectro"]
+    - cells: ["**Invaginación intestinal**", "Sangre y moco en las heces; masa abdominal; crisis de llanto con palidez en un lactante o niño pequeño"]

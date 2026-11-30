@@ -1,7 +1,7 @@
 // Pictures with English text baked in get a Spanish copy (tool/l10n/images.py
 // writes it to `images/es/<same name>`). The renderer shows that copy in
-// Spanish, the English file everywhere else, and WHO pictures never have a
-// copy: licence 202610340 (WHO-LICENCE.md) says "Translating: No".
+// Spanish, the English file everywhere else. WHO pictures have no copy: all 13
+// are line drawings with no words in them (checked 2026-11-29).
 
 import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 import 'package:flutter_test/flutter_test.dart';
@@ -57,7 +57,7 @@ void main() {
     assets = manifest.listAssets().toSet();
   });
 
-  test('every Spanish picture copies an English one; none is WHO', () {
+  test('every Spanish picture copies an English one; none is WHO (no words to translate)', () {
     final copies = assets.where((a) => a.contains('/images/es/')).toList();
     // 16 ProtocolBook pictures and the WVEMS rule of nines (images.py).
     expect(copies, hasLength(17));

@@ -1,0 +1,25 @@
+# translated-from-sha256: 95ddd7028edd9d26e4460c55fba2bfe5ccb6bf6e3c4972ccd1282558de80ffb7
+topic:
+  id: "who-imci-6-3-meningitis"
+  title: "Meningitis"
+  list_subtitle: "6.3 · el diagnóstico precoz es esencial"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["meningitis", "punción lumbar", "ceftriaxona", "pediátrico"]
+  aliases:
+  - "Meningitis"
+  category: "medical"
+  page_number: 167
+  blocks:
+  - type: "prose"
+    title: "El diagnóstico precoz es esencial"
+    highlight: true
+    markdown: |
+      El diagnóstico precoz es esencial para un tratamiento eficaz. Esta sección abarca
+      niños **> 2 meses**; para la meningitis en **lactantes pequeños < 2 meses**
+      vea el [§3.9](topic:who-imci-3-9-meningitis). Considere la **encefalitis viral**
+      y la **meningitis tuberculosa** en el diagnóstico diferencial de todo niño con
+      signos meníngeos.
+      - **Meningitis bacteriana** ([§6.3.1](topic:who-imci-6-3-1-bacterial-meningitis)) — la urgencia; trátela ante la sospecha.
+      - **Epidemias meningocócicas** ([§6.3.2](topic:who-imci-6-3-2-meningococcal-epidemics)).
+      - **Meningitis tuberculosa** ([§6.3.3](topic:who-imci-6-3-3-tb-meningitis)).
+      - **Meningitis criptocócica** ([§6.3.4](topic:who-imci-6-3-4-cryptococcal-meningitis)).

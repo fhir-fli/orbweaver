@@ -1,0 +1,51 @@
+# translated-from-sha256: aecdeb2a17f8c153436f1c3d4507641d8ab9f7526757026ccf50d6844b1635c7
+topic:
+  id: "who-imci-6-7-2-acute-otitis"
+  title: "Otitis media aguda"
+  list_subtitle: "6.7.2 · amoxicilina a dosis altas · secado con mecha"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["otitis media aguda", "amoxicilina", "observación expectante", "secado del oído con mecha", "pediátrico"]
+  aliases:
+  - "Otitis media aguda"
+  category: "medical"
+  page_number: 183
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Antecedente de **dolor de oído o supuración de pus por el oído durante < 2 semanas**. En la
+      **otoscopia**, el tímpano está **rojo, inflamado, abombado y opaco**, o
+      **perforado con supuración**.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      Trate de forma **ambulatoria**. Dé antibióticos orales:
+      - **De elección: amoxicilina oral a dosis altas 80–90 mg/kg/día en dos
+        dosis divididas** (es decir, 40–45 mg/kg por dosis, dos veces al día) — la dosis alta
+        supera la resistencia neumocócica intermedia. Désela durante **5 días**
+        (niños ≥ 2 años), o **10 días** en los niños **< 2 años** o con
+        síntomas graves o tímpano perforado.
+      - **Solo donde se sepa que los patógenos son sensibles** (la resistencia local al
+        cotrimoxazol es ahora frecuente): **cotrimoxazol (TMP 4 mg/kg + SMX
+        20 mg/kg) dos veces al día durante al menos 5 días**.
+      - **Supuración de pus por el oído** → enseñe a la madre a **secar el oído con
+        una mecha** tres veces al día hasta que no salga más pus. **No** introduzca
+        nada en el oído entre los secados, y mantenga el oído fuera del agua (sin
+        natación).
+      - **Dolor de oído o fiebre alta ≥ 39 °C** que causa malestar → paracetamol.
+  - type: "prose"
+    title: "Observación expectante (niños seleccionados)"
+    callout: true
+    markdown: |
+      Donde sea posible un **seguimiento fiable en 48–72 h**, la **observación
+      expectante** (vigilancia con **antibióticos de rescate** si los síntomas empeoran o
+      no mejoran) es una opción segura en niños **≥ 2 años con OMA leve y
+      unilateral** (otalgia leve, temperatura < 39 °C, sin otorrea). Donde el
+      seguimiento sea incierto, **trate con antibióticos**.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Pida a la madre que vuelva a los **5 días**. Si el dolor de oído o la supuración
+      persisten, trate **5 días más con el mismo antibiótico** y continúe
+      secando con mecha; haga el seguimiento a los 5 días.

@@ -1,0 +1,34 @@
+# translated-from-sha256: f3e679e2f10443d76518dbbab9ecc3e4c944e636c81817595c14673a27d4402b
+topic:
+  id: "who-imci-11-2-monitoring-chart"
+  title: "Hoja de vigilancia"
+  list_subtitle: "11.2 · constantes + SpO2 · balance hídrico · signos · alimentación"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["vigilancia", "hoja", "signos vitales", "balance hídrico", "pediátrico"]
+  aliases:
+  - "Hoja de vigilancia"
+  category: "medical"
+  page_number: 320
+  blocks:
+  - type: "prose"
+    title: "Qué debe incluir una hoja de vigilancia"
+    highlight: true
+    markdown: |
+      - **Datos del paciente.**
+      - **Signos vitales:** frecuencia y amplitud del pulso, frecuencia respiratoria, presencia de
+        **tiraje subcostal**, **saturación de oxígeno (SpO₂ por pulsioximetría)**,
+        **puntuación de coma / nivel de conciencia (AVPU)**, temperatura y **peso
+        corporal**.
+      - **Balance hídrico:** diuresis, vómitos, deposiciones.
+      - **Signos clínicos, complicaciones y resultados positivos de las pruebas** — en
+        cada revisión, registre si siguen presentes y anote cualquier signo o complicación
+        **nuevos**.
+      - **Tratamientos administrados.**
+      - **Alimentación y nutrición:** registre el peso al ingreso y a
+        intervalos apropiados; lleve un **registro diario** de lo que el niño bebe,
+        mama y come, de los alimentos tomados y de cualquier problema de alimentación.
+  - type: "prose"
+    title: "Hojas de referencia"
+    markdown: |
+      Vea el **Anexo 6** del Libro de Bolsillo para referencias a ejemplos de hojas de
+      vigilancia y vías clínicas de cuidados críticos.

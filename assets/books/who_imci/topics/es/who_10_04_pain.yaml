@@ -1,0 +1,73 @@
+# translated-from-sha256: cf76b6ebceb5283b64a73575a6957c9a4137d2d927bba5a6fdde4c1f18440547
+topic:
+  id: "who-imci-10-4-pain"
+  title: "Control del dolor"
+  list_subtitle: "10.4 · escalera de dos peldaños · morfina · sin codeína · LET"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "dolor", "analgesia", "morfina", "pediátrico"]
+  aliases:
+  - "Control del dolor"
+  - "Analgesia"
+  category: "medical"
+  page_number: 306
+  blocks:
+  - type: "prose"
+    title: "Principios de una analgesia eficaz"
+    highlight: true
+    markdown: |
+      El uso correcto de los analgésicos alivia el dolor en la mayoría de los niños. Siga la
+      **escalera analgésica de dos peldaños de la OMS** (la antigua escalera de tres peldaños se retiró en
+      2012 — desapareció el peldaño intermedio de los "opioides débiles"):
+      - Dé los analgésicos en **dos peldaños** — un **no opioide** para el dolor **leve**,
+        pasando directamente a un **opioide potente (morfina)** para el dolor **moderado a intenso**.
+      - **No use codeína ni tramadol en niños.** Su efecto depende del metabolismo por
+        **CYP2D6**, que varía mucho — los metabolizadores ultrarrápidos pueden
+        presentar una **depresión respiratoria mortal** — por lo que ya no se
+        recomiendan.
+      - Dé los analgésicos **de forma regular ("según el reloj")** para que el niño no tenga
+        que volver a sufrir dolor intenso para ganarse la siguiente dosis.
+      - Use la **vía más apropiada, sencilla, eficaz y menos dolorosa** —
+        **por boca** cuando sea posible (la inyección IM es dolorosa en sí y,
+        si hay choque, puede retrasar el efecto).
+      - **Adapte la dosis** a cada niño y **ajústela progresivamente** para asegurar
+        un alivio adecuado.
+  - type: "prose"
+    title: "Dolor leve"
+    markdown: |
+      Para las cefaleas, el dolor postraumático y el dolor por espasticidad:
+      - Dé **paracetamol o ibuprofeno** a los niños de **> 3 meses** que puedan tomar
+        medicación oral; en los lactantes de **< 3 meses** use **solo paracetamol**.
+      - **Paracetamol 10–15 mg/kg cada 4–6 h.**
+      - **Ibuprofeno 5–10 mg/kg cada 6–8 h.**
+  - type: "prose"
+    title: "Dolor moderado a intenso — opioides potentes"
+    callout: true
+    markdown: |
+      Para el dolor que no responde a lo anterior:
+      - Dé **morfina** — una **dosis oral inicial habitual de 0.15–0.3 mg/kg cada
+        4 h** (o IV), o en **infusión IV continua**; ajústela según efecto.
+      - Si la morfina no alivia adecuadamente el dolor, **cambie a un
+        opioide alternativo** como el **fentanilo o la hidromorfona**.
+      - **Vigile atentamente la depresión respiratoria.** Si aparece tolerancia,
+        **aumente la dosis** para mantener el mismo grado de alivio.
+  - type: "prose"
+    title: "Medicamentos adyuvantes"
+    markdown: |
+      En casos concretos se usan habitualmente adyuvantes: **diazepam** para el espasmo
+      muscular, **carbamazepina** o **amitriptilina** para el **dolor neuropático /
+      neurálgico** (ambas en la Lista de Medicamentos Esenciales de la OMS), y **corticoides**
+      (como la **dexametasona**) para el dolor por una tumefacción inflamatoria que comprime
+      un nervio.
+  - type: "prose"
+    title: "Control del dolor en los procedimientos"
+    markdown: |
+      **Anestésicos locales** para lesiones dolorosas de piel o mucosas o durante
+      procedimientos dolorosos (**lidocaína infiltrada al 1–2%**):
+      - **Lidocaína:** aplíquela (con guantes) en una gasa sobre las **úlceras bucales dolorosas
+        antes de las tomas** — actúa en **2–5 min**.
+      - **Anestésico tópico para heridas abiertas antes de suturar:** aplíquelo en una
+        gasa. **Ahora se prefiere LET (lidocaína 4%, epinefrina 0.1%, tetracaína 0.5%)**
+        frente al antiguo **TAC** (tetracaína, adrenalina, **cocaína**) —
+        LET no contiene cocaína, tiene una eficacia comparable y un mejor perfil de seguridad.
+        **Nunca aplique ninguno de los dos cerca de las mucosas** (la absorción de cocaína por las mucosas
+        ha causado convulsiones y muertes).

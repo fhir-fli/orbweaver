@@ -1,0 +1,74 @@
+# translated-from-sha256: 045e91bf2afaaa570536a1e5d0df1435a3b0bf3efa351fb6caa9f09c42a716d7
+topic:
+  id: "who-imci-4-6-4-anaphylaxis"
+  title: "Anafilaxia"
+  list_subtitle: "4.6.4 · adrenalina IM · vía aérea · líquidos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["anafilaxia", "adrenalina", "reacción alérgica", "choque", "vía aérea", "urgencia", "pediátrico"]
+  aliases:
+  - "Anafilaxia"
+  - "Reacción alérgica"
+  category: "medical"
+  page_number: 108
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una **reacción alérgica grave** que causa obstrucción de la vía aérea alta (estridor),
+      obstrucción de la vía aérea baja (sibilancias) o **choque** — o las tres. Desencadenantes
+      frecuentes: **antibióticos, vacunas, transfusiones de sangre y ciertos alimentos**
+      (sobre todo los frutos secos). Sospéchela si hubo una reacción grave previa, progresión
+      rápida, o antecedentes de asma, eccema o atopia.
+  - type: "table"
+    title: "Gravedad"
+    column_flex: [2, 4, 4]
+    columns: ["Gravedad", "Síntomas", "Signos"]
+    rows:
+    - cells: ["**Leve**", "Picor en la boca; náuseas", "Urticaria; edema facial; conjuntivitis; garganta enrojecida"]
+    - cells: ["**Moderada**", "Tos o sibilancias; diarrea; sudoración", "Sibilancias; taquicardia; palidez"]
+    - cells: ["**Grave**", "Dificultad para respirar; colapso; vómitos", "Sibilancias graves con escasa entrada de aire; edema de laringe; choque; paro respiratorio; paro cardíaco"]
+  - type: "prose"
+    title: "Evalúe primero el ABC"
+    callout: true
+    markdown: |
+      Potencialmente mortal — puede progresar a alteración de la conciencia,
+      colapso o paro respiratorio/cardíaco. **Evalúe la vía aérea, la respiración y la
+      circulación.**
+      - **No respira** → **5 respiraciones de rescate** con bolsa-válvula-mascarilla y
+        **oxígeno al 100%**; evalúe la circulación.
+      - **Sin pulso** → inicie el **soporte vital básico**.
+  - type: "prose"
+    title: "La adrenalina es el fármaco de primera línea — por peso, IM"
+    callout: true
+    markdown: |
+      En toda reacción con compromiso de la **vía aérea, la respiración o la circulación**,
+      dé **adrenalina de inmediato** — es el único fármaco que salva la vida y
+      no debe retrasarse por antihistamínicos o corticoides.
+      - **Dosis: 0.01 mg/kg de 1:1000 (= 0.01 ml/kg), máx. 0.3 mg (0.3 ml) en un
+        niño**, hasta **0.5 mg (0.5 ml) en un adolescente/adulto**.
+      - Adminístrela **IM en la cara anterolateral del muslo** (más rápida y fiable que la
+        vía subcutánea o el deltoides).
+      - **Repítala cada 5–15 min** si no mejora. Si se necesitan dos o más dosis
+        o persiste el choque, inicie una **infusión de adrenalina** con
+        monitorización.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Retire el alérgeno** cuando sea posible.
+      - **Dé adrenalina IM** (dosis arriba) ante cualquier afectación de la vía aérea/respiración/
+        circulación — es decir, en las reacciones **moderadas o graves**.
+      - En el **choque anafiláctico grave**, además:
+        - **oxígeno al 100%**
+        - estabilice la **vía aérea, la respiración y la circulación** y asegure un **acceso IV**
+        - si la obstrucción es grave, considere la **intubación** o una **vía aérea
+          quirúrgica** (llame a un anestesista)
+        - **20 ml/kg de suero salino normal al 0.9% o Ringer lactato IV** lo más rápido
+          posible (**intraósea** si no hay acceso IV); repita según sea necesario
+      - Reacciones **leves** (solo exantema/prurito, sin afectación del ABC) → un **antihistamínico
+        oral**; observe si progresa.
+      - **Solo de segunda línea:** un **antihistamínico** alivia el prurito/la urticaria pero
+        **no** trata la reacción; los **corticoides no se recomiendan de rutina**
+        y **nunca** sustituyen a la adrenalina (sin efecto demostrado
+        sobre la reacción aguda ni sobre las reacciones bifásicas).
+      - **Observe** tras la recuperación por una posible **reacción bifásica**.

@@ -1,0 +1,39 @@
+# translated-from-sha256: 19131201992ce600335003ab60f1992c7765f5efe4b542d5a3d34854202c3a67
+topic:
+  id: "who-imci-3-13-1-syphilis"
+  title: "Sífilis congénita"
+  list_subtitle: "3.13.1 · rinitis sifilítica, exantema, penicilina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2021 CDC / 2016 WHO)"
+  tags: ["sífilis congénita", "vdrl", "penicilina benzatínica", "penicilina cristalina", "rinitis sifilítica", "recién nacido", "pediátrico"]
+  aliases:
+  - "Sífilis"
+  category: "medical"
+  page_number: 67
+  blocks:
+  - type: "prose"
+    title: "Signos clínicos"
+    highlight: true
+    markdown: |
+      - a menudo **bajo peso al nacer**
+      - **palmas y plantas**: exantema rojo, manchas grisáceas, ampollas o descamación
+      - **«coriza sifilítica»** — rinitis muy contagiosa con obstrucción nasal
+      - **distensión abdominal** por hepatoesplenomegalia
+      - **ictericia**
+      - **anemia**
+
+      Algunos lactantes de muy bajo peso al nacer con sífilis tienen signos de **sepsis
+      grave** (letargia, dificultad respiratoria, petequias cutáneas u otros
+      sangrados). Si sospecha sífilis, haga una prueba **VDRL** si es posible.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - Recién nacidos **asintomáticos** de mujeres con VDRL o prueba de reagina
+        plasmática rápida positivas (con una evaluación normal): **penicilina
+        G benzatínica 50 000 U/kg (≈ 37.5 mg/kg) en dosis única IM**.
+      - Lactantes **sintomáticos** — preferida: **penicilina G cristalina
+        acuosa 100 000–150 000 U/kg/día IV** (50 000 U/kg **cada 12 h**
+        los primeros 7 días, luego **cada 8 h** hasta completar **10 días**).
+        Donde la vía IV no sea factible: **penicilina G procaína 50 mg/kg** en
+        dosis única IM profunda al día durante **10 días**.
+      - Trate a la **madre y su pareja** de la sífilis y busque otras
+        infecciones de transmisión sexual.

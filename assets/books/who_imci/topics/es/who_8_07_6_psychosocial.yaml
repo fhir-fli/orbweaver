@@ -1,0 +1,38 @@
+# translated-from-sha256: ba8a5605067718823ebfb309407c4b7efe1a3cd195a36cbc721b730e41939583
+topic:
+  id: "who-imci-8-7-6-psychosocial"
+  title: "Apoyo psicosocial"
+  list_subtitle: "8.7.6 · apoyo a la familia · planificación anticipada · duelo"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "psicosocial", "apoyo familiar", "paliativo", "pediátrico"]
+  aliases:
+  - "Apoyo psicosocial"
+  category: "medical"
+  page_number: 253
+  blocks:
+  - type: "prose"
+    title: "Apoye a toda la familia"
+    highlight: true
+    markdown: |
+      Ayudar a los padres y a los hermanos con su reacción emocional ante el niño
+      que se muere es uno de los aspectos **más importantes** de los cuidados en la fase terminal. Cómo
+      hacerlo depende de si la atención se da **en casa, en el hospital o en
+      un centro de cuidados paliativos**. En casa, gran parte del apoyo lo dan los familiares cercanos,
+      los parientes y los amigos.
+  - type: "prose"
+    title: "Vincule a la familia con el apoyo comunitario"
+    markdown: |
+      Manténgase al día sobre los **programas comunitarios de atención domiciliaria y los grupos de
+      consejería sobre VIH/sida** de la zona. Averigüe si los cuidadores reciben apoyo
+      de estos grupos; si no, hable de la actitud de la familia hacia ellos y
+      de la posibilidad de **vincular a la familia** con ellos.
+  - type: "prose"
+    title: "Un marco más completo"
+    markdown: |
+      - **Toma de decisiones compartida** con el niño y la familia sobre los objetivos de la atención.
+      - **Planificación anticipada de la atención** — iníciela poco después de un diagnóstico grave y
+        revísela a medida que evoluciona la enfermedad.
+      - **Apoyo en el duelo** tras la muerte, incluido un contacto de seguimiento por parte del
+        equipo clínico.
+      - **Sesiones de descarga del personal** — la muerte de un niño afecta a todo el equipo; conozca los
+        recursos locales de descarga emocional.

@@ -1,0 +1,24 @@
+# translated-from-sha256: 830af55ae9e6bbab2748c1f8b63ac609c334d8e708527efaafdd13cf83fa9737
+topic:
+  id: "who-imci-7-6-discharge"
+  title: "Alta y seguimiento"
+  list_subtitle: "7.6 · traslado ambulatorio · criterios · seguimiento"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["alta", "DAG", "seguimiento", "pediátrico"]
+  aliases:
+  - "Alta de la DAG"
+  category: "medical"
+  page_number: 219
+  blocks:
+  - type: "prose"
+    title: "Tres decisiones distintas"
+    highlight: true
+    markdown: |
+      Tres fases distintas — no las confunda:
+      - [Traslado a atención ambulatoria](topic:who-imci-7-6-1-outpatient-transfer)
+        — salida del hospital durante la fase de **rehabilitación**.
+      - [Alta del tratamiento nutricional](topic:who-imci-7-6-2-discharge-criteria)
+        — **recuperación antropométrica completa**.
+      - [Seguimiento](topic:who-imci-7-6-3-followup) — **vigilancia tras
+        el alta** durante **≥ 6 meses**, porque la recuperación **no** termina con
+        el alta (el riesgo de recaída es alto).

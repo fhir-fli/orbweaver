@@ -1,0 +1,58 @@
+# translated-from-sha256: db9c37ce9640a4bf4167d7e4ed1d2f6daf3bb3346f9ff1476a4c966ce4c41cef
+topic:
+  id: "who-imci-7-3-organization-of-care"
+  title: "Organización de la atención"
+  list_subtitle: "7.3 · ambulatoria frente a hospitalaria · ACS · prueba del apetito"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["organización de la atención", "DAG", "hospitalario", "ambulatorio", "agente comunitario de salud", "ATLC", "prueba del apetito", "pediátrico"]
+  aliases:
+  - "Lugar de atención de la DAG"
+  category: "medical"
+  page_number: 200
+  blocks:
+  - type: "prose"
+    title: "Quién se trata dónde"
+    highlight: true
+    markdown: |
+      **> 80% de los niños con DAG no tienen complicaciones** y pueden tratarse de forma
+      **ambulatoria**.
+      - **Atención ambulatoria:** los niños que tienen **apetito** (superan la
+        prueba del apetito) y están **clínicamente bien y alerta**.
+      - **Atención hospitalaria:** los niños con **edema grave (+++)**, **poco
+        apetito** (no superan la prueba del apetito), o **uno o más signos generales
+        de peligro o enfermedades médicas** que requieren ingreso.
+  - type: "prose"
+    title: "Manejo ambulatorio (comunitario)"
+    markdown: |
+      La DAG no complicada se maneja en la comunidad con:
+      - **alimento terapéutico listo para el consumo (ATLC)** según el peso
+        ([§7.4.8](topic:who-imci-7-4-8-catchup-feeding))
+      - un **ciclo corto de amoxicilina oral**
+        ([§7.4.5](topic:who-imci-7-4-5-infection))
+      - **visitas de seguimiento semanales** (habitualmente hasta **12 semanas**), con
+        vitamina A sistemática y puesta al día de las vacunas
+      - **alta** cuando **WHZ ≥ −2 Y PB ≥ 125 mm** con **ausencia de edema durante
+        2 semanas** ([§7.6.2](topic:who-imci-7-6-2-discharge-criteria)).
+
+      La **guía de la OMS de 2023** respalda el tratamiento de la DAG no complicada **administrado
+      por agentes comunitarios de salud (ACS)** (ingreso según el PB +
+      ATLC) como alternativa a la atención ambulatoria en un centro, con tasas de recuperación
+      similares donde la cadena de suministro y la supervisión están garantizadas.
+  - type: "prose"
+    title: "Clasificación del edema"
+    markdown: |
+      Clasifique el edema bilateral con fóvea:
+      - **Grado 1 (+):** ambos **pies**
+      - **Grado 2 (++):** pies **más piernas / manos / antebrazos**
+      - **Grado 3 (+++):** **generalizado**, incluida la **cara** — siempre atención
+        **hospitalaria**.
+  - type: "prose"
+    title: "Al ingreso por DAG complicada"
+    markdown: |
+      - **Separe** al niño de los niños con infecciones.
+      - Manténgalo en una **zona cálida (25–30 °C, sin corrientes de aire)** o en una unidad
+        de nutrición especial si la hay, y **vigílelo constantemente**.
+      - Asegúrese de que las instalaciones y el personal pueden **preparar correctamente los alimentos terapéuticos**
+        y **alimentar al niño con regularidad, de día y de noche**.
+      - Disponga de **básculas / cintas de PB precisas** y registros de las tomas
+        dadas y del peso / la antropometría para poder vigilar la evolución.

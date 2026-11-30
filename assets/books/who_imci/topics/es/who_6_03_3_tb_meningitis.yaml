@@ -1,0 +1,62 @@
+# translated-from-sha256: 6345a231f29439cf11181e8acf17be787dc1ccb7c78d481712609395469dc3a9
+topic:
+  id: "who-imci-6-3-3-tb-meningitis"
+  title: "Meningitis tuberculosa"
+  list_subtitle: "6.3.3 · HRZE 12 meses · dexametasona"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["meningitis tuberculosa", "TB", "isoniazida", "rifampicina", "etionamida", "dexametasona", "pauta de ciudad del cabo", "pediátrico"]
+  aliases:
+  - "Meningitis por TB"
+  category: "medical"
+  page_number: 171
+  blocks:
+  - type: "prose"
+    title: "Cuándo sospecharla"
+    highlight: true
+    markdown: |
+      Puede ser **aguda o crónica** (síntomas de 1 día a 9 meses). Se presenta
+      con afectación de pares craneales, o con un curso más insidioso de cefalea,
+      meningismo y alteración del estado mental; los síntomas iniciales suelen ser
+      inespecíficos (cefalea, vómitos, fotofobia, fiebre). Considere la meningitis
+      tuberculosa si hay cualquiera de:
+      - fiebre que persiste **≥ 14 días**
+      - fiebre **> 7 días más un familiar con TB**
+      - una **radiografía de tórax que sugiere TB**
+      - el niño está **inconsciente y sigue así** a pesar del tratamiento de la
+        meningitis bacteriana
+      - **VIH conocido/exposición al VIH**
+      - **LCR:** leucocitos moderadamente elevados (típicamente < 500, sobre todo
+        **linfocitos**), proteínas elevadas (0.8–4 g/L), glucosa baja
+        (< 1.5 mmol/L) — o este patrón persiste pese a un tratamiento adecuado de la
+        meningitis bacteriana.
+
+      Ocasionalmente, cuando el diagnóstico no está claro, añada tratamiento antituberculoso al
+      tratamiento de la meningitis bacteriana.
+  - type: "prose"
+    title: "Tratamiento — dos opciones recomendadas por la OMS"
+    markdown: |
+      - **Pauta estándar (12 meses):** **HRZE durante 2 meses, luego HR durante
+        10 meses**. Dosis diarias: **H 10 mg/kg** (10–15; máx. 300), **R 15 mg/kg**
+        (10–20; máx. 600), **Z 35 mg/kg** (30–40), **E 20 mg/kg** (15–25).
+      - **Pauta intensiva de 6 meses (pauta de Ciudad del Cabo)** — una alternativa
+        recomendada por la OMS para la meningitis tuberculosa **sensible a los fármacos**, con dosis más altas
+        durante **6 meses**: **isoniazida 15–20 mg/kg/día**, **rifampicina
+        22.5–30 mg/kg/día**, **pirazinamida 35–45 mg/kg/día** y
+        **etionamida 17.5–22.5 mg/kg/día** (en lugar del etambutol). La experiencia
+        sudafricana muestra una supervivencia y un éxito terapéutico claramente mejores
+        que con la pauta de 12 meses.
+      - **Dexametasona — la dosis pediátrica es 0.6 mg/kg/día** (los adultos reciben
+        0.4 mg/kg/día; la diferencia es la edad, no un desacuerdo), durante
+        **2–3 semanas y luego en descenso durante otras 2–3 semanas — 6–8 semanas en
+        total** — en **todos** los casos de meningitis tuberculosa, con cualquiera de las pautas.
+        La prednisolona 2–4 mg/kg/día es la alternativa.
+
+      **TB-MDR** (demostrada/sospechada): una **fluoroquinolona y otros fármacos de segunda
+      línea** dentro de un programa de TB-MDR que funcione, decidido por un clínico
+      con experiencia en TB pediátrica.
+  - type: "prose"
+    title: "Nota — sin estreptomicina"
+    callout: true
+    markdown: |
+      **No se recomienda la estreptomicina en los niños** — riesgo de **ototoxicidad y
+      nefrotoxicidad**, y las inyecciones son dolorosas.

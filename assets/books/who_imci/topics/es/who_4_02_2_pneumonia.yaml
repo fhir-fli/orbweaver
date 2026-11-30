@@ -1,0 +1,76 @@
+# translated-from-sha256: 240393c6cd28565508369f0a8f2d7f5bab4d6137ba45433e11451183eae5b046
+topic:
+  id: "who-imci-4-2-2-pneumonia"
+  title: "Neumonía (no grave)"
+  list_subtitle: "4.2.2 · ambulatoria · amoxicilina oral"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["neumonía", "amoxicilina", "ambulatorio", "respiración rápida", "respiratorio", "pediátrico"]
+  aliases:
+  - "Neumonía no grave"
+  category: "medical"
+  page_number: 86
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Tos o dificultad para respirar **más al menos uno** de:
+      - **respiración rápida** — ≥ 50/min a los **2–11 meses**, ≥ 40/min a los
+        **1–5 años**
+      - **tiraje subcostal**
+
+      Puede haber crepitantes o roce pleural. **Compruebe que no hay signos de
+      neumonía grave** — SpO₂ < 90% o cianosis, dificultad respiratoria grave,
+      no puede alimentarse/vomita todo, convulsiones/letargia, o signos de
+      derrame/empiema. Si hay alguno, trate como
+      [neumonía grave](topic:who-imci-4-2-1-severe-pneumonia).
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Trate de forma ambulatoria.**
+      - Dé **amoxicilina oral 40 mg/kg/dosis dos veces al día** — dé la **primera
+        dosis en el centro** y enseñe al cuidador a dar el resto en casa.
+        La duración depende del **estado frente al VIH**, no de la prevalencia local:
+        - **Sin infección por VIH:** **3 días** — un ciclo de 3 días no es inferior a
+          5 días en la neumonía no grave con respiración rápida **y** en la neumonía con
+          tiraje subcostal (Ginsburg NEJM 2020; JAMA Pediatrics 2022).
+        - **Con infección por VIH o expuesto al VIH** (o estado desconocido en un
+          entorno de alta prevalencia): **5 días**.
+      - Aconseje **más líquidos** y que siga alimentándose; los sorbos pequeños y frecuentes
+        se toleran mejor si hay fiebre.
+      - **Evite los remedios nocivos** — los que contienen **atropina, derivados de la
+        codeína o alcohol**.
+  - type: "prose"
+    title: "Red de seguridad ambulatoria"
+    callout: true
+    markdown: |
+      Un niño enviado a casa con neumonía con **tiraje subcostal** necesita una red de
+      seguridad clara:
+      - **Mida la SpO₂ antes del alta** donde haya pulsioximetría — todo
+        niño con **SpO₂ < 90%** tiene neumonía **grave** y debe
+        **ingresar** para recibir oxígeno ([§4.2.1](topic:who-imci-4-2-1-severe-pneumonia)),
+        no tratarse en casa.
+      - Enseñe al cuidador los **signos de peligro que obligan a volver de inmediato:** cualquier
+        respiración rápida/dificultosa que **empeore**, incapacidad para
+        beber/mamar, que esté **menos activo o somnoliento**, o que aparezcan
+        quejido, cianosis o convulsiones.
+      - Asegúrese de que el cuidador puede **volver rápidamente** y de que se ha dado la primera dosis
+        y la ha entendido antes de irse.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Pida al cuidador que vuelva a los **3 días**, o antes si el niño empeora
+      o no puede beber/mamar. Al volver:
+      - **Mejora** (respiración más lenta, sin tiraje, menos fiebre, se alimenta
+        mejor) → complete el ciclo de antibiótico.
+      - **No ha mejorado** y no hay sibilancias → **ingrese** para descartar complicaciones o
+        un diagnóstico alternativo.
+      - **Signos de neumonía grave** → ingrese y trate como grave.
+      - Aborde los factores de riesgo: desnutrición, contaminación del aire interior, tabaquismo
+        de los padres.
+  - type: "prose"
+    title: "Neumonía en un niño con VIH"
+    markdown: |
+      **Ingrese** y maneje como **neumonía grave**
+      ([§4.2.1](topic:who-imci-4-2-1-severe-pneumonia)). Vea el Capítulo 8 para el
+      manejo posterior, incluida la profilaxis de la PCP.

@@ -1,0 +1,63 @@
+# translated-from-sha256: d6542ee75feb66d780277f511c98ccc9aa056da7c0a766410680d669b33ef6bd
+topic:
+  id: "who-imci-4-7-3-foreign-body"
+  title: "Inhalación de cuerpo extraño"
+  list_subtitle: "4.7.3 · primeros auxilios en el atragantamiento · broncoscopia"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["cuerpo extraño", "atragantamiento", "aspiración", "broncoscopia", "vía aérea", "respiratorio", "pediátrico"]
+  aliases:
+  - "Cuerpo extraño inhalado"
+  - "Atragantamiento"
+  category: "medical"
+  page_number: 119
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Frutos secos, semillas u objetos pequeños inhalados, sobre todo por niños **< 4
+      años**. El objeto suele alojarse en un **bronquio** (con más frecuencia el
+      derecho), causando **colapso o consolidación** del pulmón distal. Un
+      intervalo asintomático de días o semanas puede ir seguido de **sibilancias
+      persistentes, tos crónica o neumonía que no responde** al tratamiento.
+      Un objeto pequeño y afilado en la **laringe** causa estridor o sibilancias; un objeto
+      grande en la laringe puede causar **muerte súbita** por asfixia salvo que
+      se desaloje o se haga una traqueostomía de urgencia.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      Considere un cuerpo extraño inhalado ante:
+      - **atragantamiento, tos o sibilancias de inicio brusco**, o
+      - **neumonía segmentaria / lobar que no responde** a los antibióticos
+
+      A la exploración: **sibilancia unilateral**; una zona con ruidos respiratorios disminuidos que
+      es **mate o hiperresonante**; desviación de la tráquea o del latido de la punta.
+      La **radiografía de tórax en espiración completa** puede mostrar hiperinsuflación o colapso
+      con desplazamiento mediastínico **hacia el lado contrario** al afectado, o un objeto
+      radiopaco.
+  - type: "prose"
+    title: "Primeros auxilios de urgencia en el atragantamiento"
+    callout: true
+    markdown: |
+      Intente desalojar y expulsar el objeto
+      ([Cuadro 3](topic:who-imci-chart3-choking)) — técnica según la edad:
+      - **Lactantes:** cabeza abajo a lo largo de su brazo/muslo → **5 golpes en la espalda** (talón de la
+        mano entre los omóplatos) → si sigue obstruido, dele la vuelta y
+        dé **5 compresiones torácicas** (2 dedos, mitad inferior del esternón) → revise
+        la boca por si hay algo que retirar; repita.
+      - **Niños mayores:** **5 golpes en la espalda** (talón de la mano) sentado/
+        de rodillas/acostado → si sigue obstruido, **compresiones abdominales (Heimlich)** —
+        desde detrás, el puño justo por debajo del esternón, empuje con fuerza hacia arriba, hasta
+        **5 veces** → revise la boca; repita.
+      - Luego **compruebe la permeabilidad de la vía aérea** — observe el movimiento torácico, escuche y
+        sienta la respiración ([Cuadro 4](topic:who-imci-chart4-airway) para las maniobras de la
+        vía aérea).
+  - type: "prose"
+    title: "Tratamiento posterior"
+    markdown: |
+      Si se sospecha un cuerpo extraño, **remita** a un hospital donde sea posible el diagnóstico
+      y pueda extraerse tras una **broncoscopia**. Si hay
+      evidencia de neumonía, inicie **ampicilina (o bencilpenicilina) +
+      gentamicina** como en la neumonía grave
+      ([§4.2.1](topic:who-imci-4-2-1-severe-pneumonia)) **antes** de intentar
+      la extracción.

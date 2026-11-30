@@ -1,0 +1,76 @@
+# translated-from-sha256: 73d12bdd73f5e87e1095c0aed1d5ed4070932d6e0c3561bfedc502902cdefe55
+topic:
+  id: "who-imci-8-1-1-clinical-diagnosis"
+  title: "Diagnóstico clínico"
+  list_subtitle: "8.1.1 · signos que sugieren VIH · enfermedades específicas"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "diagnóstico clínico", "signos", "pediátrico"]
+  aliases:
+  - "Signos clínicos del VIH"
+  category: "medical"
+  page_number: 226
+  blocks:
+  - type: "prose"
+    title: "Presentación muy variable"
+    highlight: true
+    markdown: |
+      La expresión clínica del VIH en los niños es **muy variable**. Muchos
+      presentan signos graves en el **primer año de vida**; otros siguen
+      asintomáticos o con síntomas leves durante **varios años**. Los niños infectados
+      perinatalmente **sin TAR** se dividen en **tres categorías**:
+      - **progresión rápida (25–30%)** — la mayoría mueren antes de su primer cumpleaños
+        (infección adquirida intraútero o en el periodo posnatal precoz).
+      - **curso descendente, muerte a los 3–5 años (50–60%)**.
+      - **supervivientes a largo plazo, más allá de los 8 años (5–25%)** — suelen tener
+        neumonitis intersticial linfoide y retraso del crecimiento.
+  - type: "prose"
+    title: "Esta es la historia natural SIN TRATAMIENTO"
+    callout: true
+    markdown: |
+      Estas tres categorías describen el curso **previo al TAR / sin tratamiento**. Con
+      la política actual de **tratar a todos** y el **TAR precoz basado en inhibidores de la integrasa (INI)** (vea el
+      [§8.2](topic:who-imci-8-2-art)), la historia natural está **profundamente
+      alterada** — el diagnóstico precoz y el TAR inmediato transforman el pronóstico.
+      Los signos de abajo importan porque deben llevar a **hacer la prueba**, no
+      porque el VIH no tenga tratamiento.
+  - type: "prose"
+    title: "Signos que PUEDEN indicar infección por VIH"
+    markdown: |
+      Sospeche VIH si hay alguno de estos signos — **poco frecuentes en los niños VIH
+      negativos**:
+      - **infecciones recurrentes:** ≥ 3 episodios graves de infección bacteriana
+        (neumonía, meningitis, sepsis, celulitis) en los últimos 12 meses.
+      - **candidiasis oral:** pasado el periodo neonatal; sugiere con fuerza VIH cuando
+        dura > 30 días a pesar del tratamiento, recurre, se extiende más allá de la lengua,
+        o es esofágica.
+      - **parotiditis crónica:** tumefacción parotídea ≥ 14 días, ± dolor o fiebre.
+      - **adenopatías generalizadas:** ganglios aumentados en ≥ 2 regiones
+        extrainguinales sin causa aparente.
+      - **hepatomegalia sin causa aparente** (en ausencia de una infección viral
+        concurrente como el CMV).
+      - **fiebre persistente / recurrente:** > 38 °C durante ≥ 7 días, o más de
+        una vez en 7 días.
+      - **disfunción neurológica:** deterioro progresivo, microcefalia,
+        retraso de los hitos del desarrollo, hipertonía, confusión mental.
+      - **herpes zóster:** exantema vesicular doloroso en un dermatoma.
+      - **dermatitis por VIH:** exantema papular eritematoso; infección fúngica extensa de la piel/
+        las uñas/el cuero cabelludo; molusco contagioso extenso.
+      - **enfermedad pulmonar supurativa crónica.**
+  - type: "prose"
+    title: "Signos / enfermedades ESPECÍFICOS del VIH"
+    callout: true
+    markdown: |
+      **Sospeche con fuerza VIH** si hay cualquiera de los siguientes:
+      - neumonía por **Pneumocystis jirovecii** (antes carinii) (**PCP**)
+      - **candidiasis esofágica**
+      - **neumonía intersticial linfocítica**
+      - **sarcoma de Kaposi**
+      - **fístula rectovaginal adquirida** (en las niñas).
+  - type: "prose"
+    title: "Frecuentes en el VIH, pero también en otros niños enfermos"
+    markdown: |
+      - **otitis media crónica:** supuración del oído ≥ 14 días.
+      - **diarrea persistente:** ≥ 14 días.
+      - **desnutrición moderada/grave:** pérdida de peso o estancamiento constante en la
+        curva de crecimiento. Sospeche VIH sobre todo en los **lactantes amamantados < 6 meses**
+        que no progresan.

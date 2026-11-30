@@ -1,0 +1,55 @@
+# translated-from-sha256: bad22f2d03724844115dc49cfe12fb6629cec4f9aad570914279fa03571b9b4a
+topic:
+  id: "who-imci-7-7-1-mortality-audit"
+  title: "Auditoría de la mortalidad"
+  list_subtitle: "7.7.1 · momento de la muerte · signos de alarma · Esfera"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["auditoría de la mortalidad", "DAG", "calidad de la atención", "pediátrico"]
+  aliases:
+  - "Auditoría de la mortalidad en la DAG"
+  category: "medical"
+  page_number: 221
+  blocks:
+  - type: "prose"
+    title: "Lleve un registro de ingresos"
+    highlight: true
+    markdown: |
+      Lleve un **registro de ingresos, altas y muertes** con el peso, la edad, el
+      sexo, el día de ingreso y la fecha/hora del alta/la muerte de cada
+      niño. **En qué momento** del ingreso se produjo una muerte orienta hacia la
+      causa probable.
+  - type: "prose"
+    title: "Interpretación del momento de la muerte"
+    markdown: |
+      - **En las primeras 24 h:** considere una hipoglucemia, hipotermia, septicemia o anemia grave
+        **no tratada o tratada con retraso**, o un **líquido o volumen de
+        rehidratación incorrecto**, o un **uso excesivo de líquidos IV**.
+      - **En las primeras 72 h:** compruebe si el **volumen de las tomas era demasiado alto** o la
+        **fórmula incorrecta** — ¿se dieron **potasio y antibióticos**?
+      - **Después de 72 h:** considere una **infección nosocomial**, un **síndrome de
+        realimentación**, una **insuficiencia cardíaca** y una **infección por VIH**.
+
+      Por regiones, la mayoría de las muertes en los entornos africanos se producen entre los **4 días y
+      las 4 semanas**, mientras que en los entornos asiáticos se concentran en las primeras **48 h**.
+  - type: "prose"
+    title: "Vigile a diario los signos clínicos de alarma"
+    markdown: |
+      Una puntuación validada de **signos clínicos de alarma diarios (CWS)** predice bien
+      la muerte hospitalaria (índice C ≈ 0.81). Los signos más potentes:
+      - **disminución de la conciencia**
+      - **hipoglucemia sintomática**
+      - **tiraje torácico**
+      - **incapacidad para terminar las tomas**
+      - **PB bajo**.
+
+      Predictores independientes de muerte hospitalaria (metaanálisis): **VIH**
+      (HR ≈ 4.3), **choque** (3.7), **diarrea** (2.8), **falta de apetito** (2.2),
+      **neumonía** (1.9) y **WHZ más bajo**. La mortalidad hospitalaria media es del
+      **~16%**.
+  - type: "prose"
+    title: "Fije un objetivo y cierre el ciclo"
+    markdown: |
+      La norma mínima de **Esfera** para la letalidad **hospitalaria** es
+      **< 10%**. Acompañe el registro de mortalidad de **ciclos estructurados de auditoría
+      y retroalimentación** — la revisión periódica frente a los 10 pasos de la OMS mejora la adherencia y
+      los resultados con el tiempo.

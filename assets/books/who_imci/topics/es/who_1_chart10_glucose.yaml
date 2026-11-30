@@ -1,0 +1,125 @@
+# translated-from-sha256: c4aa7cd27898caf8be8505b5cd3b5276bdb2b986eba69d76a10957d19d38368f
+topic:
+  id: "who-imci-chart10-glucose"
+  title: "Glucosa IV (hipoglucemia)"
+  list_subtitle: "Cuadro 10 de AIEPI · 2 ml/kg de glucosa al 10%"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · SugarFACT / PES / Luo 2024 / WHO (no change)"
+  tags: ["hipoglucemia", "glucosa", "dextrosa", "iv", "d10", "aiepi", "pediátrico"]
+  aliases:
+  - "Hipoglucemia"
+  - "Dextrosa"
+  category: "medical"
+  page_number: 16
+  blocks:
+  - type: "prose"
+    title: "Cuándo y qué administrar"
+    highlight: true
+    markdown: |
+      - **Coloque una vía IV** y extraiga sangre para el laboratorio de urgencia.
+      - **Trate como hipoglucemia** si la glucosa es **< 2.5 mmol/L
+        (45 mg/dL)**, o **< 3 mmol/L (54 mg/dL)** en un niño con desnutrición
+        grave, **o** si **no se puede medir**.
+      - Dé **2 ml/kg de glucosa al 10% (0.2 g/kg)** en inyección IV —
+        en unos **15 min** en un recién nacido.
+  - type: "table"
+    title: "Bolo de glucosa al 10% — 2 ml/kg"
+    columns: ["Edad (peso)", "Volumen (2 ml/kg)"]
+    column_flex: [3, 2]
+    rows:
+    - cells: ["< 2 meses (< 4 kg)", "6 ml"]
+    - cells: ["2–< 4 meses (4–< 6 kg)", "10 ml"]
+    - cells: ["4–< 12 meses (6–< 10 kg)", "16 ml"]
+    - cells: ["1–< 3 años (10–< 14 kg)", "24 ml"]
+    - cells: ["3–< 5 años (14–< 19 kg)", "32 ml"]
+  - type: "prose"
+    title: "Contexto de la dosis y el umbral"
+    markdown: |
+      - **2 ml/kg (0.2 g/kg) es la dosis a cualquier edad** — recién nacido,
+        lactante, niño mayor, y en la **desnutrición aguda grave**, donde
+        el volumen menor importa porque estos niños toleran mal los
+        líquidos.
+      - La edición impresa de 2013 indica **5 ml/kg (0.5 g/kg)**. Eso es **2.5×
+        el estándar de la PES / AAP / APLS y no está respaldado** — la mayor
+        carga osmótica y de glucosa puede provocar una **hipoglucemia de rebote
+        hiperinsulinémica**, y no hay evidencia de que 2 ml/kg trate de forma insuficiente.
+        La salvaguarda frente al tratamiento insuficiente es **repetir la medición y
+        una infusión de mantenimiento**, no un bolo mayor.
+      - Un caso **más leve y asintomático** puede manejarse primero con glucosa oral o
+        bucal y alimentación; el bolo IV es para el niño
+        sintomático o que convulsiona.
+      - **El punto de corte de 2.5 mmol/L es el que respalda el único ensayo aleatorizado.**
+        **SugarFACT** (Malaui) aleatorizó a 322 niños gravemente enfermos de
+        1 mes a 5 años con glucosa de **2.5–5.0 mmol/L** a recibir
+        dextrosa IV al 10% inmediata — un bolo de 5 ml/kg y luego una infusión de
+        mantenimiento de 24 horas — o a observación y atención estándar, para comprobar
+        si elevar el punto de corte de tratamiento de 2.5 a 5.0 salvaba vidas.
+        Midió la mortalidad hospitalaria por cualquier causa y **no halló diferencias,
+        15% frente a 16%**, y se detuvo por futilidad. Tratar la
+        franja de 2.5–5.0 no ayuda.
+      - ⚠️ **No dice nada sobre la intensidad del tratamiento en un niño que ya está por debajo de
+        2.5.** Esos niños fueron excluidos. Una glucosa inferior a 2.5 en un niño
+        enfermo conlleva una letalidad de hasta aproximadamente el **26%** y exige
+        dextrosa inmediata.
+      - ⚠️ **La hipoglucemia hiperinsulinémica inducida por quinina es real**, y
+        la respuesta es **anticiparla, repetir la medición y usar
+        líquidos de infusión con dextrosa** — no un umbral de
+        tratamiento universal más alto.
+  - type: "prose"
+    title: "Umbrales neonatales"
+    markdown: |
+      En un **recién nacido** el umbral operativo de tratamiento es
+      **2.6 mmol/L (47 mg/dL)**, no los 2.2 mmol/L de la edición impresa de 2013, que es
+      más bajo que la guía actual.
+      - **Sintomático, a cualquier edad — trate con prontitud si < 2.2 mmol/L
+        (40 mg/dL).**
+      - **Asintomático, con riesgo, primeras 48 h:** mantenga **> 2.8 mmol/L
+        (50 mg/dL)** (PES). Un lactante que no puede mantenerlo en las primeras
+        48 h **puede tener un trastorno que cause hipoglucemia persistente**.
+        - La AAP escalona de forma más laxa en el mismo periodo: **> 2.2 mmol/L
+          (40 mg/dL) en las primeras 4 h** antes de una toma, **> 2.5 mmol/L
+          (45 mg/dL) de las 4 a las 24 h**.
+      - **Después de 48 h:** objetivo **> 3.3 mmol/L (60 mg/dL)**.
+      - **Trastorno de hipoglucemia persistente sospechado o confirmado**
+        (p. ej., hiperinsulinismo): objetivo **> 3.9 mmol/L (70 mg/dL)**.
+  - type: "prose"
+    title: "Tras el bolo"
+    markdown: |
+      - **Vuelva a medir la glucosa en 20–30 min.** Si sigue baja, **repita
+        2 ml/kg** de glucosa al 10%.
+      - **Inicie una infusión de mantenimiento de glucosa al 10%** (≈ 5–8 mg/kg/min;
+        use al 5% si no hay al 10%) para prevenir la **hipoglucemia de rebote**.
+      - Si la hipoglucemia **reaparece**, aumente hasta **10–13 mg/kg/min**
+        (puede necesitarse un acceso central y una concentración mayor) y
+        **sospeche hiperinsulinismo**.
+      - **Alimente al niño en cuanto esté consciente.**
+      - Si el niño **no puede alimentarse de forma segura** (riesgo de aspiración):
+        - **leche o agua azucarada por SNG** — 4 cucharaditas rasas de azúcar
+          (20 g) en una taza de 200 ml de agua limpia, o
+        - **líquidos IV con glucosa al 5–10%**.
+  - type: "prose"
+    title: "Si solo hay glucosa al 50%"
+    markdown: |
+      Glucosa al 50% = dextrosa al 50%. Para preparar ~10%:
+      - **1 parte al 50% en 4 partes de agua estéril**, o
+      - **1 parte al 50% en 8 partes de glucosa al 5%** (p. ej., 10 ml al 50% + 80 ml al 5%
+        → 90 ml = 10%).
+  - type: "prose"
+    title: "⚠ Nunca dé dextrosa al 50% sin diluir"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Nunca dé **dextrosa al 50% sin diluir** a recién nacidos ni a niños pequeños
+      — riesgo de **lesión osmótica, hiperglucemia y hemorragia
+      intracerebral**. **Diluya siempre a ≤ 12.5%** para una vía IV periférica.
+  - type: "prose"
+    title: "Glucosa bucal — primeros auxilios"
+    callout: true
+    markdown: |
+      Si el acceso IV es imposible o se retrasa:
+      - Donde la haya, **gel de dextrosa al 40% 0.5 ml/kg (0.2 g/kg)** frotado
+        en la **mucosa bucal**, o
+      - **1 cucharadita rasa de azúcar, humedecida con agua, debajo de la
+        lengua cada 10–20 min**.

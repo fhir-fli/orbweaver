@@ -1,0 +1,66 @@
+# translated-from-sha256: c53a3069d0ce3e952f4b5a4a84c2333a8a10e4770aa599a82cdfc89b2b4fa5ba
+topic:
+  id: "who-imci-5-2-3-no-dehydration"
+  title: "Sin deshidratación (Plan A)"
+  list_subtitle: "5.2.3 · cuidados en casa · cuatro reglas"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no change)"
+  tags: ["sin deshidratación", "plan A", "tratamiento en casa", "SRO", "zinc", "alimentación", "pediátrico"]
+  aliases:
+  - "Plan A de la diarrea"
+  - "Sin deshidratación"
+  category: "medical"
+  page_number: 134
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      **Sin deshidratación** — el niño no tiene **dos o más** signos de
+      algún grado de deshidratación o de deshidratación grave (Cuadro 12). Trate de forma **ambulatoria** y
+      aconseje a la madre sobre las **cuatro reglas del tratamiento en casa**.
+  - type: "prose"
+    title: "Las cuatro reglas del tratamiento en casa (Plan A)"
+    callout: true
+    markdown: |
+      **1.** Dé **más líquidos**  ·  **2.** Dé **suplementos de zinc**  ·
+      **3.** **Continúe la alimentación**  ·  **4.** **Sepa cuándo volver.**
+  - type: "prose"
+    title: "1 · Dé más líquidos"
+    markdown: |
+      - **Amamantado:** dé el pecho con más frecuencia y durante más tiempo; si recibe
+        lactancia materna exclusiva, dé **SRO o agua limpia** además de la
+        leche materna. Retome la lactancia materna exclusiva cuando cese la diarrea.
+      - **Sin lactancia materna exclusiva:** dé uno o más de **SRO**, líquidos a base de
+        alimentos (**sopa, agua de arroz, bebidas de yogur**) o **agua limpia**.
+      - Cantidad de líquido adicional tras cada deposición blanda:
+        - **< 2 años:** unos **50–100 ml**
+        - **≥ 2 años:** unos **100–200 ml**
+      - Dé **sorbos pequeños con una taza**; si el niño vomita, espere 10 min y luego
+        dele más despacio. Continúe hasta que cese la diarrea. Envíe a la madre
+        a casa con **dos sobres de SRO**.
+  - type: "prose"
+    title: "2 · Dé zinc"
+    markdown: |
+      Durante **10–14 días** (recuerde a la madre que complete todo el ciclo):
+      - **< 6 meses:** **½ comprimido (10 mg)** al día
+      - **≥ 6 meses:** **1 comprimido (20 mg)** al día
+
+      En los lactantes, disuelva el comprimido en un poco de agua limpia, leche materna extraída
+      o SRO; los niños mayores pueden masticarlo o beberlo disuelto.
+  - type: "prose"
+    title: "3 · Continúe la alimentación"
+    markdown: |
+      Continúe la alimentación adecuada para la edad en todo momento (vea la consejería nutricional,
+      Capítulos 10 y 12) — la alimentación nutritiva continuada previene la pérdida de peso
+      que empeora la diarrea.
+  - type: "prose"
+    title: "4 · Cuándo volver"
+    markdown: |
+      Aconseje a la madre que **vuelva de inmediato** si el niño:
+      - **bebe mal** o no puede beber ni mamar
+      - presenta un **signo general de peligro**
+      - **empeora** o tiene **fiebre**
+      - tiene **sangre en las heces**.
+
+      Si no mejora, haga el seguimiento a los **5 días**. Explique que debe iniciarse en casa
+      el mismo tratamiento del Plan A en cuanto vuelva a aparecer la diarrea.

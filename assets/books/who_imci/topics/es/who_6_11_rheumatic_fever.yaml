@@ -1,0 +1,116 @@
+# translated-from-sha256: 842110e6bd8c878b60b0124c8aa22e44000b67b0dfa99087890ab28a6064f879
+topic:
+  id: "who-imci-6-11-rheumatic-fever"
+  title: "Fiebre reumática"
+  list_subtitle: "6.11 · Jones 2015 · naproxeno · profilaxis"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["fiebre reumática", "criterios de jones", "streptococcus pyogenes", "naproxeno", "aspirina", "penicilina benzatínica", "carditis", "ecocardiografía", "pediátrico"]
+  aliases:
+  - "Fiebre reumática aguda"
+  category: "medical"
+  page_number: 193
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      La fiebre reumática suele seguir a una infección por **S. pyogenes** de la garganta
+      o la piel. Los niños se presentan con **fiebre y dolor en las grandes articulaciones**,
+      que puede **migrar** de una articulación a otra. La infección puede dañar
+      las **válvulas cardíacas** (sobre todo la mitral y la aórtica), causando
+      dificultad respiratoria e **insuficiencia cardíaca**. La enfermedad leve puede causar solo un
+      **soplo cardíaco**; la grave se presenta con fiebre, respiración rápida/difícil
+      y letargia, y puede incluir **dolor torácico o desmayos**.
+      Los niños afectados suelen tener **> 5 años**; los que tienen insuficiencia cardíaca presentan
+      frecuencia cardíaca rápida, dificultad respiratoria y hepatomegalia.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      El diagnóstico importa porque la **profilaxis con penicilina** previene nuevos
+      episodios y el empeoramiento de la lesión valvular. La fiebre reumática aguda se diagnostica
+      clínicamente con los **criterios de Jones revisados por la AHA en 2015** (Cuadro 20): **dos
+      manifestaciones mayores**, o **una mayor y dos menores**, **más evidencia
+      de una infección estreptocócica previa del grupo A**.
+
+      La revisión de 2015 **estratifica los umbrales según el riesgo de la población**. La mayoría de
+      los **entornos de PIBM son de riesgo moderado/alto** (incidencia de FRA **> 2/100 000**
+      en niños de 5–14 años, o prevalencia de CR **> 1/1000**) — **use la
+      columna de riesgo moderado/alto**, que es más sensible.
+  - type: "table"
+    title: "Cuadro 20 · Criterios de la OMS/de Jones revisados para la fiebre reumática"
+    column_flex: [4, 4]
+    columns: ["Categoría diagnóstica", "Criterios"]
+    rows:
+    - cells: ["**Episodio primario**, o recurrencia **sin** cardiopatía reumática establecida", "**Dos manifestaciones mayores**, o **una mayor + dos menores**, **más** evidencia de una infección estreptocócica previa del grupo A"]
+    - cells: ["Recurrencia **con** cardiopatía reumática establecida", "**Dos manifestaciones menores** **más** evidencia de una infección estreptocócica previa del grupo A"]
+    - cells: ["**Corea reumática**, o carditis reumática de inicio insidioso", "**No se requieren** otras manifestaciones mayores ni evidencia de infección estreptocócica del grupo A"]
+  - type: "table"
+    title: "Criterios de Jones de 2015 — umbrales según el riesgo de la población"
+    column_flex: [3, 4, 4]
+    columns: ["", "Riesgo bajo", "Riesgo moderado / alto (por defecto en PIBM)"]
+    rows:
+    - cells: ["**Mayor — articular**", "Solo **poliartritis**", "Poliartritis, **monoartritis** O **poliartralgia**"]
+    - cells: ["**Mayor — otras**", "Carditis (clínica **o subclínica**), corea, eritema marginado, nódulos subcutáneos", "Igual (la carditis incluye la valvulitis ecográfica **subclínica**)"]
+    - cells: ["**Menor — fiebre**", "≥ **38.5 °C**", "≥ **38 °C**"]
+    - cells: ["**Menor — marcadores inflamatorios**", "VSG ≥ **60 mm/h** y/o PCR ≥ 3.0 mg/dl", "VSG ≥ **30 mm/h** y/o PCR ≥ 3.0 mg/dl"]
+    - cells: ["**Menor — articular**", "Poliartralgia", "**Monoartralgia**"]
+    - cells: ["**Menor — ECG**", "Intervalo PR prolongado (salvo que la carditis sea un criterio mayor)", "Igual"]
+  - type: "prose"
+    title: "Cambios clave de 2015 y evidencia de apoyo"
+    markdown: |
+      - La **carditis subclínica** (valvulitis ecocardiográfica **sin**
+        soplo audible) es ahora un criterio **mayor** — así que **la ecocardiografía es
+        central para el diagnóstico**.
+      - En las poblaciones de **riesgo moderado/alto**, la **monoartritis** y la
+        **poliartralgia** cuentan como criterios articulares mayores (y la monoartralgia como
+        menor) — reflejando la presentación articular más amplia en estos entornos.
+      - Un hallazgo articular puede contarse **solo una vez** (como mayor **o** menor,
+        no ambos).
+      - **Evidencia de apoyo de una infección estreptocócica previa** (en los ~45
+        días previos): ASLO u otro anticuerpo antiestreptocócico elevado o en aumento; un
+        cultivo faríngeo positivo; una prueba rápida de antígeno del estreptococo del grupo A; o
+        escarlatina reciente.
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      Requiere **evidencia de una infección estreptocócica previa**:
+      - pruebas de anticuerpos antiestreptocócicos (**ASLO**, anti-DNasa B)
+      - reactantes de fase aguda (**VSG, PCR**)
+      - **hemograma completo**
+      - **radiografía de tórax**
+      - **Ecocardiografía con Doppler — hágala en TODOS los casos sospechosos.**
+        La carditis subclínica (valvulitis ecográfica sin soplo) es ahora un criterio
+        diagnóstico **mayor**, así que la ecografía puede establecer el diagnóstico
+        cuando la auscultación es normal.
+  - type: "prose"
+    title: "Manejo"
+    markdown: |
+      **Ingrese en el hospital.**
+      - **Naproxeno 10–20 mg/kg/día en 2 dosis divididas** (máx. 1000 mg/día) hasta que
+        ceda el dolor articular, luego en descenso — **preferido a la aspirina** (menor riesgo
+        de síndrome de Reye y menos efectos GI). **Aspirina 15–20 mg/kg cada 6 h**
+        (luego reducir) es una alternativa donde no hay naproxeno.
+      - **Si hay insuficiencia cardíaca:** reposo en cama con una **dieta con restricción
+        de sodio**; **oxígeno**; **furosemida 1 mg/kg cada 6 h**; **prednisolona
+        1 mg/kg/día oral durante 1 semana** en la insuficiencia cardíaca grave; **transfusión
+        de sangre si Hb < 8 g/dl**; **antibióticos para erradicar la infección estreptocócica
+        faríngea**.
+  - type: "prose"
+    title: "Seguimiento y profilaxis secundaria"
+    callout: true
+    markdown: |
+      **Todos los niños necesitarán profilaxis antibiótica** para prevenir la
+      recurrencia y una mayor lesión valvular:
+      - **Bencilpenicilina benzatínica 600 000 U IM cada 3–4 semanas** (< 30 kg;
+        **1.2 millones de U** si ≥ 30 kg), **o penicilina V oral 250 mg dos veces al
+        día**. **La dosificación cada 3 semanas** se prefiere en entornos de **alto riesgo** o
+        tras una recurrencia **a pesar de** la dosificación cada 4 semanas.
+      - **La duración depende de la gravedad:**
+        - **Sin carditis:** **5 años** o hasta los **21 años de edad** (lo que sea más largo).
+        - **Carditis sin valvulopatía residual:** **10 años** o hasta los **21 años
+          de edad** (lo que sea más largo).
+        - **Carditis con valvulopatía residual:** **10 años** o hasta los **40 años
+          de edad** (lo que sea más largo); **de por vida** si el riesgo es alto.
+      - Asegúrese de que las **vacunas** están al día.
+      - **Revise cada 3–6 meses** (vea también
+        [§4.9 cardiopatía reumática](topic:who-imci-4-9-rheumatic-heart)).

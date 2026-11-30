@@ -1,0 +1,60 @@
+# translated-from-sha256: babe5f81bda2acc0edd8d428be27a91db28df533118e3a3b84ae0148659e4fe5
+topic:
+  id: "who-imci-7-2-initial-assessment"
+  title: "Evaluación inicial"
+  list_subtitle: "7.2 · anamnesis · exploración · prueba del apetito"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["evaluación inicial", "DAG", "anamnesis", "exploración", "prueba del apetito", "pediátrico"]
+  aliases:
+  - "Evaluación de la DAG"
+  category: "medical"
+  page_number: 198
+  blocks:
+  - type: "prose"
+    title: "Evalúe los signos de peligro y luego haga la anamnesis"
+    highlight: true
+    markdown: |
+      Evalúe primero los **signos generales de peligro o signos de urgencia**, y luego haga una
+      anamnesis sobre:
+      - **ingesta reciente** de alimentos y líquidos; **dieta habitual** antes de esta enfermedad
+      - **lactancia materna**
+      - **duración y frecuencia** de la diarrea y los vómitos; **tipo** de
+        diarrea (acuosa / con sangre)
+      - **pérdida del apetito**
+      - **circunstancias familiares** (para entender el contexto social del niño)
+      - **tos > 2 semanas**; **contacto con TB**
+      - **contacto reciente con sarampión**
+      - infección/exposición al **VIH conocida o sospechada**
+      - **estado vacunal** (sobre todo sarampión) y exposición conocida a la **hepatitis B**.
+  - type: "prose"
+    title: "A la exploración, busque"
+    markdown: |
+      - **Choque:** letárgico o inconsciente (valore la conciencia con
+        **AVPU**); manos frías; relleno capilar lento (> 3 s); pulso débil
+        (de bajo volumen) y rápido; presión arterial baja.
+      - **signos de deshidratación**
+      - **palidez palmar intensa**
+      - **edema bilateral con fóvea**
+      - **signos oculares de déficit de vitamina A:** conjuntiva o córnea secas, manchas de
+        Bitot; ulceración corneal; queratomalacia. Los niños con déficit de vitamina A
+        suelen tener **fotofobia** y mantienen los ojos cerrados —
+        explore los ojos con **mucha suavidad** para evitar la rotura corneal.
+      - **signos de localización de infección** — infecciones de oído/garganta, infección
+        cutánea, neumonía
+      - **signos de infección por VIH**
+      - **fiebre** (≥ 37.5 °C) **o hipotermia** (rectal < 35.5 °C)
+      - **úlceras bucales**
+      - **cambios cutáneos del kwashiorkor:** hipo-/hiperpigmentación;
+        descamación; ulceración (miembros, muslos, genitales, ingles, detrás de las
+        orejas); lesiones exudativas (parecidas a quemaduras graves), a menudo con
+        sobreinfección, incluida por Candida.
+  - type: "prose"
+    title: "Prueba del apetito y laboratorio"
+    markdown: |
+      - **Prueba del apetito:** compruebe si el niño tiene apetito ofreciéndole
+        **alimento terapéutico listo para el consumo (ATLC)** — un aprobado/suspenso que decide
+        entre atención ambulatoria u hospitalaria.
+      - **Laboratorio:** mida la **glucemia** (la hipoglucemia es frecuente y
+        conlleva **~4 veces el riesgo de muerte hospitalaria** — trátela de inmediato según el
+        [§7.4.1](topic:who-imci-7-4-1-hypoglycaemia)) y la **Hb o el EVF**
+        (sobre todo si hay palidez palmar intensa).

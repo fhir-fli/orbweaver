@@ -1,0 +1,32 @@
+# translated-from-sha256: 350444594d768198d2c3a11449a7b1616fb050c461fca9f39123cc4195427aa7
+topic:
+  id: "who-imci-9-4-6-inguinal-hernia"
+  title: "Hernia inguinal"
+  list_subtitle: "9.4.6 · tumefacción inguinal · reparación programada"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 (no change)"
+  tags: ["cirugía", "hernia inguinal", "hidrocele", "pediátrico"]
+  aliases:
+  - "Hernia inguinal"
+  - "Hidrocele"
+  category: "medical"
+  page_number: 285
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      **Tumefacción inguinal intermitente y reducible**, que se ve cuando el niño llora
+      o hace fuerza. Aparece donde el **cordón espermático sale del abdomen**
+      (conducto inguinal). Aparece **rara vez en las niñas**.
+
+      Distíngala de un **hidrocele** (líquido alrededor de un testículo por un proceso
+      vaginal permeable) — los hidroceles **se transiluminan** y **no** suelen
+      extenderse hacia el conducto inguinal.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **Hernia inguinal no complicada:** **reparación quirúrgica programada** para prevenir
+        la incarceración.
+      - **Hidrocele:** repárelo si **no se ha resuelto a la edad de 1 año** (los hidroceles
+        no reparados pueden convertirse en hernias inguinales).

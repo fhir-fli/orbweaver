@@ -1,0 +1,25 @@
+# translated-from-sha256: 126fd734bf06486a8ccdfdad0d9c999d786efd6493134401a92f988526f7c5d4
+topic:
+  id: "who-imci-1-5-diagnostic"
+  title: "Consideraciones diagnósticas"
+  list_subtitle: "1.5 · busque la causa de fondo tras estabilizar"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · pending OpenEvidence review"
+  tags: ["diagnóstico diferencial", "diagnóstico", "urgencia", "aiepi", "pediátrico"]
+  aliases:
+  - "Diagnóstico diferencial"
+  category: "medical"
+  page_number: 20
+  blocks:
+  - type: "prose"
+    title: "Tras el tratamiento de urgencia — busque la causa"
+    highlight: true
+    markdown: |
+      Una vez que el niño está **estabilizado** y se ha dado el tratamiento de urgencia,
+      determine la **causa de fondo** para poder dar un tratamiento
+      curativo específico.
+
+      Estas listas y cuadros se **complementan con los capítulos de cada
+      enfermedad**. Siga la presentación que corresponda:
+      - [Problema de la vía aérea o respiratorio grave](topic:who-imci-1-5-1-airway-dx)
+      - [Choque](topic:who-imci-1-5-2-shock-dx)
+      - [Letargia, inconsciencia o convulsiones](topic:who-imci-1-5-3-coma-dx)

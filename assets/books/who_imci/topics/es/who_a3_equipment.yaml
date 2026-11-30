@@ -1,0 +1,49 @@
+# translated-from-sha256: 038232854cce581263ccb20b4bae8b4b9ddd544efc0de6f16b01f5f4c2e45e8a
+topic:
+  id: "who-imci-a3-equipment"
+  title: "Tamaños del material"
+  list_subtitle: "Anexo 3 · material pediátrico según la edad (peso)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013), p.375"
+  tags: ["material", "tubo traqueal", "laringoscopio", "cánula", "sonda nasogástrica", "sonda urinaria", "anexo 3", "cuadro de referencia", "pediátrico"]
+  aliases:
+  - "Tamaños del material"
+  - "Tamaños de los tubos"
+  - "Tamaño del tubo ET"
+  category: "medical"
+  palette:
+    accent: "0xFF5981BF"
+  page_number: 375
+  blocks:
+  - type: "prose"
+    highlight: true
+    markdown: |
+      Tamaños adecuados del material pediátrico **según la edad
+      (el peso) del niño**. Desplace el cuadro lateralmente para leer las cuatro
+      bandas de edad.
+  - type: "table"
+    title: "Material pediátrico según la edad (peso)"
+    layout: "scroll"
+    columns: ["Material", "0–5 meses (3–6 kg)", "6–12 meses (4–9 kg)", "1–3 años (10–15 kg)", "4–7 años (16–20 kg)"]
+    column_widths: [176, 116, 116, 116, 116]
+    rows:
+    - cells: ["**VÍA AÉREA Y RESPIRACIÓN**", "", "", "", ""]
+    - cells: ["Laringoscopio", "Pala recta", "Pala recta", "Macintosh pediátrica", "Macintosh pediátrica"]
+    - cells: ["Tubo traqueal sin balón", "2.5–3.5", "3.5–4.0", "4.0–5.0", "5.0–6.0"]
+    - cells: ["Fiador", "Pequeño", "Pequeño", "Pequeño/mediano", "Mediano"]
+    - cells: ["Sonda de aspiración (Fr)", "6", "8", "10/12", "—"]
+    - cells: ["**CIRCULACIÓN**", "", "", "", ""]
+    - cells: ["Cánula IV", "24/22", "22", "22/18", "20/16"]
+    - cells: ["Catéter venoso central", "20", "20", "18", "18"]
+    - cells: ["**OTRO MATERIAL**", "", "", "", ""]
+    - cells: ["Sonda nasogástrica (Fr)", "8", "10", "10–12", "12"]
+    - cells: ["Sonda urinaria (Fr)", "sonda de alimentación 5", "sonda de alimentación 5 / F8", "Foley 8", "Foley 10"]
+  - type: "prose"
+    title: "Notas"
+    markdown: |
+      - Los tamaños del **tubo traqueal sin balón** son el diámetro interno en mm; una
+        estimación rápida en los niños mayores de 1 año es **(edad en años ÷ 4) + 4**.
+        Tenga preparados uno de medio tamaño mayor y otro menor.
+      - **Fr** = escala French (Charrière) — ambas son equivalentes y dan
+        la **circunferencia** del tubo en milímetros.
+      - Son **tamaños iniciales** según la edad/el peso; ajústelos siempre a cada
+        niño y compruébelos de nuevo tras la colocación.

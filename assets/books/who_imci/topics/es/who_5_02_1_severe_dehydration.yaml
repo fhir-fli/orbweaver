@@ -1,0 +1,127 @@
+# translated-from-sha256: 1f6b8221ffd71d28139ddabe7a8102144c2df787904e8b0a7e446b21af5c3e3e
+topic:
+  id: "who-imci-5-2-1-severe-dehydration"
+  title: "Deshidratación grave (Plan C)"
+  list_subtitle: "5.2.1 · rehidratación IV rápida · Cuadro 13"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["deshidratación grave", "plan C", "líquidos IV", "Ringer lactato", "cólera", "azitromicina", "desnutrición", "SRO", "zinc", "pediátrico"]
+  aliases:
+  - "Plan C de la diarrea"
+  - "Deshidratación grave"
+  category: "medical"
+  page_number: 129
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Diagnostique una **deshidratación grave** si hay **dos o más** signos
+      (Cuadro 12): **letargia/inconsciencia**, ojos hundidos, no puede beber o
+      bebe mal, y un **pliegue cutáneo que regresa muy lentamente (≥ 2 s)**.
+      Estos niños necesitan una **rehidratación IV rápida** con vigilancia estrecha,
+      seguida de rehidratación oral y **zinc** cuando mejoren.
+  - type: "prose"
+    title: "🛑 Desnutrición aguda grave — NO use el Plan C"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **En un niño con desnutrición grave, NO use la pauta rápida del
+      Plan C.** Su corazón no tolera una carga rápida de líquidos — la rehidratación IV
+      enérgica puede precipitar una **insuficiencia cardíaca mortal**. Use la pauta **más lenta y de
+      menor volumen** de la DAG (**ReSoMal** por boca/SNG siempre que sea posible;
+      vía IV con precaución solo en el choque, bolos de ~**10 ml/kg** con
+      revaloración frecuente) — vea el **Capítulo 7** ([Cuadro 8](topic:who-imci-chart8-iv-fluids-sam)).
+  - type: "prose"
+    title: "Tratamiento — inicie la vía IV de inmediato (Plan C)"
+    markdown: |
+      - **Inicie los líquidos IV de inmediato.** Mientras se prepara el goteo, dé **SRO
+        por boca** si el niño puede beber.
+      - Dé **100 ml/kg** de la solución elegida, repartidos como en el Cuadro 13.
+      - Si la vía IV no es posible, rehidrate por **sonda nasogástrica o por boca** con
+        SRO **20 ml/kg/h durante 6 h (total 120 ml/kg)** — revalore cada 1–2 h.
+      - Remita **con urgencia** para tratamiento IV si no puede administrarlo, no puede usar
+        una SNG y el niño no puede beber.
+      - **Alternativa más lenta (solo sin desnutrición):** una **estrategia lenta —
+        100 ml/kg en 8 h sin bolos** — dio resultados similares al Plan C
+        en un ensayo reciente y necesita menos supervisión del personal. **El Plan C sigue siendo
+        el estándar**, pero la estrategia lenta es una opción donde la vigilancia es
+        limitada.
+  - type: "flowchart"
+    variant: "cascade"
+    action_width: 0.55
+    entry:
+      text: "Deshidratación grave — EMPIECE AQUÍ"
+      shape: "stadium"
+    root:
+      decision: "¿Puede administrar líquidos intravenosos (IV) de inmediato?"
+      action_answer: "yes"
+      action:
+        text: "Inicie los líquidos IV de inmediato — 100 ml/kg de Ringer lactato, repartidos como en el Cuadro 13. Si el niño puede beber, dé SRO por boca mientras se prepara el goteo."
+        kind: "procedure"
+      continuation:
+        decision: "¿Hay tratamiento IV disponible cerca (a menos de 30 min)?"
+        action_answer: "yes"
+        action:
+          text: "Remita con urgencia al hospital para tratamiento IV. Si el niño puede beber, dé SRO a la madre y enséñele a darle sorbos frecuentes durante el camino."
+          kind: "referral"
+        continuation:
+          decision: "¿Está formado para usar una sonda nasogástrica para la rehidratación?"
+          action_answer: "yes"
+          action:
+            text: "Rehidrate por sonda con SRO — 20 ml/kg por h durante 6 h (total 120 ml/kg). Revalore cada 1–2 h."
+            kind: "procedure"
+          continuation:
+            decision: "¿Puede beber el niño?"
+            action_answer: "yes"
+            action:
+              text: "Rehidrate por boca con SRO — 20 ml/kg por h durante 6 h (total 120 ml/kg). Revalore cada 1–2 h."
+              kind: "procedure"
+    terminal_action:
+      text: "Remita CON URGENCIA al hospital para tratamiento IV o por sonda nasogástrica."
+      kind: "referral"
+  - type: "prose"
+    title: "Qué líquido IV"
+    callout: true
+    markdown: |
+      **Se prefiere el Ringer lactato (Hartmann)** al suero salino al 0.9% — los cristaloides
+      equilibrados dan **estancias hospitalarias más cortas, mejor corrección del equilibrio
+      ácido-base y menos hipopotasemia** (revisión Cochrane de 2023). Use **suero salino al 0.9% solo si
+      no hay Ringer lactato**. **NO use glucosa (dextrosa) al 5% ni
+      suero salino al 0.18% con dextrosa al 5%** — aumentan el riesgo de **hiponatremia
+      y edema cerebral**.
+  - type: "table"
+    title: "Cuadro 13 · Líquidos IV para un niño con deshidratación grave (100 ml/kg)"
+    column_flex: [3, 4, 4]
+    columns: ["Edad", "Primero dé 30 ml/kg en:", "Luego dé 70 ml/kg en:"]
+    rows:
+    - cells: ["**Lactantes < 12 meses**", "**1 hora**", "**5 horas**"]
+    - cells: ["**≥ 12 meses**", "**30 min**", "**2½ horas**"]
+    - cells: ["**Nota**", "Repita la primera cantidad (30 ml/kg) si el pulso radial sigue siendo débil o no se detecta.", ""]
+  - type: "prose"
+    title: "Vigilancia"
+    markdown: |
+      - Revalore cada **15–30 min** hasta que vuelva un pulso radial fuerte; luego
+        revalore el pliegue cutáneo, la conciencia y la capacidad de beber al menos
+        **cada hora** para confirmar que la hidratación mejora.
+      - Una vez administrado todo el volumen IV, revalore por completo (Cuadro 7):
+        - **sigue grave** → repita la infusión IV (poco habitual)
+        - **ha mejorado pero sigue con algún grado de deshidratación** → pase a **SRO (Plan B)**
+          durante 4 h; fomente la lactancia materna
+        - **sin deshidratación** → siga el **Plan A**; observe ≥ 6 h antes del alta
+          para confirmar que la madre puede mantener la hidratación con SRO.
+      - **Una vez corregida la deshidratación grave, prescriba zinc.**
+  - type: "prose"
+    title: "Cólera"
+    markdown: |
+      Sospeche **cólera** en un niño **> 2 años** con diarrea acuosa aguda
+      y deshidratación grave o choque, si hay cólera en la zona.
+      - **Evalúe y trate la deshidratación** como en otras diarreas agudas.
+      - Dé un **antibiótico oral** al que sean sensibles las cepas locales de **V. cholerae**.
+        De elección ahora: **azitromicina (dosis única de 20 mg/kg, máx.
+        1 g)** en los niños; **doxiciclina (dosis única)** en los niños mayores/
+        adultos; **ciprofloxacino** como alternativa. **La eritromicina
+        y el cotrimoxazol ya no son de elección** (resistencias).
+      - **Prescriba zinc** en cuanto cesen los vómitos.

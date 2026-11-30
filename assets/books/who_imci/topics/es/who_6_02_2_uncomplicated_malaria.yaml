@@ -1,0 +1,126 @@
+# translated-from-sha256: ae54097191a6ff9df7f729fff3400bffbedaca1218cd16911851774915f897cf
+topic:
+  id: "who-imci-6-2-2-uncomplicated-malaria"
+  title: "Malaria no complicada"
+  list_subtitle: "6.2.2 · TCA oral · vivax"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["malaria no complicada", "TCA", "arteméter-lumefantrina", "resistencia a la artemisinina", "cloroquina", "primaquina", "tafenoquina", "G6PD", "vivax", "pediátrico"]
+  aliases:
+  - "Malaria no complicada"
+  category: "medical"
+  page_number: 163
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      La presentación es **muy variable** y puede simular muchas causas de
+      fiebre. Malaria no complicada = **todos** los siguientes:
+      - **fiebre** (≥ 37.5 °C) o antecedente de fiebre
+      - un **frotis de sangre o PDR positivos**
+      - **ningún** signo de malaria grave (alteración de la conciencia, anemia grave
+        EVF < 15% / Hb < 5, hipoglucemia, dificultad respiratoria, ictericia).
+
+      **Pruebe y trate:** confirme la malaria con **frotis o PDR antes de tratar**
+      siempre que haya pruebas disponibles; trate de forma presuntiva **solo** cuando las pruebas
+      realmente no estén disponibles y haya fiebre sin otra causa evidente.
+  - type: "prose"
+    title: "Tratamiento — tratamiento combinado con artemisinina (TCA)"
+    markdown: |
+      Trate P. falciparum con un **TCA de primera línea** según las guías nacionales
+      (un ciclo de 3 días). Opciones y dosis objetivo:
+      - **Arteméter–lumefantrina** (comprimidos de 20/120 mg) — dos veces al día durante
+        3 días, según el peso (cuadro de abajo). **De primera línea en la mayoría de los programas.**
+      - **Artesunato + amodiaquina** — objetivo **4 mg/kg de artesunato +
+        10 mg/kg de amodiaquina una vez al día durante 3 días** (comprimidos de dosis fija
+        25/67.5, 50/135 o 100/270 mg según la banda de peso).
+      - **Artesunato + sulfadoxina–pirimetamina** — artesunato 4 mg/kg una vez
+        al día durante 3 días **más** SP (25 mg/kg de sulfadoxina + 1.25 mg/kg de
+        pirimetamina) **una vez el día 1**.
+      - **Artesunato + mefloquina** — artesunato 4 mg/kg una vez al día durante 3 días
+        **más** mefloquina 25 mg/kg de base repartidos en 2–3 días.
+      - **Dihidroartemisinina + piperaquina** (comprimidos de 40/320 mg), una vez al día
+        durante 3 días. **El objetivo en mg/kg depende del peso** — la exposición a la piperaquina
+        es menor en los niños pequeños, así que una dosis fija en mg/kg los infradosifica
+        (OE 2026-08-30):
+        - **Menos de 25 kg: piperaquina 20 mg/kg/día**, DHA al menos
+          **2.5 mg/kg/día**
+        - **25 kg o más: piperaquina 18 mg/kg/día**, DHA **4 mg/kg/día**
+
+        El texto impreso da una dosis fija de 18 mg/kg, que es la cifra para
+        25 kg o más.
+      - **Artesunato + pironaridina** (Pyramax) — un TCA recomendado por la OMS con
+        alta eficacia donde está surgiendo la resistencia parcial a la artemisinina.
+  - type: "table"
+    title: "Arteméter–lumefantrina (20/120 mg) — dos veces al día durante 3 días"
+    column_flex: [3, 3]
+    columns: ["Peso", "Dosis (cada una de las 2 dosis diarias)"]
+    rows:
+    - cells: ["**5 – < 15 kg**", "1 comprimido"]
+    - cells: ["**15 – 24 kg**", "2 comprimidos"]
+    - cells: ["**> 25 kg**", "3 comprimidos"]
+  - type: "prose"
+    title: "Resistencia parcial a la artemisinina (África Oriental)"
+    callout: true
+    markdown: |
+      Ha surgido **resistencia parcial a la artemisinina** en **África Oriental**
+      (Uganda, Ruanda, Tanzania, Eritrea, Etiopía, RDC) — los marcadores validados de **kelch13**
+      superan el 20% en muchos distritos de Uganda, y **la eficacia de arteméter–
+      lumefantrina ha caído por debajo del 90%** en algunos lugares.
+      - **Vigile los datos locales de eficacia terapéutica** y siga las **guías nacionales
+        de tratamiento** — use **varios TCA de primera línea** donde el
+        programa lo aconseje.
+      - Donde la eficacia de AL esté cayendo, la **dihidroartemisinina–piperaquina** y el
+        **artesunato–pironaridina** han mantenido una eficacia mayor; los **TCA
+        triples** (artemisinina + dos fármacos asociados) se están considerando para proteger
+        los fármacos asociados.
+  - type: "prose"
+    title: "Niños con VIH"
+    callout: true
+    markdown: |
+      Dé un tratamiento antimalárico rápido como arriba, **pero**:
+      - con **zidovudina o efavirenz** → **evite los TCA que contienen amodiaquina**
+      - con profilaxis con **cotrimoxazol** → **evite la sulfadoxina–pirimetamina**.
+  - type: "prose"
+    title: "P. vivax, ovale y malariae"
+    markdown: |
+      Siguen siendo en gran medida **sensibles a la cloroquina** (trate 3 días), seguida
+      de **primaquina durante 14 días** en P. vivax (curación radical de las formas hepáticas).
+      Un TCA (excepto artesunato + SP) también es eficaz.
+      - **Cloroquina** total **25 mg de base/kg** — **10 mg/kg el día 1, 10 mg/kg
+        el día 2, 5 mg/kg el día 3**.
+      - **Curación radical de P. vivax** (elimina los hipnozoítos hepáticos) — una
+        **8-aminoquinoleína**, dosificada según la región:
+        - **Primaquina 0.5 mg/kg/día durante 14 días** es aquí el objetivo (intervalo
+          0.25–0.5; total 3.5–7 mg/kg). Se prefiere el extremo alto para la
+          curación radical en **África Oriental**, y es obligatorio en las cepas de recaída
+          rápida de Asia Oriental y Oceanía. Puede usarse un **ciclo de 7 días (0.5 mg/kg/día)**
+          si la **actividad de G6PD es ≥ 70%**.
+        - **Tafenoquina** — una **dosis única** (donde se disponga) en niños
+          **≥ 2 años** con **actividad de G6PD ≥ 70%** — una gran ventaja
+          para la adherencia.
+        - **La prueba cuantitativa de G6PD es OBLIGATORIA antes de cualquier 8-aminoquinoleína**
+          — estos fármacos causan **hemólisis en el déficit de G6PD**.
+      - **Vivax resistente a la cloroquina** → amodiaquina, mefloquina, o
+        dihidroartemisinina + piperaquina.
+  - type: "prose"
+    title: "Complicación — anemia"
+    markdown: |
+      Determine la Hb/EVF en todo niño con palidez palmar. **Hb 5–9.3 g/dl**
+      (≈ EVF 15–27%) = **anemia moderada**: inicie **hierro y folato** tras el
+      tratamiento antimalárico (omita el hierro en la desnutrición grave hasta la recuperación).
+      - Dé un comprimido diario de **hierro–folato** o jarabe de hierro durante **14 días**; pida
+        a los padres que vuelvan a los 14 días (corregir la anemia lleva 2–4 semanas;
+        las reservas de hierro, 1–3 meses).
+      - Niño **> 1 año** sin mebendazol en los últimos 6 meses → **una dosis
+        de mebendazol 500 mg** por posible anquilostoma/tricocéfalo.
+      - Aconseje sobre una buena alimentación.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Si se trató de forma ambulatoria, pida a la madre que vuelva si la fiebre **persiste
+      a los 3 días**, o antes si empeora. Al volver: compruebe que el niño realmente
+      **tomó la dosis completa** y repita el frotis de sangre.
+      - **No la tomó** → repita el tratamiento.
+      - **La tomó pero el frotis sigue positivo** → trate con un antimalárico de **segunda línea**.
+      - Revalore en busca de **otras causas** de fiebre ([§6.1](topic:who-imci-6-1-fever)).

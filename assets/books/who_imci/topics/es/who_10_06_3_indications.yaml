@@ -1,0 +1,27 @@
+# translated-from-sha256: 43ae8c8183f9ee34be571a36380841242259c69fc899191f5de3f58cb69f85aa
+topic:
+  id: "who-imci-10-6-3-indications"
+  title: "Indicaciones de la transfusión"
+  list_subtitle: "10.6.3 · las cinco indicaciones generales"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cuidados de soporte", "transfusión de sangre", "indicaciones", "pediátrico"]
+  aliases:
+  - "Indicaciones de la transfusión de sangre"
+  category: "medical"
+  page_number: 309
+  blocks:
+  - type: "prose"
+    title: "Cinco indicaciones generales"
+    highlight: true
+    markdown: |
+      1. **Pérdida aguda de sangre** — cuando se ha perdido el **20–30% del volumen sanguíneo total**
+         y el sangrado continúa.
+      2. **Anemia grave.**
+      3. **Choque séptico** — si los líquidos IV no bastan para mantener una
+         circulación adecuada (la transfusión se da **además del** tratamiento antibiótico).
+         **La sangre no es un expansor de volumen de primera línea** — use **cristaloides** para
+         la reanimación inicial (más soporte vasoactivo donde exista); reserve la
+         transfusión para corregir la **anemia o la coagulopatía.**
+      4. Se necesita **sangre total fresca** para aportar **plasma y plaquetas** como
+         factores de coagulación cuando no hay hemoderivados específicos.
+      5. **Exanguinotransfusión** en recién nacidos con **ictericia grave**.

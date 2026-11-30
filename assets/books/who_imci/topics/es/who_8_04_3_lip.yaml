@@ -1,0 +1,49 @@
+# translated-from-sha256: 2d1ec7fcc0ecff63afece94b982a9c4a08634b28d53d202ff342cae4787475f8
+topic:
+  id: "who-imci-8-4-3-lip"
+  title: "Neumonitis intersticial linfoide"
+  list_subtitle: "8.4.3 · NIL (ahora rara) · corticoides solo si hay hipoxia"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "NIL", "neumonitis intersticial linfoide", "pediátrico"]
+  aliases:
+  - "NIL"
+  - "Neumonía intersticial linfocítica"
+  category: "medical"
+  page_number: 245
+  blocks:
+  - type: "prose"
+    title: "Ahora rara en la era del TAR"
+    callout: true
+    markdown: |
+      La NIL era la enfermedad pulmonar crónica más frecuente del VIH pediátrico **antes
+      del TAR**; con el TAR generalizado se ha vuelto **rara** y ahora se ve sobre todo en
+      niños que consultan **tarde** con enfermedad avanzada. En los niños con TAR,
+      la **bronquiolitis obliterante constrictiva** y las **bronquiectasias** son ahora
+      las principales enfermedades pulmonares crónicas — el TAR precoz reduce de forma espectacular la NIL.
+  - type: "prose"
+    title: "A menudo asintomática al principio"
+    highlight: true
+    markdown: |
+      El niño suele estar asintomático al principio, pero más adelante puede tener:
+      - tos persistente, ± dificultad respiratoria
+      - **tumefacción parotídea bilateral**
+      - adenopatías generalizadas persistentes
+      - hepatomegalia y otros signos de insuficiencia cardíaca
+      - **acropaquias**.
+  - type: "prose"
+    title: "Radiografía de tórax"
+    markdown: |
+      Sospeche una NIL si la radiografía de tórax muestra un **patrón intersticial
+      reticulonodular bilateral** — distíngala de la **TB pulmonar** y de las **adenopatías
+      hiliares bilaterales**.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - Dé primero un **tratamiento antibiótico de prueba** para la neumonía bacteriana
+        ([§4.2](topic:who-imci-4-2-pneumonia)) **antes** de iniciar la prednisolona.
+      - Inicie **corticoides solo si** la radiografía muestra una NIL **más** cualquiera de: respiración
+        rápida o difícil, cianosis o **SpO₂ ≤ 90%**.
+      - **Prednisolona oral 1–2 mg/kg/día durante 2 semanas**, y luego en descenso durante
+        2–4 semanas según la respuesta. **Cuidado con reactivar una TB.**
+      - Inicie el **TAR** si aún no está en tratamiento.

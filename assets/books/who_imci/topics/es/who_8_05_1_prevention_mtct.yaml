@@ -1,0 +1,58 @@
+# translated-from-sha256: 0451191a2e670ddf62a7d1cc6b85a820da8be78f03c3a04ad5606c0c8b6c8510
+topic:
+  id: "who-imci-8-5-1-prevention-mtct"
+  title: "Prevención de la TMI"
+  list_subtitle: "8.5.1 · TAR de por vida para todas · DTG · profilaxis del lactante"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "PTMI", "TAR", "dolutegravir", "embarazo", "pediátrico"]
+  aliases:
+  - "Prevención de la transmisión maternoinfantil"
+  category: "medical"
+  page_number: 247
+  blocks:
+  - type: "prose"
+    title: "La mejor prevención = prevenir el VIH materno"
+    highlight: true
+    markdown: |
+      La mejor forma de prevenir la TMI es **prevenir el VIH** en general (sobre todo
+      en las embarazadas) y **prevenir los embarazos no deseados** en las mujeres
+      VIH positivas. Una embarazada infectada por el VIH debe recibir **TAR, atención obstétrica
+      segura, y consejería/apoyo** sobre la alimentación del lactante.
+  - type: "prose"
+    title: "TAR de por vida para todas — la Opción B/B+ está obsoleta"
+    callout: true
+    markdown: |
+      **Inicie el TAR de por vida en toda embarazada con VIH, con independencia de los CD4
+      o del estadio** — este es ahora el **estándar universal**. La antigua distinción entre la **Opción B y la
+      B+** está **obsoleta**: el enfoque de profilaxis solamente y luego suspender
+      ya no se recomienda. Inicie el TAR **de inmediato** tras el diagnóstico (idealmente
+      **antes de la concepción**) — **no hay motivo para esperar a las 14 semanas**.
+  - type: "prose"
+    title: "Pauta materna preferida"
+    markdown: |
+      - **Preferida:** **DTG + TAF/FTC** (o TDF/FTC si no hay TAF);
+        **BIC/TAF/FTC** también es de elección para iniciar en el embarazo.
+      - Las pautas **con ABC** son ahora **alternativas** en el embarazo.
+      - Las pautas **basadas en EFV** **ya no son de elección** — el DTG logra mayor
+        supresión en el parto y menos retraso del crecimiento del lactante (**IMPAACT
+        2010/VESTED**).
+  - type: "prose"
+    title: "Riesgo de transmisión — antes y ahora"
+    markdown: |
+      Sin intervención, el **15–25%** transmite durante el embarazo/el parto y un
+      **5–20% adicional** por la lactancia materna. Con un **TAR que logra una supresión viral
+      mantenida**, la TMI baja al **0.1–0.5%** — uno de los grandes logros de salud
+      pública de la medicina del VIH.
+  - type: "prose"
+    title: "Profilaxis del lactante — estratificada por riesgo"
+    markdown: |
+      Ajuste la profilaxis del lactante a la **carga viral / el tratamiento maternos**:
+      - **Riesgo bajo** (madre con TAR y supresión mantenida): **un solo
+        fármaco** (p. ej., zidovudina o nevirapina) durante **4–6 semanas**.
+      - **Riesgo alto** (CV materna elevada/desconocida, o TAR materno nulo/incompleto):
+        **profilaxis combinada (presuntiva)** durante ~6 semanas.
+
+      **PROMISE-EPI** (Zambia/Burkina Faso) evaluó la **lamivudina prolongada en el lactante**
+      activada por la CV materna en el punto de atención durante la lactancia — transmisión de
+      **0.19 frente a 1.16 por 100 personas-año** — una estrategia emergente a demanda para la
+      eliminación posnatal.

@@ -1,0 +1,130 @@
+# translated-from-sha256: 0b25796db0c65b456b2b2522975eea17ae3b2c27c32512e3ca433792ce00953e
+topic:
+  id: "who-imci-9-3-1-burns"
+  title: "Quemaduras"
+  list_subtitle: "9.3.1 · profundidad · % SC · líquidos guiados por la diuresis"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "quemaduras", "escaldaduras", "reanimación con líquidos", "pediátrico"]
+  aliases:
+  - "Quemaduras"
+  - "Escaldaduras"
+  category: "medical"
+  page_number: 269
+  blocks:
+  - type: "prose"
+    title: "Valore la profundidad y la extensión"
+    highlight: true
+    markdown: |
+      Las quemaduras y escaldaduras tienen una mortalidad alta y pueden causar desfiguración
+      de por vida y trauma psicológico. **¿Qué profundidad?**
+      - **Superficial (1.er grado):** roja, seca, dolorosa; sin ampollas.
+      - **Espesor parcial superficial (2.º):** rosada, húmeda, con ampollas,
+        **muy dolorosa** — cura espontáneamente.
+      - **Espesor parcial profundo (2.º):** moteada roja/blanca, menos sensible —
+        a menudo requiere **escisión e injerto**.
+      - **Espesor total (3.er):** negra o blanca, seca, acartonada, **sin sensibilidad**,
+        **no palidece** a la presión — no se regenera.
+
+      **¿Cuánta extensión?** Use el diagrama de superficie corporal ajustado a la edad (Lund–Browder)
+      — la regla de los nueves es inexacta en los niños (cabeza grande, piernas pequeñas). La
+      **palma del niño ≈ 1%** de la SC total.
+  - type: "prose"
+    title: "% de SC — las zonas que varían con la edad"
+    markdown: |
+      Sume las regiones fijas (cada segmento del brazo ~1–2%, tronco 13% delante / 13% detrás) más
+      las zonas de la cabeza y los miembros inferiores que **varían con la edad**:
+  - type: "table"
+    title: "Superficie corporal (%) según la edad"
+    columns: ["Zona", "0 años", "1 año", "5 años", "10 años"]
+    column_flex: [5, 3, 3, 3, 3]
+    rows:
+    - cells: ["Cabeza (A/D)", "10%", "9%", "7%", "6%"]
+    - cells: ["Muslo (B/E)", "3%", "3%", "4%", "5%"]
+    - cells: ["Pierna (C/F)", "2%", "3%", "3%", "3%"]
+  - type: "prose"
+    title: "A quién ingresar"
+    callout: true
+    markdown: |
+      Ingrese a todos los niños con quemaduras que cubran **> 10% de la superficie corporal**; las
+      que afecten a la **cara, las manos, los pies, el periné y las articulaciones**; las que sean
+      **circunferenciales**; y las que no puedan manejarse de forma ambulatoria.
+      Considere una **lesión por inhalación** — si hay dificultad respiratoria, dé oxígeno y
+      vigile la vía aérea; informe al anestesista de una posible obstrucción de la vía aérea
+      (las quemaduras faciales/por inhalación graves pueden requerir intubación precoz o traqueostomía).
+  - type: "prose"
+    title: "Reanimación con líquidos — ajuste según la diuresis"
+    callout: true
+    markdown: |
+      La reanimación IV formal es para las **quemaduras más extensas** (ABA: **≥ 20% de la SCTQ**; la
+      cifra de ≥ 10% es un umbral de ingreso — no necesariamente de líquidos). Use un
+      **cristaloide isotónico balanceado — Ringer lactato** (añada glucosa al 5% en los
+      niños pequeños; **no use líquidos hipotónicos**).
+      - **Parkland: 4 ml/kg × %SCTQ** en las primeras 24 h — **la mitad en las primeras
+        8 h**, el resto en 16 h. (La fórmula de Brooke modificada usa 2 ml/kg × %SCTQ.) En los niños
+        pequeños, **añada** encima los líquidos de mantenimiento.
+      - La fórmula solo da una **velocidad inicial** — **ajústela según la diuresis**
+        (objetivo **1–1.5 ml/kg/h**), no a un volumen fijo.
+  - type: "prose"
+    title: "Ejemplo práctico — niño de 20 kg, quemadura del 25%"
+    markdown: |
+      El texto impreso hace la aritmética, y merece conservarse: es el
+      cálculo que se hace mal a las 3 de la madrugada.
+
+      - Mantenimiento para 20 kg = **60 ml/h × 24 h = 1440 ml**
+      - Líquido por la quemadura = **4 ml × 20 kg × 25% = 2000 ml**
+      - **Total primeras 24 h = 3440 ml — la mitad, 1720 ml, en las primeras 8 h**
+
+      Recuerde que es una **velocidad inicial**, no un volumen objetivo: ajústela a una
+      diuresis de 1–1.5 ml/kg/h. **Segundas 24 h:** de la mitad a tres cuartos del
+      volumen del primer día.
+  - type: "prose"
+    title: "Cuidado con el exceso de líquidos"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      **La sobrerreanimación ("fluid creep") es un peligro importante** — causa
+      **edema pulmonar, síndrome compartimental y profundización de las
+      quemaduras**. Reduzca la velocidad cuando la diuresis lo permita; puede darse sangre
+      por anemia o quemaduras profundas. **Segundas 24 h:** de la mitad a tres cuartos del
+      volumen del día 1.
+  - type: "prose"
+    title: "Prevenga y trate la infección"
+    markdown: |
+      En todos los casos dé **profilaxis antitetánica**. Limpie la piel intacta con
+      antiséptico sin romperla; si no está intacta, **desbride** y extirpe el
+      tejido necrótico durante los primeros días.
+
+      **Tópicos** (superficiales / de espesor parcial superficial): la **miel** es
+      una opción excelente, basada en la evidencia y **muy disponible, adecuada para los PIBM**,
+      al igual que la **pomada antimicrobiana (bacitracina, mupirocina)**. Los
+      **apósitos de espuma impregnados de plata** más nuevos reducen las curas dolorosas pero son
+      **caros y a menudo no están disponibles** — úselos donde los haya. La **sulfadiazina
+      de plata** retrasa algo la cicatrización (toxicidad para queratinocitos/fibroblastos)
+      así que **ya no es de elección donde hay alternativas**, pero sigue
+      en la **Lista de Medicamentos Esenciales de la OMS** y a menudo es la **opción más práctica
+      disponible** — es totalmente razonable cuando no se dispone de miel ni de pomadas.
+      Las quemaduras pequeñas/en zonas difíciles pueden dejarse al aire, limpias y secas.
+
+      **NO dé profilaxis antibiótica sistémica** — selecciona microorganismos
+      resistentes. Trate solo la infección establecida: **local** (pus, mal olor,
+      celulitis) → **amoxicilina 15 mg/kg por vía oral 3 veces al día + cloxacilina 25 mg/kg
+      por vía oral 4 veces al día**; **septicemia** → **gentamicina 7.5 mg/kg una vez al día +
+      cloxacilina 25–50 mg/kg IM/IV 4 veces al día**. Retire la escara si se sospecha
+      infección por debajo de ella.
+  - type: "prose"
+    title: "Dolor, nutrición, contracturas"
+    markdown: |
+      - **Dolor (multimodal):** paracetamol 10–15 mg/kg cada 6 h **+ ibuprofeno**;
+        si es intenso, **sulfato de morfina 0.05–0.1 mg/kg IV cada 4 h**. Para los
+        **cambios de apósito** use una **analgesia para procedimientos** específica (p. ej.,
+        fentanilo intranasal, o ketamina en las curas mayores).
+      - **Nutrición:** alimente en las primeras 24 h; dieta hipercalórica con proteínas, vitaminas
+        y hierro (omita el hierro al principio en las quemaduras graves). Las quemaduras extensas necesitan
+        ~1.5 veces las calorías y 2–3 veces las proteínas.
+      - **Contracturas:** las cicatrices de quemaduras sobre las superficies flexoras se retraen. Prevénganse con
+        **movilización pasiva** y **férulas que mantengan extendidas las superficies flexoras** (puestas
+        por la noche). Inicie **pronto la fisioterapia/rehabilitación** y fomente
+        el juego.

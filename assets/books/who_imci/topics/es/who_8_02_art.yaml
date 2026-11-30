@@ -1,0 +1,48 @@
+# translated-from-sha256: 037d4d837684a935dc81d6f703c80fc2c8a5d99496393a1601dcfe548cae4660
+topic:
+  id: "who-imci-8-2-art"
+  title: "Tratamiento antirretroviral"
+  list_subtitle: "8.2 · fármacos · cuándo iniciar · efectos adversos · cambios"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "TAR", "antirretroviral", "pediátrico"]
+  aliases:
+  - "TAR"
+  - "Tratamiento antirretroviral"
+  category: "medical"
+  page_number: 232
+  blocks:
+  - type: "prose"
+    title: "Trate a todo niño pequeño en el momento del diagnóstico"
+    highlight: true
+    markdown: |
+      Todos los lactantes y niños infectados por el VIH **< 60 meses** deben iniciar el TAR
+      **de inmediato** una vez diagnosticados, **con independencia** de su estado clínico o
+      inmunológico. Los antirretrovirales no curan el VIH, pero
+      **reducen de forma espectacular la mortalidad y la morbilidad** y mejoran la calidad de
+      vida.
+  - type: "prose"
+    title: "Triple terapia — ahora basada en INI"
+    markdown: |
+      El TAR de primera línea consta de **tres fármacos**: dos INTI más un ancla. El ancla de
+      elección es ahora un **INI — el dolutegravir (DTG)** — en casi todos los niños
+      (vea el [§8.2.1](topic:who-imci-8-2-1-arv-drugs)), en sustitución de las antiguas
+      pautas basadas en INNTI/IP. Las **combinaciones de dosis fija dispersables** (p. ej.,
+      DTG/ABC/3TC, Triumeq PD) son preferibles a los jarabes o los fármacos por separado —
+      favorecen la adherencia, reducen la carga del tratamiento y abaratan el coste.
+
+      Siga las guías nacionales de tratamiento del VIH pediátrico; los principios y las
+      opciones de primera línea son en gran medida los mismos que en los adultos. Tenga en cuenta: una
+      **formulación adecuada** a las dosis apropiadas, una **pauta de dosificación
+      sencilla**, y el **sabor** (y, por tanto, el cumplimiento). Asegúrese de que los
+      padres infectados por el VIH **también accedan al tratamiento**.
+  - type: "prose"
+    title: "Esta sección abarca"
+    markdown: |
+      - [Fármacos antirretrovirales](topic:who-imci-8-2-1-arv-drugs) — las tres
+        clases; pautas de primera línea (Cuadros 24–25).
+      - [Cuándo iniciar](topic:who-imci-8-2-2-when-to-start) — todos los < 60 meses;
+        umbrales de CD4 ≥ 60 meses; TAR con tratamiento antituberculoso.
+      - [Efectos adversos y vigilancia](topic:who-imci-8-2-3-side-effects) —
+        Cuadro 26; SIRI; calendario de vigilancia.
+      - [Cuándo cambiar el tratamiento](topic:who-imci-8-2-4-when-to-change) —
+        sustitución frente a cambio; fracaso terapéutico; segunda línea.

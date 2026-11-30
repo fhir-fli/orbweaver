@@ -1,0 +1,36 @@
+# translated-from-sha256: b55052fe73147ad081e3790728a7d000cf2391691693ef90adf2b4c88d1dfbb7
+topic:
+  id: "who-imci-8-7-4-mouth-care"
+  title: "Cuidado de la boca"
+  list_subtitle: "8.7.4 · limpieza 4 veces al día · muguet · pus"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "cuidado de la boca", "muguet", "paliativo", "pediátrico"]
+  aliases:
+  - "Cuidado de la boca"
+  category: "medical"
+  page_number: 252
+  blocks:
+  - type: "prose"
+    title: "Limpie la boca después de cada comida"
+    highlight: true
+    markdown: |
+      Enseñe a los cuidadores a enjuagar la boca después de cada comida. En las úlceras bucales,
+      limpie **al menos 4 veces al día** con agua limpia o solución salina y un paño
+      limpio enrollado. Aplique **violeta de genciana al 0.25% o al 0.5%** en las llagas. Ante fiebre
+      alta, irritabilidad o dolor, dé **paracetamol**. Puede aliviar dar a chupar hielo picado envuelto en
+      gasa. Si **toma biberón**, aconseje limpiar
+      la tetina con agua antes de cada toma.
+  - type: "prose"
+    title: "Muguet"
+    markdown: |
+      Aplique **gel de miconazol** en las zonas afectadas al menos **3 veces al día durante 5
+      días**, o dé **suspensión de nistatina 1 ml 4 veces al día durante 7 días**, vertiéndola
+      lentamente en la comisura de la boca para que llegue a las zonas afectadas.
+  - type: "prose"
+    title: "Infección bacteriana secundaria"
+    callout: true
+    markdown: |
+      Si hay **pus** por una infección bacteriana secundaria, aplique
+      **pomada de tetraciclina o de cloranfenicol**. Si hay **mal olor**,
+      dé **bencilpenicilina IM (50 000 U/kg cada 6 h)** más **metronidazol
+      oral (7.5 mg/kg cada 8 h) durante 7 días**.

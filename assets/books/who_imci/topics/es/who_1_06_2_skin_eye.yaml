@@ -1,0 +1,35 @@
+# translated-from-sha256: 9740e99a80832906d3641439bdd92840960ad0cba6e8d68f94a9e79ed3b8fab0
+topic:
+  id: "who-imci-1-6-2-skin-eye"
+  title: "Contaminación de piel y ojos"
+  list_subtitle: "1.6.2 · descontamine la piel e irrigue los ojos"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 (no change)"
+  tags: ["intoxicación", "descontaminación cutánea", "irrigación ocular", "corrosivo", "aiepi"]
+  aliases:
+  - "Irrigación ocular"
+  category: "medical"
+  page_number: 29
+  blocks:
+  - type: "prose"
+    title: "Contaminación de la piel"
+    markdown: |
+      - **Retire toda la ropa y los efectos personales** y lave las zonas expuestas
+        con **abundante agua tibia** — use **agua y jabón** para
+        las sustancias oleosas.
+      - Personal: use **guantes y delantal** para evitar la contaminación
+        secundaria.
+      - Guarde la ropa retirada en una **bolsa de plástico transparente que se pueda cerrar**.
+  - type: "prose"
+    title: "Contaminación de los ojos"
+    markdown: |
+      - **Enjuague durante al menos 15 min** con agua limpia corriente, suero salino
+        normal o Ringer lactato. Mantenga el agua de lavado **lejos del otro
+        ojo**. **Es imposible irrigar en exceso un ojo con una quemadura
+        química.**
+      - En las quemaduras por **álcalis** (penetran en profundidad) la irrigación puede necesitar
+        **30–60 min o más**. Si hay papel de pH, **continúe
+        hasta que el pH de la superficie ocular sea 7.0–7.5**.
+      - Las **gotas oftálmicas anestésicas** facilitan la irrigación. **Evierta los párpados**
+        y enjuague todas las superficies.
+      - Explore con **fluoresceína** en busca de lesión corneal; remita con urgencia
+        a **oftalmología** si hay lesión conjuntival/corneal importante.

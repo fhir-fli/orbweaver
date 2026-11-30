@@ -1,4 +1,4 @@
-# WHO licence — GRANTED, request ID 202610340
+# WHO licence — GRANTED, request ID 202610340 (+ Spanish, 202611859)
 
 Granted 2026-09-03 by the WHO Permissions Team. A non-exclusive, worldwide,
 royalty-free, non-transferable, non-sublicensable licence to reproduce the
@@ -76,4 +76,45 @@ appeared in it.
   and if it goes to a public listing it remains free with no advertising and no
   data collection.
 
-Questions go to permissions@who.int with **202610340** in the subject line.
+## Spanish translation — GRANTED 2026-11-29, request ID 202611859
+
+A second licence, on the same terms as above, extends 202610340 to a Spanish
+translation. Granted by the WHO Permissions Team (email to Grey, 2026-11-29).
+Form answers: Will you be translating? **Yes** · Language: **Spanish, Castilian**
+· Type of reuse: Software/Apps · Distribution: as under 202610340 (Play closed
+testing and TestFlight to a named group, free; a later public listing stays free,
+no advertising, no data collection) · Planned date: **10 Dec 2026**.
+
+The grant names AI-assisted translation explicitly, and requires this notice,
+which the credits screen shows verbatim in English (with a Spanish rendering
+after it) in both languages:
+
+> "This translation was prepared with the assistance of artificial intelligence.
+> Translated and adapted from (TITLE), Geneva, World Health Organization (WHO),
+> (Year of publication). WHO is not responsible for the content or accuracy of
+> this translation/adaptation. In the event of any inconsistency between the
+> English and the translation, the original English version shall be the
+> binding and authentic version."
+
+Filled in as: Pocket book of hospital care for children: guidelines for the
+management of common childhood illnesses, 2nd ed. · 2013.
+
+**Clause 3 of the new licence: the translation should be faithful to the
+original.** Our edits to the English (logged in each topic file header) were
+disclosed under 202610340 and carry into the Spanish; the notice says
+"translated and adapted".
+
+🛑 **Release gate, from our own request:** "Dosing pages will be reviewed by a
+Spanish-speaking clinician before release." The licence terminates if a
+representation in the request becomes false, so WHO Spanish ships in no store
+build until that review is done.
+
+🛑 **Not covered: the web.** Neither licence lists web distribution. The WHO web
+page was taken down 2026-11-29 (fhir_fli_documentation #50), and
+tool/publish_playground.sh keeps WHO files out of the playground build.
+
+🛑 **No WHO text to a hosted model's free tier.** Clause 6 of 202610340 forbids
+releasing the material into public LLMs. tool/l10n/second_read.py (Gemini API)
+skips WHO pages for that reason.
+
+Questions go to permissions@who.int with **202610340** (or **202611859** for the Spanish) in the subject line.

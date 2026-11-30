@@ -1,0 +1,64 @@
+# translated-from-sha256: 8afa7ce10b2ddfcb30b41e8010fd7849856a8fc272c5173faef858aab352c507
+topic:
+  id: "who-imci-11-1-monitoring-procedures"
+  title: "Procedimientos de vigilancia"
+  list_subtitle: "11.1 · revise con regularidad · PEWS donde sea factible · escale"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["vigilancia", "evolución", "atención hospitalaria", "pediátrico"]
+  aliases:
+  - "Procedimientos de vigilancia"
+  - "Vigilancia de la evolución del niño"
+  category: "medical"
+  page_number: 319
+  blocks:
+  - type: "prose"
+    title: "Lo que el personal de salud debe saber"
+    highlight: true
+    markdown: |
+      Para que la vigilancia sea eficaz, el personal de salud debe conocer:
+      - la **administración correcta** del tratamiento,
+      - la **evolución esperada** del niño,
+      - los posibles **efectos adversos** del tratamiento,
+      - las **complicaciones** que pueden surgir y **cómo identificarlas**,
+      - posibles **diagnósticos alternativos** en un niño que no responde al
+        tratamiento.
+  - type: "prose"
+    title: "Revise con regularidad, registre, analice"
+    markdown: |
+      Los niños tratados en el hospital deben **revisarse con regularidad**, para que cualquier
+      **deterioro, complicación o error** en la administración del tratamiento
+      se identifique **con prontitud**. La **frecuencia** de la vigilancia depende de la
+      **gravedad y la naturaleza** de la enfermedad (vea las secciones correspondientes de
+      los capítulos 3–8).
+
+      **Registre los detalles** del estado y la evolución del niño para que puedan ser
+      **revisados por otro personal**. Un profesional de salud de mayor rango responsable de la
+      atención del niño, con autoridad para cambiar el tratamiento, debe **supervisar los
+      registros** y examinar al niño con regularidad.
+
+      Los niños **gravemente enfermos** deben ser **vistos por un médico** (u
+      otro profesional de salud de mayor rango) **poco después del ingreso** — una oportunidad
+      para fomentar la comunicación entre las familias y el personal del hospital.
+  - type: "prose"
+    title: "Use una escala pediátrica de alerta temprana"
+    callout: true
+    markdown: |
+      Donde sea factible, use una **escala pediátrica de alerta temprana (PEWS) validada** para
+      estandarizar la vigilancia y **desencadenar la escalada** antes de que el niño
+      se deteriore. La sencilla **PEWS de 6 variables para entornos con recursos limitados
+      (PEWS-RL)** está validada para hospitales de primer nivel de referencia (alta sensibilidad para
+      identificar a los niños en riesgo). Una puntuación en aumento debe llevar a una **observación
+      más frecuente y a la revisión por personal de mayor rango.**
+  - type: "prose"
+    title: "AVPU — y sus equivalentes en la GCS"
+    markdown: |
+      **AVPU** (Alerta / responde a la Voz / responde al Dolor / no responde) es
+      sencilla, rápida y apropiada para entornos con recursos limitados. Equivalentes aproximados
+      en la **escala de coma de Glasgow** como referencia:
+      - **A (alerta)** ≈ GCS **14–15**,
+      - **V (responde a la voz)** ≈ GCS **11–13**,
+      - **P (responde al dolor)** ≈ GCS **7–10**,
+      - **U (no responde)** ≈ GCS **3–6**.
+
+      Un niño en **P o U** tiene una alteración grave de la conciencia — proteja la
+      vía aérea y busque ayuda urgente.

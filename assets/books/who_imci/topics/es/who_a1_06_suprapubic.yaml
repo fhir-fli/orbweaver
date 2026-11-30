@@ -1,0 +1,38 @@
+# translated-from-sha256: 5be67d180b1027591442a463834efa9a1aea60eb15b58c3a70a31f239321091b
+topic:
+  id: "who-imci-a1-6-suprapubic"
+  title: "Punción suprapúbica"
+  list_subtitle: "A1.6 · muestra de orina no contaminada"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + POCUS / AAP UTI"
+  tags: ["procedimientos", "punción suprapúbica", "orina", "ivu", "ecografía", "anexo 1", "pediátrico"]
+  aliases:
+  - "Punción suprapúbica"
+  - "Punción vesical"
+  category: "medical"
+  page_number: 350
+  blocks:
+  - type: "prose"
+    title: "Técnica"
+    highlight: true
+    markdown: |
+      - **Use la guía ecográfica cuando sea posible** — confirma que la vejiga está
+        llena y guía la aguja, aumentando el éxito de ~60% a ~97%.
+      - Aspire a una profundidad de **3 cm** en la **línea media**, en el
+        **pliegue transversal proximal por encima del pubis**, con una **aguja de
+        calibre 23** en **condiciones estériles**.
+      - La vejiga se punciona en la **línea media, justo por encima de la
+        sínfisis** — introduzca la aguja **perpendicular a la pared abdominal** (≈
+        **10–20° respecto a la vertical** dada la curvatura del cuerpo).
+      - Hágalo **solo en un niño con la vejiga llena**, confirmada por
+        **percusión** (o ecografía).
+      - **No use bolsas colectoras** para obtener una muestra para cultivo — las muestras
+        de bolsa tienen una tasa de cultivos **falsamente positivos del 88–99%**.
+      - Tenga un **frasco de orina limpio preparado** por si el niño orina
+        durante el procedimiento.
+  - type: "prose"
+    title: "Alternativa — sondaje uretral"
+    markdown: |
+      El **sondaje uretral** es una forma **igual de aceptable** de
+      obtener una muestra de orina no contaminada en un niño que no controla esfínteres,
+      y es una buena alternativa cuando **no hay ecografía** para
+      confirmar que la vejiga está llena.

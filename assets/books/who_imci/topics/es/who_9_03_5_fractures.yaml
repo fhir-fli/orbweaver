@@ -1,0 +1,68 @@
+# translated-from-sha256: b1c7b82415a4f3dc0998a82abad2d595facb86e2ce9fcc6cf1557ac84447d7d4
+topic:
+  id: "who-imci-9-3-5-fractures"
+  title: "Fracturas"
+  list_subtitle: "9.3.5 · abierta = cefazolina · férula · tracción · explore los nervios"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "fracturas", "ortopédico", "tracción", "férula", "pediátrico"]
+  aliases:
+  - "Fracturas"
+  - "Fractura supracondílea"
+  category: "medical"
+  page_number: 275
+  blocks:
+  - type: "prose"
+    title: "Los niños consolidan bien si están alineadas"
+    highlight: true
+    markdown: |
+      Los niños consolidan bien las fracturas si los huesos están **bien alineados**.
+      Diagnóstico: dolor, tumefacción, deformidad, crepitación, movilidad anormal, pérdida de
+      función. Las fracturas pueden ser **cerradas** (piel intacta) o **abiertas** (piel
+      herida) — las fracturas abiertas pueden causar una **infección ósea** grave; sospeche
+      una fractura abierta si hay una herida asociada.
+  - type: "prose"
+    title: "Principios del tratamiento"
+    markdown: |
+      Pregúntese: **¿hay una fractura?** y **¿de qué hueso?** (exploración clínica o radiografía).
+      - **Remita para valoración** por un cirujano con experiencia en cirugía pediátrica las
+        fracturas complicadas — desplazadas, que afectan a los cartílagos de crecimiento, o abiertas.
+      - **Las fracturas abiertas necesitan antibióticos lo antes posible (en 1 h):** una
+        **cefalosporina de primera generación — cefazolina** es de primera línea, según el
+        **grado de Gustilo** y mantenida solo **≤ 24 h tras el cierre de la herida** (añada
+        cobertura de gramnegativos/anaerobios en las heridas muy contaminadas o de tipo
+        III). Donde no hay cefazolina, la cloxacilina ± gentamicina es un
+        sustituto razonable. Combínela con un **desbridamiento meticuloso** y
+        lavado para prevenir la osteomielitis (vea el
+        [§9.3.6](topic:who-imci-9-3-6-wound-care)).
+      - Asegúrese de que la **profilaxis antitetánica** está al día.
+  - type: "prose"
+    title: "Férulas y tracción"
+    markdown: |
+      - **Férula posterior:** para las lesiones de los miembros superiores/inferiores — envuelva con un
+        almohadillado blando, y luego yeso para mantener una posición neutra, sujeto con una
+        venda elástica. **Vigile el relleno capilar y la temperatura de los dedos** para que
+        la férula no apriete demasiado.
+      - **Cabestrillo** para sostener un brazo lesionado.
+      - **Tracción cutánea / tracción de Bryant** en las fracturas de fémur (Bryant en un
+        niño < 3 años; compruebe la circulación y el calor de los pies cada pocas horas).
+        La tracción cutánea es adecuada para las fracturas diafisarias de fémur en niños de **3–15 años**.
+  - type: "prose"
+    title: "Fractura supracondílea — vigile la arteria"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Una complicación clave es la **compresión de la arteria braquial en el codo**.
+      Valore el flujo sanguíneo de la mano: si la arteria está obstruida, la mano está
+      **fría, con relleno capilar lento y sin pulso radial** — **la reducción debe
+      hacerse con urgencia**. Reduzca con tracción, flexione el codo, aplique una férula posterior,
+      y compruebe la posición en la radiografía.
+
+      **Explore también los nervios** — el **nervio interóseo anterior** (pruebe
+      el signo del "OK" / flexión de la IF del pulgar + la IFD del índice) es el **que se lesiona
+      con más frecuencia**; explore también la función de los nervios **mediano, cubital y radial**.
+      Las fracturas desplazadas suelen requerir **reducción cerrada y fijación
+      percutánea con agujas** — la **profilaxis antibiótica sistemática NO está indicada** en la fijación
+      cerrada con agujas.

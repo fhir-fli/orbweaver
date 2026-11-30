@@ -29,11 +29,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import segments  # noqa: E402
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
-# who_imci is left out on purpose. WHO licence 202610340 (WHO-LICENCE.md) grants
-# reproduction in English only: the form says "Translating: No". Translate it
-# only after WHO grants a translation licence, and record that grant first.
-BOOKS = ['calculators', 'protocolbook', 'wvems']
-UNLICENSED = {'who_imci': 'WHO licence 202610340 does not cover translation (WHO-LICENCE.md)'}
+# who_imci: licence 202610340 (English) did not cover translation; licence
+# 202611859, granted 2026-11-29, covers AI-assisted Spanish (WHO-LICENCE.md).
+# A book whose licence excludes translation goes in UNLICENSED with the reason.
+BOOKS = ['calculators', 'protocolbook', 'wvems', 'who_imci']
+UNLICENSED = {}
 LOG = os.path.join(REPO, 'tool', 'l10n', 'es_progress.tsv')
 
 

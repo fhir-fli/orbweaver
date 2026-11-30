@@ -1,0 +1,68 @@
+# translated-from-sha256: dc96b60b4cde04370856d2708c422f1b690344c01ee68500e8d3f3bcaa723b1c
+topic:
+  id: "who-imci-3-14-drug-doses"
+  title: "Dosis de fármacos neonatales"
+  list_subtitle: "3.14 · dosis por franja de peso (desplace →)"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (ceftriaxone + caffeine notes)"
+  tags: ["dosis de fármacos", "recién nacido", "bajo peso al nacer", "antibióticos", "tabla de referencia", "pediátrico"]
+  aliases:
+  - "Dosis neonatales"
+  - "Dosis de fármacos"
+  category: "medical"
+  page_number: 69
+  blocks:
+  - type: "prose"
+    title: "Cómo usar esta tabla"
+    highlight: true
+    markdown: |
+      Dosis de los fármacos frecuentes en recién nacidos y lactantes de bajo peso al nacer.
+      - Las columnas son **franjas de peso en kg** — **desplace la tabla hacia los lados** para
+        verlas todas.
+      - Los valores de las celdas son el **volumen (o fracción de comprimido) por dosis**;
+        la reconstitución figura en la columna **Presentación**.
+      - **Los intervalos son aproximados** — cuando el fármaco indica **calcule la
+        dosis exacta**, calcúlela a partir del peso exacto del lactante.
+  - type: "table"
+    title: "Dosis por franja de peso"
+    layout: "scroll"
+    columns: ["Fármaco", "Dosis", "Presentación", "1–1.5", "1.5–2", "2–2.5", "2.5–3", "3–3.5", "3.5–4", "4–4.5"]
+    column_widths: [104, 156, 150, 70, 70, 70, 70, 70, 70, 70]
+    rows:
+    - cells: ["**Aminofilina** (apnea)", "Carga 6 mg/kg oral o IV en 30 min. No se usa habitualmente en lactantes a término.", "Vial de 250 mg/10 ml; diluya la dosis de carga a 5 ml, adminístrela en 15–30 min", "0.6 ml", "0.8 ml", "1.0 ml", "—", "—", "—", "—"]
+    - cells: ["", "Mant. (sem 1): 2.5 mg/kg oral cada 12 h", "", "0.1–0.15 ml", "0.15–0.20 ml", "0.20–0.25 ml", "—", "—", "—", "—"]
+    - cells: ["", "Mant. (sem 2–4): 4 mg/kg oral cada 12 h", "", "0.15–0.2 ml", "0.25–0.3 ml", "0.30–0.4 ml", "—", "—", "—", "—"]
+    - cells: ["**Ampicilina**", "50 mg/kg IM/IV — sem 1 cada 12 h; sem 2–4 cada 8 h", "Vial de 250 mg + 1.3 ml de agua → 250 mg/1.5 ml", "0.3–0.6 ml", "0.6–0.9 ml", "0.9–1.2 ml", "1.2–1.5 ml", "1.5–2.0 ml", "2.0–2.5 ml", "2.5–3.0 ml"]
+    - cells: ["**Ampicilina** (MENINGITIS, a término)", "50 mg/kg IM/IV — sem 1 cada 8 h; sem 2–4 cada 6 h (150→200 mg/kg/día). Prematuro ≤ 34 sem en la semana 1: cada 12 h (100 mg/kg/día)", "", "mismos volúmenes que arriba", "", "", "", "", "", ""]
+    - cells: ["**Citrato de cafeína**", "Carga 20 mg/kg oral (o IV en 30 min)", "Calcule la dosis exacta", "20–30 mg", "30–40 mg", "40–50 mg", "50–60 mg", "60–70 mg", "70–80 mg", "80–90 mg"]
+    - cells: ["", "Mant. 5 mg/kg al día oral (o IV en 30 min)", "", "5–7.5 mg", "7.5–10 mg", "10–12.5 mg", "12.5–15 mg", "15–17.5 mg", "17.5–20 mg", "20–22.5 mg"]
+    - cells: ["**Cefotaxima**", "50 mg/kg IV — prematuro cada 12 h; sem 1 cada 8 h; sem 2–4 cada 6 h", "Vial de 500 mg + 2 ml de agua → 250 mg/ml", "0.3 ml", "0.4 ml", "0.5 ml", "0.6 ml", "0.7 ml", "0.8 ml", "0.9 ml"]
+    - cells: ["**Ceftriaxona** (meningitis)", "50 mg/kg IV cada 12 h", "Vial de 1 g + 9.6 ml de agua → 1 g/10 ml", "0.5–0.75 ml", "0.75–1 ml", "1–1.25 ml", "1.25–1.5 ml", "1.5–1.75 ml", "1.75–2 ml", "2–2.5 ml"]
+    - cells: ["", "100 mg/kg IM/IV una vez al día", "", "1–1.5 ml", "1.5–2 ml", "2–2.5 ml", "2.5–3 ml", "3–3.5 ml", "3.5–4 ml", "4–4.5 ml"]
+    - cells: ["", "Pus en el ojo: 25–50 mg/kg IM/IV una vez (máx. 250 mg)", "", "—", "—", "—", "—", "—", "—", "—"]
+    - cells: ["**Cloxacilina**", "25–50 mg/kg/dosis — sem 1 cada 12 h; sem 2–4 cada 8 h. A 25 mg/kg:", "Vial de 250 mg + 1.3 ml de agua → 250 mg/1.5 ml", "0.15–0.3 ml", "0.3–0.5 ml", "0.5–0.6 ml", "0.6–0.75 ml", "0.75–1.0 ml", "1.0–1.25 ml", "1.25–1.5 ml"]
+    - cells: ["", "A 50 mg/kg:", "", "0.3–0.6 ml", "0.6–0.9 ml", "0.9–1.2 ml", "1.2–1.5 ml", "1.5–2.0 ml", "2–2.5 ml", "2.5–3.0 ml"]
+    - cells: ["**Gentamicina**", "Sem 1: BPN 3 mg/kg una vez al día; peso normal 5 mg/kg una vez al día IM/IV", "Vial de 20 mg/2 ml; o 80 mg/2 ml diluido a 8 ml → 10 mg/ml", "0.3–0.5 ml", "0.5–0.6 ml", "0.6–0.75 ml", "1.25–1.5 ml", "1.5–1.75 ml", "1.75–2 ml", "2–2.25 ml"]
+    - cells: ["", "Sem 2–4: 7.5 mg/kg una vez al día IM/IV", "", "0.75–1.1 ml", "1.1–1.5 ml", "1.5–1.8 ml", "1.8–2.2 ml", "2.2–2.6 ml", "2.6–3.0 ml", "3.0–3.3 ml"]
+    - cells: ["**Kanamicina**", "20 mg/kg IM/IV (dosis única para el pus ocular)", "Vial de 2 ml → 125 mg/ml", "0.2–0.3 ml", "0.3–0.4 ml", "0.4–0.5 ml", "0.5–0.6 ml", "0.6–0.7 ml", "0.7–0.8 ml", "0.8–1.0 ml"]
+    - cells: ["**Naloxona**", "0.1 mg/kg", "Vial de 0.4 mg/ml", "0.25 ml", "0.25 ml", "0.5 ml", "0.5 ml", "0.75 ml", "0.75 ml", "1 ml"]
+    - cells: ["**Bencilpenicilina**", "50 000 U/kg — sem 1 cada 12 h; sem 2–4+ cada 6 h", "Vial de 600 mg (1 000 000 U) + 1.6 ml de agua → 500 000 U/ml", "0.2 ml", "0.2 ml", "0.3 ml", "0.5 ml", "0.5 ml", "0.6 ml", "0.7 ml"]
+    - cells: ["**Bencilpenicilina benzatínica**", "50 000 U/kg IM una vez al día", "Vial de 1 200 000 U + 4 ml de agua", "0.2 ml", "0.3 ml", "0.4 ml", "0.5 ml", "0.6 ml", "0.7 ml", "0.8 ml"]
+    - cells: ["**Bencilpenicilina procaína**", "50 000 U/kg IM una vez al día", "Vial de 3 g (3 000 000 U) + 4 ml de agua", "0.1 ml", "0.15 ml", "0.2 ml", "0.25 ml", "0.3 ml", "0.3 ml", "0.35 ml"]
+    - cells: ["**Fenobarbital**", "Carga 20 mg/kg IM/IV u oral (comprimidos de 30 mg)", "Vial de 200 mg/ml + 4 ml de agua (calcule la dosis exacta para la inyección)", "½", "¾", "1", "1¼", "1½", "1¾", "2"]
+    - cells: ["", "Mant. 5 mg/kg/día oral (comprimidos de 30 mg)", "", "¼", "¼", "½", "½", "½", "¾", "¾"]
+  - type: "prose"
+    title: "Notas"
+    markdown: |
+      - **Gentamicina:** para usar un vial de **80 mg/2 ml**, dilúyalo a 8 ml con
+        agua estéril (**10 mg/ml**), y use exactamente las mismas dosis que
+        arriba. El salto de la semana 1 entre las columnas de 2–2.5 kg y 2.5–3 kg es
+        real — los lactantes más pequeños (de bajo peso al nacer) reciben **3 mg/kg**, y los más grandes
+        (de peso normal) **5 mg/kg**.
+      - **Aminofilina, citrato de cafeína, fenobarbital (inyectable):**
+        **calcule la dosis exacta** a partir del peso del lactante en lugar de
+        leer un intervalo. Con el **citrato de cafeína**, no supere un
+        **mantenimiento de 10 mg/kg/día**.
+      - **Ceftriaxona:** evítela en los lactantes **≤ 28 días** — desplaza la
+        bilirrubina (riesgo de kernícterus) y forma precipitados mortales con los
+        **líquidos IV que contienen calcio**. Use **cefotaxima** en su lugar
+        ([§3.9](topic:who-imci-3-9-meningitis)).

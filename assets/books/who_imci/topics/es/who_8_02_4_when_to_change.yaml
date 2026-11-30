@@ -1,0 +1,72 @@
+# translated-from-sha256: facad95872d41448f59b4acb6bff8056caecfdc3300b51865de5c6ed5cd8ef83
+topic:
+  id: "who-imci-8-2-4-when-to-change"
+  title: "Cuándo cambiar el tratamiento"
+  list_subtitle: "8.2.4 · sustituir frente a cambiar · fracaso por CV · segunda línea"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "TAR", "fracaso terapéutico", "segunda línea", "carga viral", "pediátrico"]
+  aliases:
+  - "Fracaso del TAR"
+  - "TAR de segunda línea"
+  category: "medical"
+  page_number: 238
+  blocks:
+  - type: "prose"
+    title: "Sustituir frente a cambiar — dos cosas distintas"
+    highlight: true
+    markdown: |
+      - **Sustituir** = reemplazar un **fármaco tóxico** por otro de la **misma
+        clase** (la pauta sigue funcionando).
+      - **Cambiar** = pasar **toda la pauta** a la segunda línea por un
+        **fracaso terapéutico**.
+  - type: "prose"
+    title: "Cuándo sustituir (por toxicidad)"
+    markdown: |
+      Sustituya cuando un efecto tóxico pueda atribuirse a un fármaco identificable — limite
+      las sustituciones a:
+      - **toxicidad grave o potencialmente mortal** — síndrome de Stevens-Johnson,
+        hepatotoxicidad grave, efectos hematológicos graves.
+      - **interacción farmacológica** (p. ej., la rifampicina de la TB que interfiere con la pauta).
+      - **posible falta de adherencia** si el niño no tolera la pauta.
+  - type: "prose"
+    title: "Cuándo cambiar (fracaso terapéutico)"
+    markdown: |
+      El fracaso del TAR puede deberse a **mala adherencia**, **niveles insuficientes del fármaco**,
+      **resistencia** o **potencia insuficiente**. Antes de decidir que una pauta está
+      fracasando, asegúrese de: **≥ 24 semanas** con la pauta, **adherencia óptima**, tratamiento de
+      cualquier infección oportunista, **descarte del SIRI**, y que el niño esté
+      **adecuadamente nutrido**.
+  - type: "prose"
+    title: "Definición del fracaso — primero la carga viral"
+    callout: true
+    markdown: |
+      **La carga viral es el criterio preferido.** Use los criterios clínicos/inmunológicos
+      solo donde no haya CV.
+      - **Fracaso virológico:** **CV > 1000 copias/ml** persistente tras ≥ 24
+        semanas, en dos mediciones consecutivas en 3 meses, con adherencia.
+      - **Fracaso clínico:** evento nuevo/recurrente de **estadio 4 de la OMS** tras ≥ 24
+        semanas de TAR.
+      - **Fracaso inmunológico:** CD4 **< 200** o **< 10%** (niño < 5 años); o
+        CD4 **< 100/mm³** persistentes (niño > 5 años).
+  - type: "prose"
+    title: "Segunda línea — la era del DTG"
+    markdown: |
+      Cambie **toda la pauta**, manteniendo una **base de INTI optimizada**. El
+      ensayo **CHAPAS-4** (919 niños) halló que **TAF/FTC fue superior** a la
+      base estándar con ABC o ZDV (diferencia ajustada de **+6.3 puntos porcentuales** en la
+      supresión viral), y confirmó el DTG como ancla eficaz de segunda línea.
+  - type: "table"
+    title: "Cuadro 27 · Pautas de segunda línea (actualizado)"
+    columns: ["Primera línea que fracasa", "Cambiar a"]
+    column_flex: [5, 5]
+    rows:
+    - cells: ["Basada en DTG", "IP potenciado (DRV/r preferido ≥ 3 años; LPV/r o ATV/r si es más pequeño) + base de INTI optimizada"]
+    - cells: ["Basada en INNTI (antigua)", "DTG + base de INTI optimizada (se prefiere TAF/FTC)"]
+    - cells: ["Basada en IP (antigua)", "DTG + base de INTI optimizada (se prefiere TAF/FTC)"]
+  - type: "prose"
+    title: "Nota"
+    markdown: |
+      Cuando el ancla que fracasa es el DTG, es posible la resistencia — un **IP potenciado
+      (DRV/r)** es el ancla duradera de segunda línea. Combine siempre la nueva ancla con
+      una **base de INTI optimizada** (se prefiere TAF/FTC según CHAPAS-4), guiada por
+      las pruebas de resistencia donde las haya.

@@ -1,0 +1,106 @@
+# translated-from-sha256: ab9fa136e9a6b8593dc7c25da3af6bd40097a0fd859ddab1237c542f42020d34
+topic:
+  id: "who-imci-4-5-1-bronchiolitis"
+  title: "Bronquiolitis"
+  list_subtitle: "4.5.1 · viral · < 2 años · oxígeno, soporte"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["bronquiolitis", "vrs", "sibilancias", "oxígeno", "cnaf", "nirsevimab", "lactante", "respiratorio", "pediátrico"]
+  aliases:
+  - "Bronquiolitis"
+  category: "medical"
+  page_number: 94
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una **infección viral de las vías respiratorias bajas**, típicamente más grave en los
+      lactantes pequeños, que se presenta en epidemias anuales, con obstrucción de las vías aéreas y
+      sibilancias — causada con mayor frecuencia por el **virus respiratorio sincitial (VRS)**.
+      Puede haber sobreinfección bacteriana. El manejo de la bronquiolitis con
+      respiración rápida o dificultad respiratoria es similar al de la neumonía. Los episodios
+      de sibilancias pueden repetirse durante meses, pero acaban por cesar.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **sibilancias que no se alivian** con hasta 3 dosis de un broncodilatador
+        de acción rápida
+      - **hiperinsuflación** del tórax con aumento de la resonancia a la percusión
+      - **tiraje subcostal**
+      - crepitantes finos y sibilancias a la auscultación
+      - dificultad para alimentarse/mamar por la dificultad respiratoria
+      - **secreción nasal** que puede causar una obstrucción nasal grave
+  - type: "prose"
+    title: "Cuándo ingresar"
+    markdown: |
+      La mayoría de los niños pueden tratarse **en casa**. **Ingrese** a los que tengan cualquier signo
+      de neumonía grave:
+      - **SpO₂ < 90%** o cianosis central
+      - **apnea** o antecedente de apnea
+      - incapacidad para mamar/beber, o vomita todo
+      - convulsiones, letargia o inconsciencia
+      - boqueo y quejido (sobre todo en lactantes pequeños)
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Oxígeno** para todos los que tengan dificultad respiratoria grave o **SpO₂ < 90%**
+        — cánulas nasales o catéter ([Cuadro 5](topic:who-imci-chart5-oxygen));
+        control de enfermería cada 3 h.
+      - **Antibióticos solo si hay signos de neumonía:**
+        - en casa — **amoxicilina 40 mg/kg dos veces al día durante 5 días** (solo si hay
+          respiración rápida + tiraje subcostal)
+        - neumonía grave — **ampicilina 50 mg/kg** (o bencilpenicilina
+          50 000 U/kg) IM/IV cada 6 h ≥ 5 días **+ gentamicina 7.5 mg/kg** una vez
+          al día ≥ 5 días
+      - **Soporte:** paracetamol para la fiebre que causa malestar ≥ 39 °C; líquidos de
+        mantenimiento (evite la sobrehidratación), fomente la lactancia materna; alimentación por SNG si
+        no puede mantener el aporte; aspiración nasal suave si hay obstrucción.
+      - Si la hipoxemia persiste con cánulas estándar, la **cánula nasal de alto flujo
+        (CNAF)** — donde la haya — es la escalada preferida antes de la CPAP.
+  - type: "prose"
+    title: "Qué NO usar"
+    callout: true
+    markdown: |
+      La bronquiolitis es esencialmente una enfermedad de **cuidados de soporte**. Lo siguiente
+      **no se recomienda** — nada de ello acorta la enfermedad ni cambia el resultado,
+      y cada uno conlleva costo o daño (AAP 2014; Cochrane):
+      - **broncodilatadores** (salbutamol, adrenalina) — sin beneficio; ya no se
+        aconseja de rutina una prueba breve
+      - **corticoides** (nebulizados o sistémicos)
+      - **suero salino hipertónico nebulizado** (en el ámbito hospitalario agudo)
+      - **fisioterapia respiratoria**
+      - **antibióticos** — solo si hay signos reales de neumonía (arriba)
+
+      La atención consiste en **oxígeno, apoyo con líquidos/alimentación y aspiración nasal**, escalando
+      a CNAF/CPAP si aparece insuficiencia respiratoria.
+  - type: "prose"
+    title: "Vigilancia y complicaciones"
+    markdown: |
+      Valoración de enfermería **cada 3–6 h**, del médico al menos una vez al día; vigile la
+      **insuficiencia respiratoria** (hipoxia y dificultad crecientes → agotamiento).
+      Si el niño no responde al oxígeno o empeora de repente, haga una **radiografía
+      de tórax** para descartar un **neumotórax**. Un **neumotórax a tensión** con dificultad
+      grave y desplazamiento mediastínico requiere una **toracocentesis con aguja
+      inmediata**, y luego un drenaje torácico con sello de agua. Considere la **CPAP**
+      si aparece insuficiencia respiratoria.
+  - type: "prose"
+    title: "Control de infecciones, alta y seguimiento"
+    markdown: |
+      La bronquiolitis es **muy contagiosa** para otros niños del hospital —
+      lavado de manos entre pacientes, aislamiento si es posible (con observación estrecha),
+      y durante las epidemias restrinja las visitas de familiares con síntomas de IVRA.
+      **Dé el alta** cuando la dificultad respiratoria y la hipoxemia se hayan resuelto,
+      no haya apnea, y el lactante se alimente bien. La tos y las sibilancias pueden
+      persistir hasta **3 semanas**; mientras esté bien, se alimente y no tenga dificultad/apnea,
+      no necesita antibióticos. **Desaconseje el tabaquismo** (riesgo de bronquiolitis
+      recurrente).
+  - type: "prose"
+    title: "Prevención (donde exista)"
+    markdown: |
+      El **nirsevimab**, un anticuerpo monoclonal de acción prolongada, administrado en una sola dosis IM
+      antes o durante la temporada del VRS protege a los lactantes frente a la bronquiolitis grave
+      por VRS y ya se recomienda para todos los lactantes en un número creciente
+      de países (una alternativa/sucesor del palivizumab, que se reservaba
+      para lactantes de alto riesgo). Su disponibilidad en países de ingresos bajos y medianos sigue siendo limitada,
+      pero téngalo en cuenta donde exista el programa. La **vacunación materna contra el VRS** en el
+      embarazo es otra vía de protección pasiva del lactante.

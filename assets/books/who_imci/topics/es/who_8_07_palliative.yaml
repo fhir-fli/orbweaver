@@ -1,0 +1,52 @@
+# translated-from-sha256: c8b6d404af7fbf2e0900e4af631a7317351c6619da9c0f8df0626e80f9c47a5b
+topic:
+  id: "who-imci-8-7-palliative"
+  title: "Cuidados paliativos y al final de la vida"
+  list_subtitle: "8.7 · dolor · síntomas · boca · psicosocial"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "cuidados paliativos", "final de la vida", "dolor", "pediátrico"]
+  aliases:
+  - "Cuidados paliativos en el VIH"
+  - "Cuidados al final de la vida"
+  category: "medical"
+  page_number: 250
+  blocks:
+  - type: "prose"
+    title: "El confort importa — y no solo al final"
+    highlight: true
+    markdown: |
+      Un niño inmunodeprimido suele tener un **malestar
+      considerable** — unos buenos cuidados paliativos son esenciales. **No son solo para
+      los niños que se mueren**: intégrelos **pronto** en cualquier enfermedad grave para atender
+      las necesidades físicas, psicológicas, sociales y espirituales a lo largo de toda la
+      trayectoria. Tome todas las decisiones **con los padres/el cuidador**, y
+      comuníquelas con claridad a todo el personal (incluido el de noche). Considere
+      los cuidados paliativos **en casa**. Tratar las afecciones molestas (candidiasis
+      esofágica, convulsiones) puede mejorar mucho la calidad de vida.
+  - type: "prose"
+    title: "Siguen siendo pertinentes en la era del TAR"
+    markdown: |
+      La mortalidad por VIH ha disminuido de forma espectacular, pero los cuidados paliativos siguen siendo pertinentes
+      en los niños con **VIH avanzado** (diagnóstico tardío), **fracaso
+      terapéutico** y **comorbilidades relacionadas con el VIH** (enfermedad pulmonar crónica,
+      deterioro neurocognitivo). Implique a un equipo de paliativos **pronto** en las decisiones
+      complejas y las necesidades que superan al equipo principal.
+  - type: "prose"
+    title: "Cuándo dar cuidados terminales"
+    markdown: |
+      Dé cuidados al final de la vida (terminales) si:
+      - el niño tiene una **enfermedad que empeora progresivamente**, y
+      - se ha hecho **todo lo posible** para tratar la enfermedad actual.
+
+      Apoye a la familia para afrontar la muerte inminente, y apoye a los padres para
+      dar los cuidados paliativos **en casa**, de modo que el niño no permanezca en el hospital
+      sin necesidad.
+  - type: "prose"
+    title: "Esta sección abarca"
+    markdown: |
+      - [Control del dolor](topic:who-imci-8-7-1-pain-control) — la escalera de dos peldaños.
+      - [Anorexia, náuseas, vómitos](topic:who-imci-8-7-2-anorexia-nausea)
+      - [Úlceras por presión](topic:who-imci-8-7-3-pressure-sores)
+      - [Cuidado de la boca](topic:who-imci-8-7-4-mouth-care)
+      - [Manejo de la vía aérea](topic:who-imci-8-7-5-airway)
+      - [Apoyo psicosocial](topic:who-imci-8-7-6-psychosocial)

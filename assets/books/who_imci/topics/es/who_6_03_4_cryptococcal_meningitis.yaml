@@ -1,0 +1,61 @@
+# translated-from-sha256: 514b97bf1d104dd4931f58ba6ce2694be2483847f6542e30b1eea46ab42425c4
+topic:
+  id: "who-imci-6-3-4-cryptococcal-meningitis"
+  title: "Meningitis criptocócica"
+  list_subtitle: "6.3.4 · VIH · anfotericina + flucitosina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["meningitis criptocócica", "VIH", "anfotericina", "flucitosina", "fluconazol", "AMBITION-cm", "CrAg", "pediátrico"]
+  aliases:
+  - "Meningitis criptocócica"
+  category: "medical"
+  page_number: 172
+  blocks:
+  - type: "prose"
+    title: "Cuándo sospecharla"
+    highlight: true
+    markdown: |
+      Considere la meningitis criptocócica en **niños mayores con VIH conocido o sospechado
+      e inmunodepresión** que se presentan con **alteración del
+      estado mental**.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **Punción lumbar** — la presión de apertura puede estar **elevada**, pero el recuento
+        celular, la glucosa y las proteínas del LCR pueden ser **prácticamente normales**.
+      - El **ensayo de flujo lateral (LFA) de antígeno criptocócico (CrAg)** en LCR (o
+        suero) es la prueba **de elección** — más sensible y rápida que la
+        **tinta china**, y utilizable en el punto de atención. La tinta china sigue siendo una
+        alternativa donde no hay CrAg LFA.
+      - Se recomienda el **cribado de CrAg sérico** en los niños VIH positivos con
+        **inmunodepresión avanzada (CD4 bajos)** para detectar la infección precoz
+        (presintomática).
+  - type: "prose"
+    title: "Tratamiento — tres fases"
+    markdown: |
+      La curación requiere un tratamiento antifúngico prolongado en **tres fases**:
+      - **Inducción (2 semanas):** **anfotericina B desoxicolato 1 mg/kg/día IV**
+        (o **anfotericina B liposomal 3–4 mg/kg/día**) **+ flucitosina
+        25 mg/kg cuatro veces al día (100 mg/kg/día)**. El antiguo límite superior de 150 mg/kg/día
+        ya no se usa — la toxicidad medular de la flucitosina es
+        dependiente de la dosis.
+        - Donde se disponga de **anfotericina B liposomal**, la pauta preferida por la OMS
+          es una **dosis única alta (10 mg/kg)** el día 1 **+ flucitosina
+          + fluconazol durante 14 días** (**AMBITION-cm**) — eficacia comparable
+          con menos toxicidad y una vigilancia más sencilla.
+      - **Consolidación (8 semanas):** **fluconazol 12 mg/kg/día** (máx. 800 mg).
+      - **Mantenimiento / profilaxis secundaria:** **fluconazol 6 mg/kg/día**
+        en un niño, **200 mg/día** en un adulto — **no el tope de 800 mg de
+        la consolidación** — durante un **mínimo de 1 año**. Suspéndalo solo tras
+        ≥ 1 año de tratamiento antifúngico con **CD4 ≥ 100/mm³ mantenidos durante
+        ≥ 3 meses con TAR y una carga viral indetectable**; reinícielo si los CD4
+        descienden.
+  - type: "prose"
+    title: "Hipertensión intracraneal y cuidados de soporte"
+    callout: true
+    markdown: |
+      Maneje la hipertensión intracraneal con **punciones lumbares terapéuticas (repetidas)** para
+      drenar LCR — el pilar del control de la presión y un determinante importante
+      de la supervivencia. **NO use corticoides ni manitol** (ambos aumentan el
+      daño en la meningitis criptocócica). Dé los mismos cuidados de soporte
+      (vía aérea, convulsiones, hipoglucemia, líquidos) que en la
+      [meningitis bacteriana](topic:who-imci-6-3-1-bacterial-meningitis).

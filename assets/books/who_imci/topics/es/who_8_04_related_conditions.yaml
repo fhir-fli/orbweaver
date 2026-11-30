@@ -1,0 +1,37 @@
+# translated-from-sha256: 47b995679074427e870cccbfbe4929bc0f343e09451b431d7fd25f9342e6b7cd
+topic:
+  id: "who-imci-8-4-related-conditions"
+  title: "Enfermedades relacionadas con el VIH"
+  list_subtitle: "8.4 · TB · PCP · NIL · fúngicas · Kaposi"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "infecciones oportunistas", "TB", "PCP", "pediátrico"]
+  aliases:
+  - "Infecciones oportunistas en el VIH"
+  category: "medical"
+  page_number: 243
+  blocks:
+  - type: "prose"
+    title: "La mayoría de las infecciones — trátelas como de costumbre"
+    highlight: true
+    markdown: |
+      El tratamiento de la mayoría de las infecciones (neumonía, diarrea, meningitis) en los
+      niños infectados por el VIH es **el mismo que en otros niños**. Si el tratamiento
+      fracasa, considere un **antibiótico de segunda línea**. El tratamiento de las infecciones
+      **recurrentes** es el mismo, sea cual sea el número de recurrencias.
+
+      En la **era del TAR** la incidencia de la mayoría de las infecciones oportunistas ha
+      **disminuido de forma espectacular**, pero **la TB sigue siendo frecuente** y requiere un **cribado
+      sistemático** en cada contacto.
+  - type: "prose"
+    title: "Enfermedades que requieren un manejo específico"
+    markdown: |
+      - [Tuberculosis](topic:who-imci-8-4-1-tuberculosis) — la misma pauta que en los
+        niños no infectados; TPI para los que no tienen TB activa.
+      - [Neumonía por Pneumocystis (PCP)](topic:who-imci-8-4-2-pcp) — cotrimoxazol a
+        dosis altas; sospéchela pronto.
+      - [Neumonitis intersticial linfoide](topic:who-imci-8-4-3-lip) —
+        corticoides solo si hay hipoxia/dificultad respiratoria.
+      - [Infecciones fúngicas](topic:who-imci-8-4-4-fungal) — candidiasis,
+        meningitis criptocócica.
+      - [Sarcoma de Kaposi](topic:who-imci-8-4-5-kaposi) — lesiones cutáneas nodulares,
+        afectación del paladar/la conjuntiva.

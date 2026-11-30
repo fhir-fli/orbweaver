@@ -1,0 +1,99 @@
+# translated-from-sha256: c25f5aad0ad752ff5dc595be8face73214ceb6ec7aef7a7858c409da7ed7e2c4
+topic:
+  id: "who-imci-1-5-1-airway-dx"
+  title: "Vía aérea / respiración — Dx diferencial"
+  list_subtitle: "1.5.1 · anamnesis, exploración, Cuadro 1"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Shah JAMA 2017 / Cooke AFP 2026"
+  tags: ["vía aérea", "respiración", "neumonía", "asma", "crup", "difteria", "diagnóstico diferencial", "aiepi"]
+  aliases:
+  - "Diferencial respiratorio"
+  category: "medical"
+  page_number: 20
+  blocks:
+  - type: "prose"
+    title: "Anamnesis"
+    markdown: |
+      - **Inicio:** lento o brusco
+      - Episodios similares previos
+      - Infección de las vías respiratorias altas
+      - **Tos** y su duración (días)
+      - Antecedente de **atragantamiento**; un **estridor brusco en un niño
+        previamente sano** orienta a cuerpo extraño
+      - **Aspecto tóxico / babeo** (epiglotitis o absceso
+        retrofaríngeo)
+      - Presente desde el nacimiento o adquirido
+      - **Antecedentes de vacunación:** DPT, sarampión
+      - Infección por **VIH** conocida
+      - **Antecedentes familiares de asma**
+  - type: "prose"
+    title: "Exploración"
+    markdown: |
+      - Tos y características de la tos
+      - Cianosis
+      - Dificultad respiratoria
+      - Quejido
+      - Estridor, ruidos respiratorios anormales
+      - Aleteo nasal
+      - Tumefacción del cuello
+      - Crepitantes
+      - Sibilancias
+        - generalizadas
+        - focales
+      - Disminución de la entrada de aire
+        - generalizada
+        - focal
+  - type: "table"
+    title: "Cuadro 1 · Diagnóstico diferencial"
+    columns: ["Diagnóstico / causa", "A favor"]
+    column_flex: [2, 5]
+    rows:
+    - cells:
+      - "Neumonía"
+      - - "Tos con respiración rápida y fiebre"
+        - "Hipoxia (SpO₂ baja) y aumento del trabajo respiratorio — los discriminadores clave"
+        - "Quejido o dificultad para respirar"
+        - "Se desarrolla en días, empeorando"
+        - "Crepitantes; consolidación o derrame"
+    - cells:
+      - "Asma"
+      - - "Sibilancias recurrentes"
+        - "Espiración prolongada"
+        - "Sibilancias o disminución de la entrada de aire"
+        - "Responde a los broncodilatadores"
+    - cells:
+      - "Aspiración de cuerpo extraño"
+      - - "Antecedente de atragantamiento brusco"
+        - "Estridor o dificultad respiratoria bruscos"
+        - "Disminución focal de la entrada de aire o sibilancia focal"
+        - "Hiperinsuflación focal en la radiografía de tórax"
+    - cells:
+      - "Absceso retrofaríngeo"
+      - - "Fiebre, dolor cervical, extensión limitada del cuello o tortícolis"
+        - "Incapacidad para tragar / babeo"
+        - "Masa o tumefacción cervical; abombamiento de la pared faríngea posterior"
+        - "Edad de máxima incidencia 2–5 años; el estridor es raro"
+    - cells:
+      - "Epiglotitis (no puede pasarse por alto)"
+      - - "Inicio agudo, fiebre alta, aspecto tóxico"
+        - "Babeo, posición en trípode, voz apagada"
+        - "SIN tos perruna (la distingue del crup)"
+    - cells:
+      - "Crup"
+      - - "Tos perruna"
+        - "Voz ronca"
+        - "Asociado a una IVRA"
+        - "Estridor inspiratorio"
+        - "Signos de dificultad respiratoria"
+    - cells:
+      - "Traqueítis bacteriana (no puede pasarse por alto)"
+      - - "Parece un crup grave pero **no responde al tratamiento estándar del crup** (sin respuesta a la adrenalina nebulizada/corticoides)"
+        - "Fiebre alta, aspecto tóxico, estridor que empeora rápidamente"
+        - "Secreciones traqueales purulentas espesas"
+        - "Estrechamiento subglótico/traqueal; mortalidad importante si se pasa por alto"
+    - cells:
+      - "Difteria"
+      - - "«Cuello de toro» por adenopatías aumentadas"
+        - "Obstrucción de la vía aérea con estridor y tiraje"
+        - "Membrana faríngea grisácea"
+        - "Dolor de garganta con odinofagia; adenopatías cervicales"
+        - "Sin vacunación DPT"

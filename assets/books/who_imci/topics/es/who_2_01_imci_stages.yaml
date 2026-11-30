@@ -1,0 +1,40 @@
+# translated-from-sha256: c0d13eeecb872fec2ffe84754a32b6893ea6629c422a05395c2dbedd61ddf1e8
+topic:
+  id: "who-imci-2-1-imci-stages"
+  title: "Enfoque AIEPI y etapas de la atención"
+  list_subtitle: "2.1 · basado en síntomas; etapas del manejo hospitalario"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07-02"
+  tags: ["aiepi", "diagnóstico", "atención hospitalaria", "clasificación", "pediátrico"]
+  aliases:
+  - "Etapas de la atención"
+  category: "medical"
+  page_number: 41
+  blocks:
+  - type: "prose"
+    title: "Basado en síntomas, alineado con AIEPI"
+    highlight: true
+    markdown: |
+      El Libro de Bolsillo está **basado en síntomas** y sigue la secuencia de AIEPI —
+      **tos, diarrea, fiebre**. Los diagnósticos coinciden con las clasificaciones de AIEPI,
+      pero la experiencia y las pruebas de un hospital permiten **diagnósticos
+      más precisos** (neumonía grave, paludismo grave, septicemia,
+      meningitis) en lugar de etiquetas amplias como "enfermedad muy grave".
+  - type: "prose"
+    title: "Quiénes se consideran por separado"
+    markdown: |
+      - **Lactantes pequeños (≤ 2 meses / 0–59 días)** — vea el Capítulo 3.
+      - **Niños con desnutrición grave** — vea el Capítulo 7 (atención
+        especial para reducir su alta mortalidad).
+  - type: "prose"
+    title: "Etapas del manejo en el hospital"
+    markdown: |
+      - **Triaje** de urgencia
+      - **Tratamiento** de urgencia (si es necesario)
+      - **Anamnesis**
+      - **Exploración**
+      - **Pruebas de laboratorio** (si son necesarias)
+      - **Diagnóstico / diagnóstico diferencial**
+      - **Tratamiento**
+      - **Cuidados de soporte**
+      - **Vigilancia**
+      - Planificación del **alta** y el **seguimiento**

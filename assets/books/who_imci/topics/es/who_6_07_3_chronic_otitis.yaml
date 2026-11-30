@@ -1,0 +1,43 @@
+# translated-from-sha256: 71c4057a29f31731508ee1f7a92ae5e0410727121e23dc476eb551c19a59df05
+topic:
+  id: "who-imci-6-7-3-chronic-otitis"
+  title: "Otitis media crónica"
+  list_subtitle: "6.7.3 · secado con mecha · gotas óticas de quinolona"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["otitis media crónica", "secado del oído con mecha", "gotas de ciprofloxacino", "pseudomonas", "pediátrico"]
+  aliases:
+  - "Otitis media crónica"
+  category: "medical"
+  page_number: 184
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Supuración de pus por el oído durante **≥ 2 semanas** = una infección crónica del oído.
+      Confírmela (si es posible) con **otoscopia**.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      Trate de forma **ambulatoria**.
+      - Mantenga el oído seco **secándolo con mecha**.
+      - **Primero, limpieza del oído:** limpie/seque el conducto auditivo (con mecha) **antes**
+        de instilar las gotas para que el medicamento llegue al oído medio.
+      - Instile **gotas antibióticas tópicas que contengan quinolonas**
+        (ciprofloxacino, norfloxacino, ofloxacino), con o sin corticoides,
+        **dos veces al día durante 2 semanas**. Las gotas de quinolona son **más eficaces** que
+        otras gotas antibióticas (y que los antibióticos sistémicos — las gotas tópicas
+        alcanzan concentraciones mucho más altas en el oído medio); **los antisépticos tópicos no
+        son eficaces** en los niños. Tras instilarlas, **presione el trago** varias veces para
+        empujar las gotas al oído medio.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Que vuelva a los **5 días**. Si la supuración persiste:
+      - compruebe que la madre sigue **secando** el oído con mecha
+      - **no** dé ciclos repetidos de antibióticos **orales** por un oído
+        que supura
+      - considere una infección por **Pseudomonas** o **tuberculosa** — continúe
+        secando con mecha y dé antibióticos parenterales eficaces frente a Pseudomonas
+        (gentamicina, azlocilina, ceftazidima), o tratamiento antituberculoso tras la
+        confirmación.

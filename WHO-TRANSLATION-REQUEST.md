@@ -1,10 +1,8 @@
-# WHO translation request — SUBMITTED 2026-11-24
+# WHO translation request — GRANTED 2026-11-29, request ID 202611859
 
-> Submitted by Grey 2026-11-24 through the WHO Permissions request form. This is now
-> the record of what was asked. Request ID: unknown until WHO's email arrives (write
-> it here). Submitting is not permission: until WHO approves, the WHO book stays
-> English in every language. Organisation, date and other choices as Grey entered
-> them; I did not see the submitted form.
+> Submitted by Grey 2026-11-24 through the WHO Permissions request form; granted
+> 2026-11-29 as request ID 202611859. The grant and its conditions are recorded in
+> WHO-LICENCE.md. This file stays as the record of what was asked.
 
 Submit through the **WHO Permissions request form**
 (https://www.who.int/about/policies/publishing/permissions), the same form used for

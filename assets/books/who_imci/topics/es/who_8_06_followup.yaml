@@ -1,0 +1,26 @@
+# translated-from-sha256: 32ae01bcc02c2ee8e437c421e5caa016ee07e5411834d558560c0f00a463485d
+topic:
+  id: "who-imci-8-6-followup"
+  title: "Seguimiento"
+  list_subtitle: "8.6 · alta · remisión · seguimiento clínico"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "seguimiento", "alta", "remisión", "pediátrico"]
+  aliases:
+  - "Seguimiento del VIH"
+  category: "medical"
+  page_number: 249
+  blocks:
+  - type: "prose"
+    title: "La atención continúa después del hospital"
+    highlight: true
+    markdown: |
+      Los niños infectados por el VIH responden despacio o de forma incompleta y necesitan una atención continuada
+      y descentralizada — idealmente a cargo **de un especialista en VIH pediátrico o en consulta con
+      él**. Componentes clave: **vigilancia de la carga viral** y
+      **ajuste de la dosis del TAR según el peso** en cada visita.
+      - [Alta hospitalaria](topic:who-imci-8-6-1-discharge) — cuando el estado
+        general es bueno, seguimiento ambulatorio (mida antes la CV).
+      - [Remisión](topic:who-imci-8-6-2-referral) — para pruebas, tratamiento de segunda
+        línea, consejería, apoyo comunitario.
+      - [Seguimiento clínico](topic:who-imci-8-6-3-clinical-followup) — CD4/CV,
+        ajuste de dosis, cribado de comorbilidades y del neurodesarrollo.

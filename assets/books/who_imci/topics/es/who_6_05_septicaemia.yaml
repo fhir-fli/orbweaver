@@ -1,0 +1,105 @@
+# translated-from-sha256: 2f169e0d499abefaaf0f4fe5289f983a308320b928403e05ebc402f501e2eae5
+topic:
+  id: "who-imci-6-5-septicaemia"
+  title: "Septicemia"
+  list_subtitle: "6.5 · gravemente enfermo · ampicilina + gentamicina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["septicemia", "sepsis", "choque séptico", "ampicilina", "gentamicina", "ceftriaxona", "FEAST", "epinefrina", "pediátrico"]
+  aliases:
+  - "Sepsis"
+  - "Septicemia"
+  category: "medical"
+  page_number: 179
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Considere una septicemia en un niño con **fiebre aguda que está gravemente enfermo
+      y en el que no se encuentra otra causa**. También puede complicar una meningitis,
+      una neumonía, una IVU o cualquier otra infección bacteriana. Microorganismos frecuentes:
+      **Streptococcus, Haemophilus influenzae, Staphylococcus aureus**, y
+      bacilos entéricos gramnegativos (**E. coli, Klebsiella** — frecuentes en la desnutrición
+      grave); **Salmonella no tifoidea** en las zonas palúdicas. Donde el
+      meningococo es frecuente, las **petequias o la púrpura** permiten el diagnóstico
+      clínico de septicemia meningocócica.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      La anamnesis ayuda a encontrar el foco probable — **desvista por completo y explore**
+      en busca de una infección local antes de decidir que no hay otra causa. Busque:
+      - fiebre **sin foco evidente**
+      - frotis de malaria **negativo**
+      - **sin signos de meningitis** / PL negativa
+      - **confusión o letargia**
+      - afectación sistémica — no puede beber/mamar, convulsiones, letargia,
+        vomita todo, taquipnea
+      - puede haber **púrpura**.
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      Según la presentación: **hemograma completo**; **análisis de orina** (urocultivo);
+      **hemocultivo**; **radiografía de tórax**. En los casos graves el niño
+      puede presentar un **choque séptico** — manos frías, mala perfusión, relleno capilar
+      > 3 s, pulso rápido y débil, hipotensión y disminución del estado mental.
+  - type: "prose"
+    title: "Antibióticos — inícielos de inmediato"
+    markdown: |
+      - **Ampicilina IV 50 mg/kg cada 6 h + gentamicina IV 7.5 mg/kg una vez
+        al día durante 7–10 días**; **o ceftriaxona 80–100 mg/kg IV una vez al día**
+        (en 30–60 min) durante 7–10 días.
+      - Sospecha fundada de infección **estafilocócica** → **flucloxacilina
+        50 mg/kg IV cada 6 h + gentamicina 7.5 mg/kg una vez al día**.
+      - **Advertencia sobre la resistencia:** la ampicilina + gentamicina sigue siendo la primera
+        línea de la OMS, pero **la resistencia es alta en muchos entornos de PIBM** — en el
+        estudio multinacional BARNARDS cubrió solo el **~28% de los aislamientos
+        gramnegativos**. Donde los datos locales muestren alta resistencia a ampicilina/gentamicina,
+        prefiera la **ceftriaxona** de primera línea, y **siga los datos locales de
+        sensibilidad** siempre que los haya (añada vancomicina donde sea prevalente el SARM o
+        el neumococo resistente a la ceftriaxona).
+      - Dé **oxígeno** si hay dificultad respiratoria o choque.
+  - type: "prose"
+    title: "🛑 Reanimación con líquidos — diferencie según el entorno (FEAST)"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Adapte la estrategia de líquidos al entorno y a si el niño está
+      **hipotenso** — **revalore tras cada bolo** la respuesta y la
+      sobrecarga:
+      - **Con cuidados intensivos disponibles:** hasta **40–60 ml/kg** en bolos
+        (**10–20 ml/kg por bolo**) durante la primera hora.
+      - **Sin cuidados intensivos Y sin hipotensión:** **NO dé bolos de
+        líquidos** — inicie **solo líquidos de mantenimiento**. En el ensayo **FEAST**,
+        los bolos en este grupo **aumentaron la mortalidad**.
+      - **Sin cuidados intensivos CON hipotensión:** hasta **40 ml/kg** en
+        bolos (10–20 ml/kg por bolo) durante la primera hora.
+
+      Use **cristaloides equilibrados (Ringer lactato)** en lugar de suero salino al 0.9% donde
+      los haya.
+  - type: "prose"
+    title: "Choque refractario a líquidos — fármacos vasoactivos"
+    markdown: |
+      Si el choque persiste a pesar de los líquidos adecuados (**refractario a líquidos**),
+      inicie **epinefrina (adrenalina) o norepinefrina** — ambas se prefieren
+      a la dopamina. Use **dopamina solo si no hay epinefrina ni
+      norepinefrina**. Los fármacos vasoactivos pueden iniciarse por una **vía IV
+      periférica** si aún no hay acceso central.
+  - type: "prose"
+    title: "Cuidados de soporte y vigilancia"
+    markdown: |
+      - **Fiebre alta ≥ 39 °C** que causa malestar → paracetamol o ibuprofeno.
+      - Vigile la **Hb/EVF**; si está baja y en descenso, transfunda (**20 ml/kg de sangre
+        total fresca o 10 ml/kg de concentrado de hematíes**), sopesando el beneficio frente al
+        riesgo de infección transmitida por la sangre.
+      - **Guíe la reanimación con la evolución de la perfusión:** donde sea posible, siga
+        la **tendencia del lactato sanguíneo** (un lactato en descenso sugiere mejor
+        perfusión); donde no haya lactato, use el **tiempo de relleno capilar**
+        más la valoración clínica (diuresis, estado mental, temperatura de las
+        extremidades).
+      - Control de enfermería al menos **cada 3 h**, del médico al menos dos veces al día —
+        vigile las **complicaciones** (choque, cianosis, disminución de la diuresis,
+        signos de sangrado: petequias, púrpura, sangrado en los sitios de venopunción, ulceración
+        cutánea).

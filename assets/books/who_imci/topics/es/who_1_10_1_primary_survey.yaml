@@ -1,0 +1,51 @@
+# translated-from-sha256: 5b1df97f2837370be03d8068f5676165abf8ab2344e5a75dacd241268cacd503
+topic:
+  id: "who-imci-1-10-1-primary-survey"
+  title: "Traumatismo — revisión primaria"
+  list_subtitle: "1.10.1 · ABCDE, detenga la hemorragia"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 (no change)"
+  tags: ["traumatismo", "revisión primaria", "abcde", "hemorragia", "columna cervical", "aiepi", "pediátrico"]
+  aliases:
+  - "Revisión primaria"
+  category: "medical"
+  page_number: 38
+  blocks:
+  - type: "prose"
+    title: "Identifique las lesiones potencialmente mortales"
+    highlight: true
+    markdown: |
+      - **Obstrucción de la vía aérea**
+      - **Lesiones torácicas** con dificultad respiratoria
+      - **Hemorragia externa o interna grave**
+      - Lesiones de **cabeza y columna cervical**
+      - Lesiones **abdominales**
+  - type: "prose"
+    title: "Enfoque"
+    markdown: |
+      - Sea **sistemático** (como en el [§1.2](topic:who-imci-1-2-etat-summary)).
+        Si es posible una lesión cervical, **evite mover el cuello** y
+        estabilícelo ([Cuadro 6](topic:who-imci-chart6-positioning)).
+      - Ante **cualquier deterioro**, revalore **desde el principio** — puede
+        haber aparecido una lesión no diagnosticada antes.
+      - **Descubra todo el cuerpo** para buscar lesiones.
+  - type: "prose"
+    title: "⟨C⟩ABCDE sistemático"
+    markdown: |
+      - **⟨C⟩** — **hemorragia catastrófica** primero: controle el sangrado externo
+        importante (presión directa, torniquete) antes que cualquier
+        otra cosa
+      - **A** — permeabilidad de la vía aérea
+      - **B** — respiración adecuada
+      - **C** — circulación y control de la hemorragia en curso
+      - **D** — SNC (valore la escala de coma), **inmovilización de la
+        columna cervical**
+      - **E** — exposición de todo el cuerpo, buscando lesiones
+  - type: "prose"
+    title: "Actúe"
+    markdown: |
+      - Anote todos los sistemas lesionados y dé el **tratamiento de urgencia**.
+      - **Reanime:** oxígeno con bolsa/mascarilla si es necesario; **detenga la
+        hemorragia**; obtenga un acceso IV y apoye la circulación con
+        **cristaloides o sangre**.
+      - **Extraiga sangre para Hb y grupo y pruebas cruzadas** al colocar la vía IV.
+      - **Documente** todos los procedimientos.

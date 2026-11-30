@@ -1,0 +1,68 @@
+# translated-from-sha256: d9c95854c4d702cce48fd7c49e6d5efd2490068c983a02959a688c7b1cbdf077
+topic:
+  id: "who-imci-1-2-etat-summary"
+  title: "ETAT — resumen de los pasos"
+  list_subtitle: "1.2 · revisión ABCD + signos de prioridad 3TPR MOB"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · FEAST / SSC peds 2026 / WHO EML 2023"
+  tags: ["etat", "triaje de urgencia", "abcd", "signos de prioridad", "3tpr mob", "aiepi", "pediátrico"]
+  aliases:
+  - "Evaluación y tratamiento de urgencia en el triaje"
+  - "3TPR MOB"
+  category: "medical"
+  page_number: 3
+  blocks:
+  - type: "prose"
+    title: "Busque primero los signos de urgencia — 3 pasos"
+    highlight: true
+    markdown: |
+      Los pasos se detallan en los cuadros de las **pp. 5–17**.
+
+      - **Paso 1 — Vía aérea y respiración.** Restablezca la respiración: maneje
+        la vía aérea y **dé oxígeno**.
+      - **Paso 2 — Circulación.** Busque **choque** o diarrea
+        con **deshidratación grave**. Dé oxígeno e inicie líquidos IV
+        **prudentes** — **10–20 ml/kg en 30–60 min, revalore tras cada uno**
+        (se prefiere un cristaloide equilibrado — **Ringer lactato / Hartmann** —
+        al suero salino). En la **desnutrición grave,
+        evite los bolos** salvo choque franco con alteración de la conciencia
+        ([Cuadro 8](topic:who-imci-chart8-iv-fluids-sam)).
+        En el traumatismo, **comprima el sangrado externo**.
+        (Vea el [Cuadro 7](topic:who-imci-chart7-iv-fluids-shock).)
+      - **Paso 3 — Coma / convulsiones.** Compruebe si está inconsciente o
+        convulsionando. Dé **[glucosa IV](topic:who-imci-chart10-glucose)**
+        en la hipoglucemia y/o un
+        **anticonvulsivo** — diazepam rectal, o **midazolam bucal/intranasal**
+        (vea el [Cuadro 9](topic:who-imci-chart9-diazepam)).
+  - type: "prose"
+    title: "Si encuentra signos de urgencia"
+    markdown: |
+      - **Pida ayuda** — pero **no** retrase el tratamiento. Un niño muy
+        enfermo puede necesitar **varios tratamientos a la vez**.
+      - Haga las **pruebas de urgencia**: glucemia, frotis
+        de sangre, hemoglobina. Envíe sangre para **grupo y pruebas cruzadas** si
+        está en choque, con anemia grave o sangrando de forma importante.
+      - Tras el tratamiento de urgencia, pase de inmediato a
+        **evaluar, diagnosticar y tratar el problema de fondo**
+        (Capítulo 2, p.41).
+  - type: "prose"
+    title: "Si no hay signos de urgencia — busque signos de prioridad"
+    markdown: |
+      Pase al **principio de la fila** a todo niño con un signo de prioridad.
+      Recuerde la regla mnemotécnica **3TPR MOB**:
+
+      - **T**iny infant (lactante pequeño) — cualquier niño enfermo **< 2 meses**
+      - **T**emperature (temperatura) — el niño está muy caliente
+      - **T**rauma (traumatismo) u otra afección quirúrgica urgente
+      - **P**allor (palidez intensa)
+      - **P**oisoning (intoxicación, antecedente de)
+      - **P**ain (dolor intenso)
+      - **R**espiratory distress (dificultad respiratoria)
+      - **R**estless (inquieto), continuamente irritable o letárgico
+      - **R**eferral (referencia urgente)
+      - **M**alnutrition (desnutrición) — emaciación grave visible
+      - **O**edema (edema) de ambos pies
+      - **B**urns (quemaduras mayores)
+
+      Donde haya pulsioximetría, priorice también la **SpO₂ 90–94%**
+      (hipoxemia limítrofe) y el **llenado capilar prolongado** — una
+      **adición sugerida que va más allá de la lista publicada de signos de prioridad de la OMS**.

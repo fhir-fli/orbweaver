@@ -1,0 +1,44 @@
+# translated-from-sha256: 00529550dca5fd4d43738e5ef2957bda5046f1347c17b2157588ae265d0b4819
+topic:
+  id: "who-imci-8-6-3-clinical-followup"
+  title: "Seguimiento clínico"
+  list_subtitle: "8.6.3 · CD4/CV cada 3–4 meses · dosis según el peso · comorbilidad"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "seguimiento clínico", "carga viral", "vigilancia", "pediátrico"]
+  aliases:
+  - "Seguimiento clínico del VIH"
+  category: "medical"
+  page_number: 250
+  blocks:
+  - type: "prose"
+    title: "Control del niño sano más vigilancia del VIH"
+    highlight: true
+    markdown: |
+      Los niños infectados por el VIH, cuando no están enfermos, deben acudir a los **controles del niño sano**
+      como los demás niños. Además, necesitan un seguimiento clínico periódico para
+      vigilar: el **estado clínico**, el **crecimiento**, la **ingesta nutricional** y el
+      **estado de vacunación** (revise el calendario del niño inmunodeprimido en
+      cada visita — [§8.3.1](topic:who-imci-8-3-1-vaccination)).
+  - type: "prose"
+    title: "Calendario de vigilancia"
+    markdown: |
+      - **CD4 y carga viral** al diagnóstico, y luego **cada 3–4 meses**. Una vez
+        **suprimida de forma estable ≥ 2 años** con CD4 estables, la CV puede pasar a **cada
+        6–12 meses**.
+      - **Ajuste de la dosis del TAR según el peso en cada visita** — esencial en un
+        niño en crecimiento para evitar la infradosificación y la resistencia.
+      - **Pruebas de resistencia** al diagnóstico y **antes de cualquier cambio de pauta**.
+  - type: "prose"
+    title: "Cribe las comorbilidades"
+    markdown: |
+      - **Hepatitis B/C**, **TB (cada año)**, CMV cuando proceda.
+      - **Función renal y hepática**, **lípidos**, y **densidad ósea** (si recibe
+        TDF).
+      - **Valoración del neurodesarrollo** periódica — el deterioro neurocognitivo asociado
+        al VIH es frecuente incluso con TAR.
+  - type: "prose"
+    title: "Adherencia, revelación del diagnóstico, apoyo"
+    markdown: |
+      Valore la **adherencia en cada visita** con el equipo multidisciplinar.
+      Aborde la **revelación adecuada a la edad** del estado serológico al niño. Dé
+      **apoyo psicosocial** cuando sea posible, a través de programas comunitarios.

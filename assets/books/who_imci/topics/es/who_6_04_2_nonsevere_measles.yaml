@@ -1,0 +1,44 @@
+# translated-from-sha256: f874d11e0f5a1f0978aa36d903d678ff02aca2980b3909f15b6487204724ebc9
+topic:
+  id: "who-imci-6-4-2-nonsevere-measles"
+  title: "Sarampión no grave"
+  list_subtitle: "6.4.2 · ambulatorio · vitamina A"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["sarampión no grave", "vitamina A", "ambulatorio", "pediátrico"]
+  aliases:
+  - "Sarampión no grave"
+  category: "medical"
+  page_number: 178
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Sarampión no grave: la madre refiere con claridad un exantema de sarampión (o el
+      niño lo tiene) **más** fiebre **más** uno de tos, rinorrea u ojos
+      rojos — **y ninguna** de las características del sarampión grave
+      ([§6.4.1](topic:who-imci-6-4-1-severe-measles)).
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - Trate de forma **ambulatoria**.
+      - **Vitamina A:** compruebe si ya se ha dado una dosis adecuada
+        en esta enfermedad; si no, dé **< 6 meses 50 000 UI**, **6–11 meses
+        100 000 UI**, **1–5 años 200 000 UI** (en el diagnóstico y al día siguiente).
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      - **Fiebre:** paracetamol si ≥ 39 °C y causa malestar.
+      - **Nutrición:** valore con el **PB** (perímetro braquial); continúe la lactancia materna; comidas
+        pequeñas y frecuentes; trate las úlceras bucales si las hay.
+      - **Cuidado de los ojos:** conjuntivitis leve con secreción clara → limpieza, sin
+        tratamiento. **Pus** → limpie y aplique **pomada oftálmica de tetraciclina 3 veces al día
+        durante 7 días**; **nunca pomada con corticoides**.
+      - **Cuidado de la boca:** lave con **agua con sal** limpia (una pizca de sal en una
+        taza) al menos 4 veces al día; evite los alimentos salados, picantes o calientes.
+  - type: "prose"
+    title: "Seguimiento"
+    markdown: |
+      Pida a la madre que vuelva a los **2 días** para comprobar que los problemas de boca/ojos
+      se están resolviendo, descartar complicaciones graves y vigilar la nutrición y el
+      crecimiento.

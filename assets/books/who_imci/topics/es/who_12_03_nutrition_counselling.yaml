@@ -1,0 +1,49 @@
+# translated-from-sha256: 13311743e5c8bca093bd9d12a111bd9cb6d971f34b1cdd4563eb9ee0f6224e84
+topic:
+  id: "who-imci-12-3-nutrition-counselling"
+  title: "Consejería nutricional"
+  list_subtitle: "12.3 · detecte problemas de alimentación · aconseje · elogie"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["alta", "nutrición", "consejería", "alimentación", "pediátrico"]
+  aliases:
+  - "Consejería nutricional"
+  category: "medical"
+  page_number: 323
+  blocks:
+  - type: "prose"
+    title: "Identifique los problemas de alimentación"
+    highlight: true
+    markdown: |
+      Primero, identifique cualquier problema de alimentación que no se haya resuelto del todo. Pregunte:
+      - **¿Le da el pecho a su hijo?** — ¿Cuántas veces durante el día? ¿También
+        le da el pecho por la noche?
+      - **¿Toma el niño otros alimentos o líquidos?** — ¿Qué alimentos o líquidos?
+        ¿Cuántas veces al día? ¿Con qué le da de comer? ¿De qué tamaño son las
+        raciones? ¿Recibe el niño su propia ración? ¿Quién le da de comer al
+        niño y cómo?
+
+      Compare la alimentación real del niño con las **pautas recomendadas para
+      esa edad** (vea [alimentación del niño enfermo](topic:who-imci-10-1-2-sick-nutrition)).
+      Identifique las diferencias y anótelas como problemas de alimentación.
+  - type: "prose"
+    title: "Aconseje y remita"
+    markdown: |
+      Además, considere la **dificultad para amamantar**, la **falta de alimentación
+      activa** y el **no comer bien durante la enfermedad**. Aconseje a la madre cómo
+      superar los problemas y cómo alimentar al niño, y **remítase a las recomendaciones
+      locales de alimentación** para niños de distintas edades.
+  - type: "prose"
+    title: "Elogie siempre las buenas prácticas"
+    callout: true
+    markdown: |
+      Aunque no se encuentre ningún problema concreto, **elogie a la madre por lo que hace
+      bien**. Dé consejos que promuevan:
+      - la **lactancia materna**,
+      - una **mejor alimentación complementaria** con alimentos disponibles localmente, ricos en energía y
+        nutrientes,
+      - **refrigerios nutritivos** para los niños de **≥ 2 años**.
+
+      La **guía de la OMS de 2023 sobre alimentación complementaria** destaca la **diversidad
+      de la dieta** (incluidos los **alimentos de origen animal**, legumbres, frutos secos, frutas y
+      verduras) y **evitar los alimentos con azúcar o sal añadidos** y las
+      **bebidas azucaradas**.

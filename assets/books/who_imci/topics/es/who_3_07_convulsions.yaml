@@ -1,0 +1,58 @@
+# translated-from-sha256: 14cb36614d078afd5efd8e3aba3387b816da60deb85142ea22f840b587eecc3c
+topic:
+  id: "who-imci-3-7-convulsions"
+  title: "Convulsiones o crisis"
+  list_subtitle: "3.7 · glucosa, fenobarbital, calcio"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (NEOLEV2, 2023 NEJM)"
+  tags: ["convulsiones", "crisis convulsiva", "fenobarbital", "hipoglucemia", "hipocalcemia", "recién nacido", "pediátrico"]
+  aliases:
+  - "Convulsiones neonatales"
+  - "Crisis"
+  category: "medical"
+  page_number: 53
+  blocks:
+  - type: "prose"
+    title: "Causas frecuentes de convulsiones neonatales"
+    highlight: true
+    markdown: |
+      Las causas más frecuentes de convulsiones neonatales son:
+      - **encefalopatía hipóxico-isquémica** (asfixia perinatal)
+      - **infección del sistema nervioso central**
+      - **hipoglucemia**
+      - **hipocalcemia**
+  - type: "prose"
+    title: "Tratamiento inmediato"
+    markdown: |
+      - Maneje la **vía aérea y la respiración**.
+      - Asegure un **acceso circulatorio**.
+      - Si hay **hipoglucemia**, dé **glucosa IV o por sonda nasogástrica — 2 ml/kg
+        de glucosa al 10%** ([glucosa IV](topic:who-imci-chart10-glucose)). Si
+        no se puede medir la glucosa, **trate de forma empírica** con glucosa.
+        (En un lactante de riesgo **asintomático** que **no** convulsiona,
+        el **gel bucal de dextrosa al 40% 200 mg/kg** es una primera opción de bajo costo.)
+  - type: "prose"
+    title: "Anticonvulsivo"
+    markdown: |
+      - Trate las convulsiones con **fenobarbital — dosis de carga de 20 mg/kg IV**.
+        Si persisten las convulsiones, dé **dosis adicionales de 10 mg/kg** hasta un
+        **máximo de 40 mg/kg**.
+      - Continúe el fenobarbital a una **dosis de mantenimiento de 5 mg/kg al día**.
+      - Si las crisis **persisten pese a la dosis máxima de fenobarbital**, añada un **fármaco
+        de segunda línea — fenitoína (o fosfenitoína), levetiracetam o midazolam**
+        (hay poca evidencia para elegir entre ellos).
+      - Si hay **hipocalcemia**, los síntomas pueden ceder con **2 ml/kg de gluconato
+        cálcico al 10% (100–200 mg/kg — la dosis de reposición neonatal; un
+        niño recibe 0.5–1 ml/kg)** en infusión IV lenta, y luego continúe la suplementación
+        **oral**.
+      - **Descarte una infección del SNC** — trátela si la hay
+        ([§3.9](topic:who-imci-3-9-meningitis)).
+  - type: "prose"
+    title: "⚠ Vigile la apnea"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      El fenobarbital puede causar **apnea** — vigile de cerca al lactante y
+      **tenga siempre a mano una bolsa y mascarilla**.

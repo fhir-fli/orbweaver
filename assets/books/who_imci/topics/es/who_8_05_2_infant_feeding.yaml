@@ -1,0 +1,57 @@
+# translated-from-sha256: 7ab56a5c8616c87c5624f374198afbd0a6e306a594e185109b1bd4200286ede7
+topic:
+  id: "who-imci-8-5-2-infant-feeding"
+  title: "Alimentación del lactante y VIH"
+  list_subtitle: "8.5.2 · LM 12–24 meses con TAR · toma de decisiones compartida"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "alimentación del lactante", "lactancia materna", "alimentación de sustitución", "pediátrico"]
+  aliases:
+  - "Alimentación del lactante y VIH"
+  category: "medical"
+  page_number: 248
+  blocks:
+  - type: "prose"
+    title: "El riesgo de transmisión"
+    highlight: true
+    markdown: |
+      Sin intervención, el **15–25%** de las madres VIH positivas infectan a sus
+      lactantes durante el embarazo/el parto; si dan el pecho, un **5–20%
+      adicional**. **El TAR lo transforma:** una madre con TAR que da TAR a su
+      lactante reduce la transmisión por la lactancia al **~2% (6 meses de LM)** o al
+      **~4% (12 meses de LM)**.
+  - type: "prose"
+    title: "Lactancia materna 12–24 meses con TAR"
+    markdown: |
+      Desde **2016**, la OMS recomienda (entornos con recursos limitados): lactancia materna
+      **exclusiva durante 6 meses**, y luego continuarla con alimentos complementarios hasta los
+      **12–24 meses (o más)** — siempre que la madre esté **con TAR y supresión
+      viral mantenida**. La lactancia materna exclusiva conlleva **menos** riesgo de VIH
+      que la alimentación mixta y protege frente a otras infecciones.
+  - type: "prose"
+    title: "Toma de decisiones compartida"
+    callout: true
+    markdown: |
+      La antigua **disyuntiva lactancia materna frente a sustitución** ha sido sustituida por la **toma de
+      decisiones compartida** (2023 US Perinatal / 2024 AAP):
+      - La **alimentación de sustitución** (fórmula o leche humana de donante pasteurizada) es el único
+        método que **elimina** la transmisión posnatal — adecuada donde es
+        **aceptable, factible, asequible, sostenible y segura (AFASS)**.
+      - **Se apoya la lactancia materna** en una madre que la desea firmemente,
+        siempre que el TAR empezara pronto / antes del embarazo y la **supresión viral se
+        mantenga**.
+      - **No hay evidencia** de que la **suplementación con fórmula** aumente la adquisición
+        del VIH con TAR materno + supresión.
+  - type: "prose"
+    title: "Profilaxis prolongada con ARV en el lactante"
+    markdown: |
+      Si **prolongar la profilaxis con ARV del lactante** (p. ej., NVP o 3TC) durante
+      la lactancia es una cuestión **no resuelta** — los paneles **no alcanzaron consenso**. Decida
+      **con la familia**, guiándose por la carga viral materna y la capacidad local.
+  - type: "prose"
+    title: "Apoyo y consejería"
+    markdown: |
+      Las madres necesitan **consejería y apoyo continuados** de consejeros formados y
+      experimentados; mantenga unos consejos **coherentes**. Si se usan sucedáneos de la leche
+      materna, aconseje sobre su **uso correcto y preparación segura**. Si no se conoce el estado
+      de la madre, **aconseje y haga la prueba**; hable de las opciones de alimentación
+      para futuros embarazos.

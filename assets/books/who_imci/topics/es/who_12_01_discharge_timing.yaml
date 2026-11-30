@@ -1,0 +1,55 @@
+# translated-from-sha256: 2f95de09afc529cc38c91494a2ac3cd93aaa9db5c08aa734c4efda62c4d46cbb
+topic:
+  id: "who-imci-12-1-discharge-timing"
+  title: "Momento del alta"
+  list_subtitle: "12.1 · mejoría notable · SpO2 > 90% · caso por caso"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["alta", "consejería", "seguimiento", "pediátrico"]
+  aliases:
+  - "Momento del alta hospitalaria"
+  - "Alta"
+  category: "medical"
+  page_number: 321
+  blocks:
+  - type: "prose"
+    title: "El proceso de alta — incluya todo esto"
+    highlight: true
+    markdown: |
+      El alta de **todo** niño debe incluir:
+      - el **momento correcto** del alta,
+      - **aconsejar** a la madre sobre el tratamiento y la alimentación en casa,
+      - asegurar que el **estado de vacunación** del niño esté al día,
+      - **comunicarse** con el profesional de salud que remitió al niño o que
+        se encargará del seguimiento,
+      - dar instrucciones sobre **cuándo volver** al control y sobre los signos
+        que indican **volver de urgencia**,
+      - **ayudar a la familia con apoyos especiales** — p. ej., equipo para un niño
+        con discapacidad, o vincularla con el apoyo comunitario para niños con
+        VIH/sida.
+  - type: "prose"
+    title: "¿Cuándo está listo un niño?"
+    markdown: |
+      En las infecciones agudas, se puede considerar que un niño está listo para el alta cuando su
+      estado clínico ha **mejorado notablemente** (afebril, alerta, come y
+      duerme con normalidad) y **se ha iniciado el tratamiento oral**. Un niño que
+      necesitó **oxígeno** debe mantener una **SpO₂ > 90% con aire ambiente durante 12–24 h**
+      antes del alta. Una **lista de verificación estructurada para el alta** ayuda a no olvidar nada
+      y reduce los reingresos.
+
+      Decida **caso por caso**, teniendo en cuenta:
+      - las **circunstancias del hogar** de la familia y el apoyo disponible,
+      - el criterio del personal de que el **tratamiento se completará en
+        casa**,
+      - la probabilidad de que la familia **vuelva de inmediato** si el niño
+        empeora.
+
+      El momento del alta de un niño con **desnutrición aguda grave** es
+      especialmente importante (vea el [Capítulo 7](topic:who-imci-7-1-sam)).
+  - type: "prose"
+    title: "Si la familia se va en contra del consejo médico"
+    callout: true
+    markdown: |
+      Si la familia se lleva al niño **antes de tiempo en contra del consejo médico**, aconseje a la
+      madre cómo **continuar el tratamiento en casa**, anímela a traer al
+      niño a un **control a los 1–2 días**, y póngase en contacto con el **profesional de salud
+      local** para que ayude con el seguimiento.

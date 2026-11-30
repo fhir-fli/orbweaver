@@ -1,0 +1,45 @@
+# translated-from-sha256: e66e2f822054c7d9961630ab26158a397949ff7b6c3ba2bf193166290392d66a
+topic:
+  id: "who-imci-8-1-suspected-hiv"
+  title: "VIH sospechado o confirmado"
+  list_subtitle: "8.1 · diagnóstico clínico · consejería · prueba · estadificación"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "sida", "diagnóstico", "consejería", "pediátrico"]
+  aliases:
+  - "Niño con VIH"
+  - "Sospecha de VIH"
+  category: "medical"
+  page_number: 226
+  blocks:
+  - type: "prose"
+    title: "La mayoría de las infecciones son las mismas — pero piense en el VIH"
+    highlight: true
+    markdown: |
+      El manejo de la mayoría de las enfermedades en un niño infectado por el VIH es **el mismo que
+      en cualquier otro niño** (Capítulos 3–7). Pero las infecciones pueden ser **más
+      frecuentes, más graves y recurrentes**, y algunas se deben a **patógenos
+      inusuales**. Muchos niños VIH positivos mueren por enfermedades infantiles frecuentes
+      — muchas de estas muertes son **prevenibles** con un diagnóstico precoz,
+      un manejo correcto, la vacunación sistemática, una mejor nutrición y
+      **TAR + profilaxis con cotrimoxazol**.
+  - type: "prose"
+    title: "Establezca el estado frente al VIH en el primer contacto"
+    markdown: |
+      Establezca el estado frente al VIH de todo lactante y niño en su **primer contacto**
+      con el sistema sanitario — idealmente al nacer o en la primera oportunidad.
+      Todos los servicios maternos, neonatales e infantiles deben ofrecer la **prueba serológica
+      del VIH** a las madres y a sus lactantes e hijos. En los lactantes,
+      la **prueba de ácidos nucleicos en el punto de atención (NAT-PDA)** permite ahora el **diagnóstico
+      precoz del lactante en la misma visita** (vea el
+      [§8.1.3](topic:who-imci-8-1-3-testing-diagnosis)).
+  - type: "prose"
+    title: "Esta sección abarca"
+    markdown: |
+      - [Diagnóstico clínico](topic:who-imci-8-1-1-clinical-diagnosis) — signos
+        que deben hacerle sospechar VIH.
+      - [Consejería sobre el VIH](topic:who-imci-8-1-2-hiv-counselling) — prueba y consejería
+        iniciadas por el proveedor, consentimiento informado.
+      - [Prueba y diagnóstico](topic:who-imci-8-1-3-testing-diagnosis) —
+        pruebas serológicas frente a virológicas; el problema de los < 18 meses.
+      - [Estadificación clínica](topic:who-imci-8-1-4-clinical-staging) — el sistema
+        pediátrico de 4 estadios de la OMS (Cuadro 23).

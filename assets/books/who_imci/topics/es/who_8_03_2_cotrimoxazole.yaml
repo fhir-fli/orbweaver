@@ -1,0 +1,109 @@
+# translated-from-sha256: 60546b28a37fb072ce59146c284846c08e8c8aba8e18edd35cfba05868992587
+topic:
+  id: "who-imci-8-3-2-cotrimoxazole"
+  title: "Profilaxis con cotrimoxazol"
+  list_subtitle: "8.3.2 · a quién · cuánto tiempo · dosis · suspensión"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 · universal initiation and long-term continuation 2026-08-31 · full age-banded dosing table, OpenEvidence 2026-09-01"
+  tags: ["VIH", "cotrimoxazol", "profilaxis", "PCP", "pediátrico"]
+  aliases:
+  - "Profilaxis con cotrimoxazol"
+  - "Profilaxis con CTX"
+  category: "medical"
+  page_number: 241
+  blocks:
+  - type: "prose"
+    title: "Qué previene"
+    highlight: true
+    markdown: |
+      El cotrimoxazol previene la **PCP** y reduce la morbilidad y la mortalidad en los
+      niños infectados por el VIH y expuestos. También protege frente a las **infecciones
+      bacterianas frecuentes, la toxoplasmosis y la malaria**.
+  - type: "prose"
+    title: "Quién debe recibirla"
+    markdown: |
+      - **Todos los lactantes nacidos de madres VIH positivas** — iníciela **4–6 semanas después
+        del nacimiento** (o en el primer contacto), y continúe hasta que se descarte definitivamente
+        el VIH **y** la madre ya no dé el pecho.
+      - **Todos los lactantes, niños y adolescentes infectados por el VIH** —
+        **con independencia del estadio clínico, los CD4 y el TAR.** El inicio no
+        depende de un recuento ni de un porcentaje de CD4 a ninguna edad. Continúela con el TAR.
+      - La OMS eliminó en 2014 los antiguos criterios de inicio basados en el estadio y los CD4,
+        en consonancia con la recomendación para adultos.
+  - type: "prose"
+    title: "Cuándo suspenderla"
+    callout: true
+    markdown: |
+      🛑 **Donde la malaria o la infección bacteriana grave son frecuentes, la respuesta es
+      que no se suspende.** La OMS recomienda **mantener el cotrimoxazol
+      a largo plazo** en esos entornos y **no suspenderlo por la reconstitución
+      inmunitaria**. Un hospital de distrito en zona de malaria endémica cumple ese
+      criterio, así que **la continuación indefinida es la opción por defecto aquí** y las
+      reglas de CD4 de abajo no se aplican.
+
+      - **Expuestos al VIH (no infectados):** suspéndala una vez descartado con seguridad el VIH
+        **y** terminada la lactancia materna. Es la única suspensión sistemática.
+      - **Nunca la suspenda en un lactante**, sean cuales sean los CD4.
+      - **NO la suspenda** si el niño **no recibe TAR**.
+      - **Antecedente de PCP:** continúela.
+
+      **Solo donde la malaria y la infección bacteriana grave NO son frecuentes** puede
+      considerarse una suspensión basada en los CD4, tras **≥ 6 meses de TAR** con
+      recuperación mantenida durante **> 3 meses**: edad **≥ 6 años**, CD4
+      **≥ 200/mm³**, o **CD4 ≥ 14%** donde no haya recuento.
+      **Reiníciela** si los CD4 bajan de ese valor.
+
+      ℹ️ **Estas son cifras para suspender, no para iniciar.** La profilaxis
+      nunca depende de los CD4 para iniciarse — vea la sección de arriba. El **15%** que
+      aparece en otros lugares es el antiguo punto de corte de la categoría inmunitaria pediátrica, que
+      también rige las decisiones sobre vacunas vivas; el **14%** es la cifra que acompaña
+      al recuento de 200. Son marcos distintos, no una contradicción.
+  - type: "prose"
+    title: "Profilaxis prolongada en entornos de alta carga"
+    markdown: |
+      El ensayo **ARROW** (Uganda y Zimbabue) aleatorizó a niños que llevaban
+      **más de 2 años con TAR y buena recuperación de los CD4** — mediana de
+      CD4 de **720** en los mayores de 5. Mantener el cotrimoxazol siguió produciendo
+      **reducciones sostenidas de las hospitalizaciones y de la malaria**, con beneficio
+      tanto en **zonas con malaria endémica como sin ella** y **sin atenuarse con el
+      tiempo**. Sus autores concluyeron que los criterios de suspensión de la OMS
+      **deben reconsiderarse**.
+
+      Esta es la evidencia que respalda la regla de arriba: en un entorno de alta carga,
+      **manténgala**. Un buen recuento de CD4 no es motivo para suspenderla.
+  - type: "prose"
+    title: "Cómo descartar el VIH en un niño expuesto"
+    markdown: |
+      Suspéndala solo cuando se haya descartado con seguridad el VIH: sin lactancia materna, con una prueba
+      virológica negativa; con lactancia materna y < 18 meses, con una prueba virológica negativa
+      6 semanas después del cese; con lactancia materna y > 18 meses, con una prueba serológica negativa
+      6 semanas después del cese.
+  - type: "table"
+    title: "Dosis — por banda de edad fija, una vez al día"
+    columns: ["Edad", "Dosis diaria", "Suspensión 200/40 por 5 ml", "Comprimido pediátrico 100/20", "Concentración simple 400/80", "Concentración doble 800/160"]
+    column_flex: [3, 3, 3, 2, 2, 2]
+    rows:
+    - cells: ["< 6 meses", "100 mg de SMX / 20 mg de TMP", "2.5 ml", "1 comprimido", "¼ de comprimido", "—"]
+    - cells: ["6 meses – 5 años", "200 mg de SMX / 40 mg de TMP", "5 ml", "2 comprimidos", "½ comprimido", "—"]
+    - cells: ["6 – 14 años", "400 mg de SMX / 80 mg de TMP", "10 ml", "4 comprimidos", "1 comprimido", "½ comprimido"]
+    - cells: ["≥ 15 años", "800 mg de SMX / 160 mg de TMP", "—", "—", "2 comprimidos", "1 comprimido"]
+  - type: "prose"
+    title: "Cómo leer el cuadro"
+    markdown: |
+      - **El paso al comprimido de concentración doble es a los 15 años, no a los 5.** Un
+        niño de 6–14 recibe **un comprimido de concentración simple, 80 mg de trimetoprima**.
+        La redacción antigua "un comprimido de adulto" no decía de qué concentración, y
+        eso supone una diferencia del doble en la dosis administrada.
+      - **Dosifique por la banda, no por kilogramo.** La trimetoprima 6–8 mg/kg/día es
+        el objetivo farmacológico que hay detrás de estas bandas, no un cálculo a pie
+        de cama.
+      - ⚠️ **Redondee al alza, no a la baja.** Los estudios farmacocinéticos muestran que las bandas fijas
+        **infradosifican** ligeramente a los niños frente a la exposición del adulto, así que cuando un
+        niño esté entre dos bandas, use el número de comprimidos más alto.
+  - type: "prose"
+    title: "Alergia y seguimiento"
+    markdown: |
+      Si hay **alergia** al cotrimoxazol, las alternativas son la **dapsona** (desde las 4
+      semanas, **2 mg/kg por vía oral una vez al día**) o la **atovacuona**.
+
+      Valore la tolerancia y la adherencia en **cada** visita al centro/de seguimiento —
+      al principio cada mes, y luego cada 3 meses si se tolera bien.

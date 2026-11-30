@@ -1,0 +1,35 @@
+# translated-from-sha256: 5e30cdb72625e725047d96c64d1628a9b4032e5e7b996a08f690312a3c3317d2
+topic:
+  id: "who-imci-2-5-differential"
+  title: "Diagnósticos diferenciales"
+  list_subtitle: "2.5 · haga la lista, revísela, corríjala según la respuesta"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07-02"
+  tags: ["diagnóstico diferencial", "diagnóstico", "planificación del tratamiento", "pediátrico"]
+  aliases:
+  - "Diferencial"
+  category: "medical"
+  page_number: 44
+  blocks:
+  - type: "prose"
+    title: "Haga una lista"
+    highlight: true
+    markdown: |
+      Tras la evaluación, haga una lista de los **posibles diagnósticos diferenciales**. Esto
+      protege frente a suposiciones erróneas, el diagnóstico equivocado y pasar por alto
+      problemas raros. **Un niño enfermo puede tener más de un** problema
+      que requiera tratamiento.
+  - type: "prose"
+    title: "Dónde están los cuadros"
+    markdown: |
+      - **Diferenciales de urgencia:**
+        [§1.5 Cuadros 1–4](topic:who-imci-1-5-diagnostic) (pp.21–26).
+      - Los diferenciales **de cada síntoma** abren cada capítulo de enfermedad, con
+        los síntomas, los hallazgos de la exploración y las pruebas que apuntan
+        a los diagnósticos principal y secundarios.
+  - type: "prose"
+    title: "Planifique, luego revise"
+    markdown: |
+      Una vez establecidos el diagnóstico principal y los secundarios, **planifique e inicie
+      el tratamiento** (trate juntos los problemas coexistentes). **Revise el
+      diferencial** tras observar la respuesta o ante nuevos hallazgos —
+      corrija o añada diagnósticos según sea necesario.

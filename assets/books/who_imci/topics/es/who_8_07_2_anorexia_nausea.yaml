@@ -1,0 +1,42 @@
+# translated-from-sha256: f41bc052b15115553fe937014150f3351fe6d55d99a2292348ab4bad67148e08
+topic:
+  id: "who-imci-8-7-2-anorexia-nausea"
+  title: "Anorexia, náuseas y vómitos"
+  list_subtitle: "8.7.2 · tomas pequeñas y frecuentes · ondansetrón"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "anorexia", "náuseas", "vómitos", "ondansetrón", "paliativo", "pediátrico"]
+  aliases:
+  - "Anorexia náuseas vómitos"
+  category: "medical"
+  page_number: 252
+  blocks:
+  - type: "prose"
+    title: "Anime a comer"
+    highlight: true
+    markdown: |
+      La pérdida de apetito en la enfermedad terminal es difícil de tratar. Anime a los cuidadores a
+      seguir ofreciendo comidas y a probar:
+      - **tomas pequeñas con más frecuencia**, sobre todo por la **mañana**, cuando
+        el apetito puede ser mejor.
+      - **alimentos frescos** en lugar de calientes.
+      - **evitar los alimentos salados o picantes**.
+  - type: "prose"
+    title: "Antiemético — ondansetrón de primera línea"
+    callout: true
+    markdown: |
+      Ante náuseas y vómitos molestos, use **ondansetrón 0.15 mg/kg IV/oral
+      (máx. 4 mg) cada 8 h** — el antiemético pediátrico de elección (reduce los
+      vómitos, las hospitalizaciones y la necesidad de líquidos IV).
+  - type: "prose"
+    title: "Metoclopramida — dosis corregida"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Si se usa metoclopramida (solo como alternativa): **0.1–0.15 mg/kg (máx. 10 mg)
+      cada 6–8 h**. **NO** use la antigua dosis de "1–2 mg/kg" — es la
+      dosis alta de la quimioterapia y causa **reacciones extrapiramidales (distonía) en
+      ≥ 25% de los niños**, que son **más frecuentes en los niños que en los adultos**.
+      Evítela en los lactantes.

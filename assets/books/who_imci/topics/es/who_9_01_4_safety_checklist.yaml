@@ -1,0 +1,70 @@
+# translated-from-sha256: 0d4e75cc8f240df51b49f8e2b8afb4cf4f605ee497387f616ec9ecdf2b2bba74
+topic:
+  id: "who-imci-9-1-4-safety-checklist"
+  title: "Lista OMS de verificación de la seguridad de la cirugía"
+  list_subtitle: "9.1.4 · entrada · pausa quirúrgica · salida"
+  last_reviewed: "OpenEvidence-reviewed 2026-08 · WHO Surgical Safety Checklist (not in the 2013 print)"
+  tags: ["cirugía", "lista de verificación", "seguridad", "entrada", "pausa quirúrgica", "salida", "quirófano", "sala de operaciones", "pediátrico"]
+  aliases:
+  - "Lista de verificación de la seguridad de la cirugía"
+  - "Pausa quirúrgica"
+  category: "medical"
+  page_number: 256
+  blocks:
+  - type: "prose"
+    title: "Por qué está aquí"
+    highlight: true
+    markdown: |
+      La lista de verificación **no está en el texto impreso de 2013**. No cuesta nada y su
+      efecto es **máximo en entornos como este**: en los países de ingresos bajos y
+      medianos su uso se asocia a una **mortalidad
+      RR 0.77 y complicaciones RR 0.56**, y en la laparotomía urgente el
+      mayor beneficio absoluto en mortalidad se dio en los países de IDH bajo y medio
+      — donde su adopción es aproximadamente la **mitad** que en los países de IDH alto.
+  - type: "prose"
+    title: "1 · Entrada — antes de la inducción de la anestesia"
+    markdown: |
+      - El paciente ha **confirmado su identidad, el sitio, el procedimiento y el consentimiento**.
+      - **El sitio está marcado**, o el marcado no procede.
+      - **Comprobación de la máquina de anestesia y de la medicación** completa.
+      - El **pulsioxímetro** está colocado en el paciente y funciona.
+      - ¿Tiene el paciente alguna **alergia conocida**?
+      - ¿**Vía aérea difícil o riesgo de aspiración**? Si es así, hay equipo y
+        ayuda disponibles.
+      - ¿**Riesgo de pérdida de sangre > 500 ml (> 7 ml/kg en los niños)**? Si es así,
+        se ha previsto un **acceso IV y líquidos** adecuados.
+  - type: "prose"
+    title: "2 · Pausa quirúrgica — antes de la incisión cutánea"
+    markdown: |
+      - **Todos los miembros del equipo se presentan por su nombre y su función.**
+      - El cirujano, el anestesista y el enfermero **confirman verbalmente** el paciente,
+        el sitio y el procedimiento.
+      - **Eventos críticos previstos:**
+        - **Cirujano:** pasos críticos o inesperados, duración de la operación,
+          pérdida de sangre prevista.
+        - **Anestesista:** cualquier problema específico del paciente.
+        - **Equipo de enfermería:** esterilidad confirmada, problemas o
+          dudas con el equipo.
+      - **¿Se ha dado la profilaxis antibiótica en los últimos 60 min?**
+      - **¿Se muestran las imágenes esenciales?**
+  - type: "prose"
+    title: "3 · Salida — antes de que el paciente salga del quirófano"
+    markdown: |
+      El enfermero **confirma verbalmente con el equipo**:
+      - El **nombre del procedimiento** registrado.
+      - **Los recuentos de instrumentos, gasas y agujas son correctos.**
+      - **Las muestras están etiquetadas**, incluido el nombre del paciente.
+      - Cualquier **problema con el equipo** que deba resolverse.
+      - El cirujano, el anestesista y el enfermero revisan los **aspectos clave de la
+        recuperación y el manejo** de este niño.
+  - type: "prose"
+    title: "Añadidos pediátricos"
+    callout: true
+    markdown: |
+      - Confirme la **dosificación según el peso** — dosis de antibiótico y de anestésico
+        en **mg/kg**, y el plan de líquidos.
+      - Verifique la **vía aérea y el tamaño del tubo** para la edad y el peso.
+      - **Control activo de la temperatura** — un niño pierde calor deprisa.
+      - Un **plan de control de la glucemia**.
+      - Recuerde que el umbral de pérdida de sangre se ajusta al peso:
+        **> 7 ml/kg**, no 500 ml fijos.

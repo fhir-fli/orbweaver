@@ -1,0 +1,120 @@
+# translated-from-sha256: 530d498e5df35ea36cae6347199e859d65b1b236a16871431bdc067dc933791b
+topic:
+  id: "who-imci-6-10-1-severe-dengue"
+  title: "Dengue grave"
+  list_subtitle: "6.10.1 · fuga plasmática · choque · manejo de líquidos"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["dengue grave", "choque por dengue", "fuga plasmática", "manejo de líquidos", "sangrado", "sobrecarga de líquidos", "pediátrico"]
+  aliases:
+  - "Síndrome de choque por dengue"
+  - "Dengue grave"
+  category: "medical"
+  page_number: 188
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      El dengue grave se define por **uno o más** de: **fuga plasmática** que
+      puede llevar al **choque** y a la acumulación de líquidos; **sangrado grave**;
+      **afectación orgánica grave**. **La fuga plasmática es la complicación
+      más importante.** Hay choque si la **presión de pulso es ≤ 20 mmHg** o
+      hay signos de mala perfusión (extremidades frías, relleno capilar
+      lento, pulso rápido y débil). La hipotensión sistólica es un signo **tardío**. El choque
+      precoz (días 2–3), una **presión de pulso muy estrecha (≤ 10 mmHg)** o un
+      pulso/una PA indetectables sugieren una enfermedad muy grave.
+  - type: "prose"
+    title: "Diagnóstico — características del dengue grave"
+    markdown: |
+      Sospeche dengue grave ante fiebre > 2 días más cualquiera de:
+      - **fuga plasmática** — EVF alto o en aumento progresivo; derrames
+        pleurales o ascitis
+      - **compromiso circulatorio / choque** — extremidades frías y sudorosas; relleno
+        capilar > 3 s; pulso débil; presión de pulso estrecha
+      - **sangrado espontáneo** — por la nariz o las encías; heces negras o
+        vómitos en posos de café; hematomas cutáneos o petequias extensas
+      - **alteración de la conciencia** — letargia o inquietud, coma, convulsiones
+      - **afectación gastrointestinal grave** — vómitos persistentes;
+        dolor creciente en el hipocondrio derecho con dolor a la palpación;
+        ictericia.
+  - type: "prose"
+    title: "Manejo de líquidos — pacientes SIN choque (PP > 20 mmHg)"
+    markdown: |
+      Ingrese a todos los niños con dengue grave para tratamiento IV urgente con líquidos y
+      vigilancia de la PA/el EVF.
+      - Dé líquidos IV si hay **vómitos repetidos o un EVF alto/en rápido aumento**.
+      - Use **solo soluciones isotónicas** — suero salino normal, Ringer lactato
+        (Hartmann) o glucosa al 5% en Ringer lactato.
+      - **Empiece con 6 ml/kg/h durante 2 h**, y luego **reduzca a 2–3 ml/kg/h** en cuanto
+        sea posible según la respuesta clínica. Dé el **volumen mínimo** que mantenga
+        una buena perfusión y diuresis. Los líquidos IV suelen ser necesarios solo durante
+        **24–48 h**, ya que la fuga se resuelve espontáneamente.
+  - type: "prose"
+    title: "Manejo de líquidos — pacientes EN choque (PP ≤ 20 mmHg)"
+    callout: true
+    markdown: |
+      **Urgencia. El cristaloide es el líquido de reanimación de elección** — dé
+      **10–20 ml/kg de un cristaloide isotónico** (Ringer lactato o suero salino
+      normal) **en 1 h**.
+      - **Responde** (mejora la perfusión, se amplía la PP) → reduzca a **10 ml/kg/h
+        durante 1 h**, y luego gradualmente a **2–3 ml/kg/h en las 6–8 h siguientes**.
+      - **No responde** (persiste el choque) → otros **20 ml/kg de cristaloide
+        en 1 h**. **Reserve el coloide** (dextrano 40 o un almidón) — **10 ml/kg
+        en 1 h** — para el **choque refractario que no responde al cristaloide**,
+        y vuelva al cristaloide lo antes posible. Use el coloide **con
+        precaución**: el exceso de coloide se asocia a **peores resultados** (más
+        ventilación mecánica). Puede considerarse la **albúmina** donde esté disponible.
+      - Pueden necesitarse más bolos pequeños (**5–10 ml/kg en 1 h**) durante las
+        **24–48 h** siguientes.
+      - **Revise los signos vitales cada hora** (sobre todo la presión de pulso), el EVF y la
+        diuresis. **Suspenda los líquidos IV hacia las ~36–48 h** en la mayoría de los casos — **demasiado
+        líquido puede causar la muerte por sobrecarga hídrica.**
+  - type: "prose"
+    title: "Complicaciones hemorrágicas"
+    markdown: |
+      - El sangrado mucoso suele ser **leve**. El sangrado mayor suele ser
+        **gastrointestinal**, en niños con choque muy grave o prolongado;
+        el sangrado interno puede no ser evidente hasta que se expulsa la primera deposición negra
+        — sospéchelo en un niño que no mejora, se pone muy pálido,
+        con un **EVF en descenso** y un abdomen distendido y doloroso.
+      - **Trombocitopenia profunda (< 20 000/mm³)** → **reposo en cama** estricto,
+        protéjalo de traumatismos y **ninguna inyección IM**.
+      - Vigile el estado clínico, el EVF y el recuento de plaquetas. **La transfusión rara vez
+        es necesaria** — cuando se confirme un sangrado mayor, dé **5–10 ml/kg
+        de sangre total fresca o 10 ml/kg de concentrado de hematíes** lentamente.
+      - **Concentrados de plaquetas** (si los hay) solo para el **sangrado grave** —
+        **no sirven** y pueden ser perjudiciales en la trombocitopenia
+        **sin** sangrado.
+  - type: "prose"
+    title: "Tratamiento de la sobrecarga de líquidos"
+    markdown: |
+      La sobrecarga de líquidos es una complicación importante del tratamiento del choque (líquidos IV en exceso/
+      demasiado rápidos, líquidos hipotónicos, vía IV mantenida demasiado tiempo, grandes volúmenes con una
+      fuga grave).
+      - **Signos precoces:** respiración rápida, tiraje torácico, derrames pleurales
+        grandes, ascitis, edema periorbitario o de partes blandas.
+      - **Signos tardíos:** edema pulmonar, cianosis, choque irreversible.
+      - **En choque + sobrecarga:** bolos pequeños repetidos de **coloide** con
+        **inotrópicos**; **evite los diuréticos** (empeoran la depleción
+        intravascular); la aspiración de grandes derrames/ascitis puede aliviar la respiración
+        (riesgo de sangrado); considere una **ventilación con presión positiva precoz** antes
+        de que aparezca el edema pulmonar.
+      - **Choque resuelto + sobrecarga:** por vía oral o IV, **furosemida 1 mg/kg una o
+        dos veces al día durante 24 h** y oxígeno.
+      - **Choque resuelto + estable:** suspenda los líquidos IV, mantenga reposo estricto en cama durante
+        **24–48 h** (el líquido en exceso se reabsorbe y se elimina por diuresis).
+  - type: "prose"
+    title: "Cuidados de soporte y vigilancia"
+    markdown: |
+      - Trate la fiebre alta con **paracetamol** si causa malestar; **nada de aspirina ni
+        AINE**; **no dé corticoides**.
+      - Las convulsiones son poco frecuentes; si aparecen, manéjelas según el
+        [Cuadro 9](topic:who-imci-chart9-diazepam). Niño inconsciente →
+        [§1.5.3](topic:who-imci-1-5-3-coma-dx).
+      - La hipoglucemia es poco habitual; dé glucosa IV si la hay. Afectación hepática
+        grave → textos pediátricos de referencia.
+      - **Vigilancia:** en el choque — signos vitales **cada hora** (sobre todo la presión de pulso)
+        hasta que esté estable, luego EVF 3–4 veces al día, revisión médica ≥ 4 veces al día, líquidos IV prescritos
+        para un máximo de 6 h cada vez. Sin choque — enfermería controla los signos vitales y el EVF **una vez
+        al día**, el médico a diario. Mida el recuento de plaquetas a diario en la fase aguda;
+        lleve un registro detallado de entradas y salidas de líquidos.

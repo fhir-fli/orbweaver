@@ -1,0 +1,85 @@
+# translated-from-sha256: 4920c140fd1a764063f388a1f3c3afe79a5d266e61ce9b9ed8482c1380993453
+topic:
+  id: "who-imci-a1-5-chest-drain"
+  title: "Drenaje torácico"
+  list_subtitle: "A1.5 · derrame, empiema, neumotórax"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + WSES-AAST 2025"
+  tags: ["procedimientos", "drenaje torácico", "tubo torácico", "derrame pleural", "empiema", "neumotórax", "anexo 1", "pediátrico"]
+  aliases:
+  - "Tubo torácico"
+  - "Toracocentesis"
+  category: "medical"
+  page_number: 348
+  blocks:
+  - type: "prose"
+    title: "Cuándo drenar"
+    highlight: true
+    markdown: |
+      **Los derrames pleurales deben drenarse**, salvo si son pequeños. Drene
+      **ambos lados** si es necesario. Puede que tenga que drenar el tórax **dos o
+      tres veces** si el líquido se sigue acumulando.
+  - type: "prose"
+    title: "Procedimiento diagnóstico"
+    markdown: |
+      - Considere la **sedación (midazolam) o una anestesia ligera con
+        ketamina** (vea la
+        [introducción del Anexo 1](topic:who-imci-a1-practical-procedures) para las
+        dosis). Lávese las manos, póngase guantes estériles; tumbe al niño **boca
+        arriba**.
+      - Limpie el tórax con antiséptico (p. ej., alcohol al 70%). Elija un punto
+        en la **línea axilar media** (lateral del tórax) **justo por debajo del
+        nivel del pezón** (**5.º espacio intercostal**). Infiltre **~1 ml de
+        lidocaína al 1%** en la piel y el tejido subcutáneo.
+      - Introduzca una aguja o un catéter a través de la piel y la pleura y **aspire**
+        para confirmar el líquido. Extraiga una muestra para microscopía y otras pruebas.
+      - **Si el líquido es claro** (color paja o pardusco): extraiga lo suficiente
+        para aliviar la dificultad respiratoria, y luego cubra el sitio. Considere en el diagnóstico
+        diferencial la **TB** (vea el
+        [§4.7.2](topic:who-imci-4-7-2-tuberculosis)).
+      - **Si el líquido es pus fluido o turbio (como leche):** deje el catéter
+        colocado para poder extraer más pus varias veces al día; **selle el extremo** para que
+        no entre aire.
+      - **Si el líquido es pus espeso** que no pasa con facilidad por la aguja
+        o el catéter → **coloque un tubo torácico.**
+  - type: "prose"
+    title: "Colocación de un tubo torácico"
+    markdown: |
+      - Elija y prepare el sitio como antes. Haga una **incisión cutánea de 2–3 cm**
+        a lo largo del espacio intercostal, **justo por encima de la costilla inferior** (para evitar
+        los vasos que hay bajo el borde inferior de cada costilla).
+      - Use una **pinza estéril** para atravesar el tejido subcutáneo justo
+        por encima del borde superior de la costilla, y **perfore la pleura**.
+      - Introduzca un **dedo enguantado** en la incisión y abra un trayecto hasta la
+        pleura. (No es posible en los lactantes.)
+      - Sujete el **tubo de drenaje** con la pinza e introdúzcalo varios
+        centímetros, **apuntando hacia arriba**. Asegúrese de que todos los orificios de drenaje quedan
+        dentro del tórax. **Tamaño según la edad:** recién nacido **10–12 Fr**, lactante
+        **12–16 Fr**, niño **16–24 Fr**, adolescente **24–32 Fr** (el empiema
+        necesita un calibre mayor; un **pigtail de pequeño calibre 8.5–14 Fr** basta en
+        un neumotórax simple o un derrame fluido).
+      - Conéctelo a un **frasco colector con sello de agua**. Suture
+        para fijarlo, fíjelo con esparadrapo y aplique un apósito de gasa.
+  - type: "prose"
+    title: "⚠ Toracocentesis con aguja — neumotórax a tensión"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      En un **paciente que se deteriora rápidamente por un neumotórax a tensión
+      potencialmente mortal** (vea el [§4.3.3](topic:who-imci-4-3-3-pneumothorax)),
+      puede necesitarse una descompresión inmediata con aguja antes del drenaje torácico:
+      - Identifique el **2.º espacio intercostal en la línea medioclavicular** en
+        el **lado del neumotórax** (el contrario a la desviación traqueal, el
+        mismo que la hiperresonancia). El **5.º espacio intercostal,
+        línea axilar media** es un **sitio alternativo** (mejor en un niño
+        más grande, en el que la pared torácica anterior puede ser demasiado gruesa).
+      - Limpie la pared torácica; conecte una jeringa a una cánula IV / sobre
+        aguja. **Introdúzcala justo por encima de la costilla inferior, aspirando todo
+        el tiempo.**
+      - Si se aspira aire, **retire la aguja, dejando colocada la cánula de
+        plástico**; fíjela con esparadrapo y **coloque un drenaje torácico lo antes
+        posible.**
+      - **Donde haya capacidad quirúrgica, se prefiere la toracostomía digital (simple)**
+        — la descompresión con aguja tiene una tasa de fracaso importante.

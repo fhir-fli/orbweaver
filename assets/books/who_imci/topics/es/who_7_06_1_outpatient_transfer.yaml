@@ -1,0 +1,45 @@
+# translated-from-sha256: d10fe4b6d35f402e8d90ca9ee60734d162c9d4533ef2b2cd2b0691ec2fa56595
+topic:
+  id: "who-imci-7-6-1-outpatient-transfer"
+  title: "Traslado a atención ambulatoria"
+  list_subtitle: "7.6.1 · fase de rehabilitación · no por la antropometría"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["traslado ambulatorio", "DAG", "rehabilitación", "pediátrico"]
+  aliases:
+  - "Traslado ambulatorio en la DAG"
+  category: "medical"
+  page_number: 219
+  blocks:
+  - type: "prose"
+    title: "Traslado durante la rehabilitación — no por la antropometría"
+    highlight: true
+    markdown: |
+      Los niños ingresados con DAG complicada pueden pasar a **atención ambulatoria
+      durante la fase de rehabilitación**. La decisión **NO debe basarse en
+      alcanzar objetivos antropométricos o de peso para la talla concretos**.
+      Traslade cuando el niño:
+      - haya **completado el tratamiento antibiótico parenteral** y esté **clínicamente
+        bien y alerta**
+      - tenga las **complicaciones médicas resueltas**
+      - haya **recuperado por completo el apetito** y coma bien
+      - tenga el **edema reducido o resuelto**.
+
+      Tenga en cuenta los **factores sociales** (pérdida de ingresos, cuidado de otros
+      hijos) y valore el **apoyo comunitario** disponible — el niño necesita
+      atención continuada de forma ambulatoria para completar la rehabilitación.
+  - type: "prose"
+    title: "Prepare a la familia"
+    markdown: |
+      Prepare a los padres para la atención ambulatoria / comunitaria y vincúlelos a un programa
+      de nutrición con alimento terapéutico semanal, vacunas y vitamina A sistemática.
+      La madre/el cuidador debe:
+      - estar **disponible para cuidar al niño**
+      - haber recibido **consejería sobre la alimentación** (tipos, cantidad, frecuencia)
+      - tener los **recursos para alimentar al niño** (si no, dé consejos y el
+        apoyo disponible).
+
+      Al trasladarlo, proporcione **ATLC**, complete el ciclo de **amoxicilina oral**,
+      y organice **visitas de seguimiento semanales** — un ECA por conglomerados halló que las visitas
+      **mensuales** dieron **menor recuperación y mayor mortalidad** que las semanales. Considere el
+      **«PB familiar» (Family MUAC)** — enseñar a los cuidadores a medir el PB en casa para detectar
+      el empeoramiento precoz entre visitas.

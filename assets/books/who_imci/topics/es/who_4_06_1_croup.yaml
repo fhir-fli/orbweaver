@@ -1,0 +1,67 @@
+# translated-from-sha256: cd402943e1d508209a4a202f43878ab7c727d11d9750b6e6b070ce66b64471b2
+topic:
+  id: "who-imci-4-6-1-croup"
+  title: "Crup viral"
+  list_subtitle: "4.6.1 · tos perruna · corticoides · adrenalina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["crup", "estridor", "dexametasona", "budesonida", "adrenalina", "vía aérea", "pediátrico"]
+  aliases:
+  - "Crup"
+  category: "medical"
+  page_number: 102
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Obstrucción de la **vía aérea alta** que, cuando es grave, puede ser
+      potencialmente mortal. La mayoría de los episodios graves se dan en niños de **≤ 2 años**,
+      causados por diversos virus respiratorios. Para el crup asociado al
+      **sarampión**, vea la p.175.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      - **Crup leve:** fiebre; voz ronca; tos perruna / seca; estridor
+        solo cuando el niño está **agitado**.
+      - **Crup grave** — además: **estridor en reposo**; respiración rápida
+        y tiraje subcostal; **cianosis o SpO₂ ≤ 90%**.
+  - type: "prose"
+    title: "Tratamiento"
+    markdown: |
+      - **Crup leve** → cuidados en casa: líquidos, lactancia materna/alimentación según
+        corresponda.
+      - **Crup grave** → **ingrese**; evite los procedimientos invasivos salvo que haya un
+        anestesista presente (pueden precipitar una obstrucción completa).
+      - **Corticoide** (lo antes posible): una sola dosis de **dexametasona
+        oral 0.6 mg/kg (máx. 12 mg)** (o equivalente), o
+        **prednisolona**, o **budesonida nebulizada 2 mg**. Disuelva el comprimido
+        en una cucharada de agua si el niño no puede tragarlo; repítala si el
+        niño vomita. Una sola dosis trata incluso el crup leve y lo acorta.
+      - **Adrenalina nebulizada** (con estridor en reposo / moderado–grave):
+        **0.5 ml/kg de 1:1000, máx. 5 ml** (1:1000 = 1 mg/ml, es decir, 0.5 mg/kg,
+        máx. 5 mg), diluida a 3–5 ml con suero salino. Si es eficaz, repítala con una frecuencia
+        de hasta cada hora con vigilancia estrecha — la mejoría puede ser **temporal
+        (~2 h)**, así que observe si hay **efecto rebote** antes del alta.
+      - **Los antibióticos no son eficaces** y no deben darse.
+  - type: "prose"
+    title: "Vigile la vía aérea — intubación / traqueostomía"
+    callout: true
+    markdown: |
+      Vigile de cerca; asegúrese de que se puede hacer de inmediato una **intubación / traqueostomía**
+      de urgencia — la obstrucción puede producirse de repente. Si hay signos de
+      **obstrucción completa inminente** (tiraje subcostal grave,
+      inquietud), **intube de inmediato**; si no es posible, traslade
+      con urgencia. Traqueostomía solo por personal con experiencia. **Evite el oxígeno salvo que
+      haya una obstrucción inminente** (un catéter nasal/nasofaríngeo puede
+      alterar al niño y precipitar la obstrucción) — pero déselo si la
+      obstrucción es inminente y se está organizando la intubación/traqueostomía.
+      **Pida ayuda** (anestesista + cirujano).
+  - type: "prose"
+    title: "Cuidados de soporte y vigilancia"
+    markdown: |
+      Mantenga al niño **tranquilo**; evite molestarlo. Paracetamol para la fiebre que causa
+      malestar ≥ 39 °C. Fomente la lactancia materna y los líquidos orales; **evite los
+      líquidos parenterales / la cánula IV** (la angustia puede precipitar la obstrucción).
+      **No** use tiendas de nebulización, sedantes ni antitusígenos. El personal de enfermería valora
+      el estado respiratorio **cada 3 h**, los médicos dos veces al día; mantenga la cama cerca
+      del control de enfermería para detectar pronto una obstrucción inminente.

@@ -1,0 +1,36 @@
+# translated-from-sha256: afe8ec96ead92a8f9155ff262290d95f82d267cc91f164098ddd59b83f45c529
+topic:
+  id: "who-imci-9-4-7-incarcerated-hernia"
+  title: "Hernia incarcerada"
+  list_subtitle: "9.4.7 · tumefacción dolorosa no reducible · redúzcala con suavidad"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + SIS 2017"
+  tags: ["cirugía", "hernia incarcerada", "obstrucción intestinal", "pediátrico"]
+  aliases:
+  - "Hernia incarcerada"
+  category: "medical"
+  page_number: 286
+  blocks:
+  - type: "prose"
+    title: "Intestino atrapado en la hernia"
+    highlight: true
+    markdown: |
+      Se produce cuando el intestino u otra estructura intraabdominal (p. ej., el epiplón) queda
+      **atrapado en la hernia**.
+      - **Tumefacción dolorosa no reducible** en una hernia inguinal (o, muy rara vez,
+        umbilical).
+      - Signos de **obstrucción intestinal** (vómitos, distensión) si el intestino
+        está atrapado.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **Valoración urgente** por un cirujano con experiencia en cirugía pediátrica.
+      - **Intente la reducción** con una **presión firme y constante**, siempre que
+        **no haya signos de estrangulación ni de perforación**. Si no se reduce
+        con facilidad, es necesaria una **operación**.
+      - **No dé nada por vía oral;** líquidos IV; **sonda nasogástrica** si hay vómitos o
+        distensión.
+      - Si se sospecha **compromiso intestinal**: **ceftriaxona +
+        metronidazol donde los haya**; si no, **ampicilina
+        (50 mg/kg IM/IV cada 6 h) + gentamicina (7.5 mg/kg IM/IV una vez
+        al día) + metronidazol (10 mg/kg 3 veces al día)**.

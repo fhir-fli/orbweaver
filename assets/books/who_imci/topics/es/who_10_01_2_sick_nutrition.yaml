@@ -1,0 +1,107 @@
+# translated-from-sha256: 24c66865bce4524600668168da37d3cbe0aead09693800fa6f7cc29a45a0c5cd
+topic:
+  id: "who-imci-10-1-2-sick-nutrition"
+  title: "Alimentación del niño enfermo"
+  list_subtitle: "10.1.2 · no suspenda la comida · comidas de recuperación"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["cuidados de soporte", "nutrición", "niño enfermo", "crecimiento de recuperación", "pediátrico"]
+  aliases:
+  - "Manejo nutricional de los niños enfermos"
+  - "Alimentación de recuperación"
+  category: "medical"
+  page_number: 299
+  blocks:
+  - type: "prose"
+    title: "Principios de la alimentación de un niño enfermo"
+    highlight: true
+    markdown: |
+      - **Continúe la lactancia materna.**
+      - **No suspenda la comida.**
+      - Dé **tomas pequeñas y frecuentes**, cada **2–3 h**.
+      - **Persuada, anime y tenga paciencia.**
+      - Alimente por **sonda nasogástrica** si el niño tiene anorexia grave.
+      - **Favorezca el crecimiento de recuperación** cuando vuelva el apetito.
+  - type: "prose"
+    title: "La comida debe ser"
+    markdown: |
+      - **apetecible** (para el niño),
+      - **fácil de comer** (consistencia blanda o líquida),
+      - **fácil de digerir**,
+      - **nutritiva** — rica en energía y nutrientes.
+
+      Proporcione suficientes **alimentos energéticos** y **proteínas de alta calidad**.
+      Se recomiendan los alimentos ricos en **aceite o grasa**; que **hasta el 30–40% de las calorías**
+      sean grasa ayuda a lograr un aporte energético alto. Dé **suplementos de vitaminas y
+      minerales**. Anime al niño a comer **cantidades relativamente pequeñas
+      con frecuencia**; los niños a los que se deja comer solos o que compiten con sus hermanos
+      pueden no comer lo suficiente. Una **nariz tapada** con moco seco/espeso dificulta la
+      alimentación — ponga **gotas de suero salino** en la nariz con una mecha humedecida.
+  - type: "prose"
+    title: "El niño que no puede comer"
+    callout: true
+    markdown: |
+      Una minoría de niños no puede comer durante algunos días (alteración de la conciencia en la
+      meningitis, dificultad respiratoria en la neumonía grave) y puede necesitar alimentación
+      por **sonda nasogástrica**. Reduzca el **riesgo de aspiración** dando
+      **volúmenes pequeños con frecuencia** y asegurándose de que la sonda está en el **estómago**
+      antes de cada toma. Durante la **convalecencia**, aumente la alimentación para compensar el
+      peso perdido — ofrezca al menos **una comida adicional al día** a medida que aumente
+      el apetito.
+  - type: "prose"
+    title: "Comidas de recuperación"
+    markdown: |
+      Las recetas de recuperación aportan unas **100 kcal y 3 g de proteína por 100 ml**;
+      cada ración aporta aproximadamente **200 kcal y 6 g de proteína**. Un niño
+      debe comer **siete comidas en 24 h**. Puede ser necesario
+      **suplementar estas recetas con vitaminas y minerales**.
+  - type: "table"
+    title: "Receta 1 — papilla sin leche (para preparar 1 litro)"
+    columns: ["Ingrediente", "Por litro", "Por ración"]
+    column_flex: [5, 3, 3]
+    rows:
+    - cells: ["Harina de cereal", "100 g", "20 g"]
+    - cells: ["Pasta de cacahuate o de semillas oleaginosas", "100 g", "20 g"]
+    - cells: ["Azúcar", "50 g", "10 g"]
+  - type: "prose"
+    title: "Receta 1 — preparación"
+    markdown: |
+      Prepare una **papilla espesa**, luego incorpore la pasta y el azúcar y complete hasta
+      1 litro.
+  - type: "table"
+    title: "Receta 2 — papilla con leche / arroz con leche (para preparar 1 litro)"
+    columns: ["Ingrediente", "Por litro", "Por ración"]
+    column_flex: [5, 3, 3]
+    rows:
+    - cells: ["Harina de cereal", "125 g", "25 g"]
+    - cells: ["Leche (entera, fresca o de larga duración)", "600 ml", "120 ml"]
+    - cells: ["Azúcar", "75 g", "15 g"]
+    - cells: ["Aceite o margarina", "25 g", "5 g"]
+  - type: "prose"
+    title: "Receta 2 — preparación"
+    markdown: |
+      Prepare una **papilla espesa** con leche y un poco de agua (o use 75 g de leche
+      en polvo en lugar de los 600 ml de leche líquida), luego añada el azúcar y el aceite; complete
+      hasta 1 litro. Para el **arroz con leche**, sustituya la harina de cereal por la misma
+      cantidad de arroz. Las versiones a base de arroz, maíz y comida familiar
+      (**Recetas 3–5**) pueden prepararse con alimentos disponibles localmente.
+  - type: "prose"
+    title: "Recomendaciones de alimentación por edad (Cuadro 16)"
+    markdown: |
+      - **Hasta los 6 meses:** amamante tantas veces como el niño quiera, de día y de noche,
+        **al menos 8 veces en 24 h**; amamantar con frecuencia produce más leche. Si tiene < 1
+        semana y bajo peso al nacer, aliméntelo al menos cada 3 h (despiértelo pasadas 3 h). No le dé
+        **ningún otro alimento ni líquido**. Si tiene > 4 meses, parece hambriento y no
+        gana peso, añada pequeñas cantidades de alimento complementario una o dos veces al
+        día después de amamantar.
+      - **6–12 meses:** amamante tantas veces como quiera; dé raciones adecuadas de
+        alimentos complementarios ricos en nutrientes **3 veces/día si es amamantado** (5 veces
+        más 1–2 tazas de leche si no es amamantado).
+      - **12 meses–2 años:** amamante según desee; dé una variedad de alimentos
+        familiares y **1–2 refrigerios** entre comidas; siga animando al niño.
+      - **≥ 2 años:** **tres comidas familiares al día** más **dos refrigerios nutritivos**;
+        hable con el niño durante las comidas y mantenga el contacto visual.
+
+      La **guía de la OMS de 2023 sobre alimentación complementaria** (6–23 meses) destaca una
+      **dieta variada** — que incluya **alimentos de origen animal, legumbres, frutos secos, frutas y
+      verduras** — y la **alimentación receptiva**, **evitando los alimentos con azúcar
+      y sal añadidos** y las bebidas azucaradas.

@@ -1,0 +1,97 @@
+# translated-from-sha256: 6decee8492e6255faa96819b8da0c084e1f0639ff3ccd6664e6fd87375e34927
+topic:
+  id: "who-imci-8-2-3-side-effects"
+  title: "Efectos adversos y vigilancia"
+  list_subtitle: "8.2.3 · Cuadro 26 · SIRI · vigilancia de la carga viral"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["VIH", "TAR", "efectos adversos", "SIRI", "carga viral", "pediátrico"]
+  aliases:
+  - "Efectos adversos del TAR"
+  - "SIRI"
+  category: "medical"
+  page_number: 235
+  blocks:
+  - type: "prose"
+    title: "Vigile la respuesta y la toxicidad"
+    highlight: true
+    markdown: |
+      Vigile la respuesta al TAR y sus efectos adversos en **todos** los niños — con
+      revaloración periódica del estado clínico, la **carga viral** y los síntomas de
+      toxicidad farmacológica.
+  - type: "table"
+    title: "Cuadro 26 · Efectos adversos frecuentes (fármacos ancla)"
+    columns: ["Fármaco", "Efectos adversos", "Comentarios"]
+    column_flex: [3, 5, 5]
+    rows:
+    - cells: ["DTG (INI)", "Aumento de peso, insomnio, cefalea; lesión hepática rara", "Ancla preferida; muy bien tolerado"]
+    - cells: ["BIC (INI)", "Cefalea, diarrea, náuseas", "Bien tolerado; como BIC/FTC/TAF"]
+    - cells: ["RAL (INI)", "Insomnio, cefalea, exantema", "Recién nacidos; dosis dos veces al día"]
+    - cells: ["EFV (INNTI)", "Sueños vívidos, mareo, exantema", "Ya no es de primera línea preferida; tomar por la noche"]
+    - cells: ["NVP (INNTI)", "Exantema, hepatotoxicidad", "Sobre todo en recién nacidos; interacciones farmacológicas"]
+    - cells: ["LPV/r (IP)", "Diarrea, náuseas; sabor amargo", "Hay gránulos termoestables, pero el mal sabor limita la adherencia"]
+    - cells: ["ATV (IP)", "Ictericia, PR prolongado, nefrolitiasis", "IP alternativo"]
+  - type: "table"
+    title: "Cuadro 26 · Base de INTI"
+    columns: ["Fármaco", "Efectos adversos", "Comentarios"]
+    column_flex: [3, 5, 5]
+    rows:
+    - cells: ["ABC", "Hipersensibilidad, fiebre, exantema con mucositis — si aparecen, SUSPÉNDALO y no lo reintroduzca nunca", "Base preferida; cribe HLA-B*5701 **donde sea posible** — si no puede hacerse la prueba, aconseje y vigile durante 6 semanas en lugar de no darlo (§8.2.1); los comprimidos pueden triturarse"]
+    - cells: ["3TC / FTC", "Cefalea, dolor abdominal, náuseas (bien tolerados)", "Base"]
+    - cells: ["ZDV (AZT)", "Cefalea, anemia, neutropenia", "INTI alternativo"]
+    - cells: ["TAF", "Cefalea, náuseas", "Mejor seguridad renal / ósea que el TDF"]
+    - cells: ["TDF", "Insuficiencia renal; menor densidad mineral ósea", "Se mantiene, pero se prefiere el TAF"]
+  - type: "prose"
+    title: "DTG y defectos del tubo neural"
+    markdown: |
+      Una señal inicial (Tsepamo, Botsuana) sugirió un pequeño riesgo de **defectos del
+      tubo neural** con el **DTG periconcepcional**. Los datos actualizados muestran que el riesgo es
+      **muy pequeño** (**~0.19% frente a ~0.09%** de base). El DTG puede usarse en
+      **adolescentes en edad fértil** con la consejería adecuada.
+      Efecto general del TAR a largo plazo: **lipodistrofia** (históricamente causada por
+      la d4T, ya retirada).
+  - type: "prose"
+    title: "Síndrome inflamatorio de reconstitución inmunitaria (SIRI)"
+    callout: true
+    markdown: |
+      El **SIRI** es un espectro de signos y síntomas debidos a la recuperación inmunitaria semanas o
+      meses después de iniciar el TAR — sobre todo en los niños que empiezan con **CD4 muy
+      bajos (< 15%)**. Refleja el **desenmascaramiento** de una infección latente/subclínica
+      o la reactivación de enfermedades tratadas previamente. Las más frecuentes:
+      **TB**, PCP/criptosporidiosis, **VHS** e infecciones fúngicas/parasitarias.
+      Donde la vacunación con BCG es sistemática, el **SIRI asociado a la BCG** es frecuente.
+
+      La mayoría de los SIRI paradójicos se resuelven espontáneamente o con AINE, pero algunos
+      episodios son graves y pueden ser mortales:
+      - **Dé el tratamiento específico** de la infección oportunista.
+      - **Inicie un tratamiento antiinflamatorio.**
+      - Si empeora progresivamente, un ciclo corto de **corticoides** y,
+        rara vez, la suspensión temporal del TAR. **Reinicie la misma pauta**
+        cuando el SIRI haya mejorado.
+  - type: "prose"
+    title: "Calendario de vigilancia"
+    markdown: |
+      **La carga viral es la herramienta de vigilancia preferida.** Mida la CV a los **6 meses**
+      del inicio del TAR, a los **12 meses**, y luego **cada 12 meses** si está
+      suprimida (< 1000 copias/ml). Los CD4 cada 6 meses siguen siendo útiles pero son
+      **secundarios** a la carga viral.
+
+      Tras iniciar el TAR, revise a las **1–2 semanas** la tolerancia y la adherencia,
+      y luego a las **2–4 semanas** para las pruebas de laboratorio.
+      - **lactantes < 12 meses:** semanas 2, 4 y 8, y luego cada 4 semanas durante el año 1.
+      - **niños > 12 meses:** semanas 2, 4, 8 y 12, y luego cada 2–3 meses
+        una vez estabilizados.
+      - en cualquier momento si **preocupa al cuidador** o hay una enfermedad intercurrente.
+
+      **Signos de buena respuesta:** mejor crecimiento; mejoría de los síntomas
+      neurológicos y del desarrollo; menor frecuencia de infecciones.
+  - type: "prose"
+    title: "Seguimiento a largo plazo"
+    markdown: |
+      - Un **clínico** debe ver al niño al menos cada **3 meses**.
+      - Un **profesional no clínico** (p. ej., el farmacéutico) valora la adherencia y da
+        consejería sobre la adherencia.
+      - Los niños clínicamente inestables deben verse **con más frecuencia**.
+
+      **Vigile en cada visita:** peso y talla; neurodesarrollo; adherencia;
+      **carga viral** según el calendario (y CD4 cada 6 meses si los hay);
+      pruebas de laboratorio guiadas por los síntomas (Hb con ZDV, ALT).

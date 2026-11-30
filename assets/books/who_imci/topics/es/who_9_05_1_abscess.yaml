@@ -1,0 +1,39 @@
+# translated-from-sha256: b6e77ee42f5fab6c2223dd3628e228c527319b381612e8d035374f4573bd0be0
+topic:
+  id: "who-imci-9-5-1-abscess"
+  title: "Absceso"
+  list_subtitle: "9.5.1 · incisión y drenaje · cloxacilina / clindamicina"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["cirugía", "absceso", "incisión y drenaje", "pediátrico"]
+  aliases:
+  - "Absceso"
+  category: "medical"
+  page_number: 287
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      Un absceso es una colección de pus casi en cualquier parte del cuerpo.
+      - **Fiebre, tumefacción, dolor a la palpación y una masa fluctuante.**
+      - Determine la causa (inyección, cuerpo extraño, infección ósea subyacente).
+        Los **abscesos por inyección** suelen aparecer **2–3 semanas** después de una inyección.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **La incisión y el drenaje son la piedra angular** (los abscesos grandes pueden requerir
+        anestesia general). Envíe el aspirado para microscopía y cultivo (incluida la
+        **TB** — importante donde la TB es prevalente) si es posible.
+      - **Un absceso simple bien drenado sin celulitis circundante puede requerir
+        poco o ningún antibiótico** — pero donde el seguimiento no es fiable, un **ciclo
+        corto es un margen de seguridad razonable**: **cloxacilina 25–50 mg/kg 4 veces
+        al día durante ~5 días** o hasta que se resuelva la celulitis circundante.
+      - **Donde el SARM adquirido en la comunidad es prevalente**, use **clindamicina
+        (10–13 mg/kg 3–4 veces al día)** — en la Lista de Medicamentos Esenciales de la OMS — como
+        alternativa a la cloxacilina.
+      - Si se sospecha **flora intestinal** (p. ej., absceso perirrectal): se prefiere **ceftriaxona
+        (80 mg/kg IV una vez al día) + metronidazol (10 mg/kg 3 veces al día)**
+        — evita la vigilancia de niveles que requiere la gentamicina, que
+        a menudo no está disponible en el primer nivel de referencia. (La antigua pauta de ampicilina +
+        gentamicina + metronidazol sigue siendo un sustituto aceptable.)

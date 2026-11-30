@@ -1,0 +1,29 @@
+# translated-from-sha256: c7068c9c211bc93489034dcdecace90485bdba427a5b427c4b63d869f65ca11a
+topic:
+  id: "who-imci-3-11-preterm-lbw"
+  title: "Lactantes prematuros y de bajo peso al nacer"
+  list_subtitle: "3.11 · según el peso / la gestación"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (no material change)"
+  tags: ["prematuro", "bajo peso al nacer", "bpn", "método madre canguro", "recién nacido", "pediátrico"]
+  aliases:
+  - "Prematuro"
+  - "Bajo peso al nacer"
+  category: "medical"
+  page_number: 58
+  blocks:
+  - type: "prose"
+    title: "Según el peso y la gestación"
+    highlight: true
+    markdown: |
+      Los lactantes prematuros y de bajo peso al nacer tienen riesgo de **hipotermia,
+      problemas de alimentación, apnea, síndrome de dificultad respiratoria, infección y
+      enterocolitis necrosante** — **cuanto más pequeño el lactante, mayor el
+      riesgo**. El manejo se estratifica según el peso al nacer / la gestación:
+      - **2.0–2.5 kg (35–36 semanas)** — suelen mamar y regular solos la
+        temperatura ([§3.11.1](topic:who-imci-3-11-1-lbw-moderate)).
+      - **< 2.0 kg (< 35 semanas)** — ingreso en cuidados especiales
+        ([§3.11.2](topic:who-imci-3-11-2-lbw-small)).
+
+      Vea también los **problemas frecuentes**
+      ([§3.11.3](topic:who-imci-3-11-3-lbw-problems)) y el **alta y
+      seguimiento** ([§3.11.4](topic:who-imci-3-11-4-lbw-discharge)).

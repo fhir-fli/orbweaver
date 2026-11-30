@@ -1,0 +1,42 @@
+# translated-from-sha256: 0acb785bb6e6e4975052e07d68c77e7520d7c913c44ab320bf3bdcc8bc89adad
+topic:
+  id: "who-imci-9-2-congenital"
+  title: "Anomalías congénitas"
+  list_subtitle: "9.2 · fisura · intestino · defectos de pared · cadera · pie zambo"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["cirugía", "anomalías congénitas", "recién nacido", "pediátrico"]
+  aliases:
+  - "Anomalías congénitas"
+  - "Defectos congénitos"
+  category: "medical"
+  page_number: 264
+  blocks:
+  - type: "prose"
+    title: "Reconózcalas pronto"
+    highlight: true
+    markdown: |
+      Hay muchos tipos de anomalías congénitas, pero solo unos pocos son frecuentes. Algunas
+      requieren **atención quirúrgica urgente**; otras pueden esperar a que el niño sea
+      mayor. El **reconocimiento precoz** mejora los resultados y permite informar a los padres
+      de las opciones de tratamiento.
+  - type: "prose"
+    title: "Esta sección abarca"
+    markdown: |
+      - [Labio leporino y fisura palatina](topic:who-imci-9-2-1-cleft) — alimentación, momento de la
+        reparación, secuencia de Robin.
+      - [Obstrucción intestinal (recién nacido)](topic:who-imci-9-2-2-bowel-obstruction) —
+        vómito bilioso = urgencia.
+      - [Defectos de la pared abdominal](topic:who-imci-9-2-3-wall-defects) —
+        gastrosquisis / onfalocele.
+      - [Mielomeningocele](topic:who-imci-9-2-4-myelomeningocoele) — reparación
+        prenatal, ácido fólico.
+      - [Displasia del desarrollo de la cadera](topic:who-imci-9-2-5-hip-dislocation)
+        — Barlow/Ortolani, arnés de Pavlik.
+      - [Pie equinovaro (pie zambo)](topic:who-imci-9-2-6-talipes) — método de
+        Ponseti.
+  - type: "prose"
+    title: "Anomalías múltiples → evaluación genética"
+    markdown: |
+      Un lactante con **anomalías congénitas múltiples** requiere una **evaluación
+      genética** (el microarray cromosómico y otras pruebas se recomiendan ahora de forma
+      generalizada) — remita donde sea posible.

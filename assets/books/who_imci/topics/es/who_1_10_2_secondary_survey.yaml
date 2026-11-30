@@ -1,0 +1,63 @@
+# translated-from-sha256: 220344d89df1cc5ccff5835a78c71096ade17c002ed6d3fbdb58e33aa9141bf6
+topic:
+  id: "who-imci-1-10-2-secondary-survey"
+  title: "Traumatismo — revisión secundaria"
+  list_subtitle: "1.10.2 · de la cabeza a los pies, pruebas, tratamiento"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + ERC 2021 / PTHSCC 2023"
+  tags: ["traumatismo", "revisión secundaria", "de la cabeza a los pies", "analgesia", "transfusión", "aiepi", "pediátrico"]
+  aliases:
+  - "Revisión secundaria"
+  category: "medical"
+  page_number: 39
+  blocks:
+  - type: "prose"
+    title: "Cuándo"
+    highlight: true
+    markdown: |
+      Haga la revisión secundaria **solo cuando la vía aérea, la respiración, la circulación
+      y la conciencia estén estables**.
+  - type: "prose"
+    title: "Exploración de la cabeza a los pies"
+    markdown: |
+      - **Cabeza:** anomalías del cuero cabelludo y oculares, oídos externos,
+        lesiones de partes blandas periorbitarias
+      - **Cuello:** heridas penetrantes, enfisema subcutáneo, desviación
+        traqueal, aspecto de las venas del cuello
+      - **Neurológico:** nivel de conciencia (**AVPU**), actividad motora de la médula
+        espinal, sensibilidad, reflejos
+      - **Tórax:** clavículas y todas las costillas, ruidos respiratorios, ruidos cardíacos
+      - **Abdomen:** herida penetrante (requiere exploración quirúrgica), traumatismo
+        cerrado, tacto rectal cuando sea necesario
+      - **Pelvis y extremidades:** fracturas, pulsos periféricos, cortes, hematomas
+  - type: "prose"
+    title: "Pruebas"
+    markdown: |
+      - **Radiografías** según indicación: tórax, cuello lateral, pelvis, columna
+        cervical (las siete vértebras), huesos largos, cráneo.
+      - **Ecografía** abdominal para buscar hemorragia interna o lesión de
+        órganos.
+  - type: "prose"
+    title: "Tratamiento"
+    highlight: true
+    markdown: |
+      - **Choque:** dé **10 ml/kg de cristaloide equilibrado** (no 20 ml/kg)
+        y revalore; **minimice el cristaloide total**
+        ([Cuadro 7](topic:who-imci-chart7-iv-fluids-shock)).
+      - **Choque hemorrágico:** pase pronto a **hemoderivados equilibrados**
+        (1:1 plasma : concentrado de hematíes, o **sangre total del grupo O de bajo título**) —
+        **20 ml/kg de sangre total** o **10 ml/kg de concentrado de hematíes**.
+      - **Ácido tranexámico 15–20 mg/kg IV (máx. 1 g) en las 3 h** siguientes a la lesión,
+        **luego infusión de 2 mg/kg/h durante ≥ 8 h**.
+      - **Sin traumatismo craneal:** **morfina 0.05–0.1 mg/kg IV** para el dolor, luego
+        incrementos de **0.01–0.02 mg/kg** cada 10 min según efecto.
+      - **Trate la hipoglucemia**
+        ([Cuadro 10](topic:who-imci-chart10-glucose)).
+  - type: "prose"
+    title: "Hipotensión permisiva"
+    markdown: |
+      En la **hemorragia no controlada sin traumatismo craneal**, busque una
+      **estabilidad hemodinámica mínima** (hipotensión permisiva) en lugar
+      de una presión arterial normal. **No hay objetivos de PA pediátricos específicos
+      establecidos** (el objetivo de PAS de 80–90 mmHg del adulto no se aplica a los
+      niños) — busque la estabilidad mínima, no una cifra. En el **TCE con
+      hemorragia, mantenga una presión arterial normal**.

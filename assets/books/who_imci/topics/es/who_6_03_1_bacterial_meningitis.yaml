@@ -1,0 +1,154 @@
+# translated-from-sha256: 37d6a7dbcb829dbb31c8b2fc8f3095acf957cbd3c0ee87137141afbd69f260bc
+topic:
+  id: "who-imci-6-3-1-bacterial-meningitis"
+  title: "Meningitis bacteriana"
+  list_subtitle: "6.3.1 · PL · ceftriaxona · dexametasona"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["meningitis bacteriana", "punción lumbar", "ceftriaxona", "vancomicina", "cefotaxima", "cloranfenicol", "dexametasona", "pediátrico"]
+  aliases:
+  - "Meningitis bacteriana"
+  category: "medical"
+  page_number: 167
+  blocks:
+  - type: "prose"
+    title: "Qué es"
+    highlight: true
+    markdown: |
+      Una enfermedad grave con considerable morbilidad y mortalidad. **Ningún
+      signo clínico aislado es diagnóstico**, pero son frecuentes **fiebre + convulsiones + signos
+      meníngeos + alteración de la conciencia**. Considere la **encefalitis
+      viral** y la **meningitis tuberculosa** en el diagnóstico diferencial.
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      **Antecedentes de:** convulsiones; vómitos; incapacidad para beber/mamar;
+      cefalea o dolor en la nuca; irritabilidad; traumatismo craneal
+      reciente.
+      **A la exploración:** alteración de la conciencia; rigidez de nuca; convulsiones
+      repetidas; **fontanela abombada** (lactantes); **exantema petequial
+      o purpúrico que no se blanquea**; letargia; irritabilidad; signos de traumatismo craneal
+      (posible fractura de cráneo).
+      **Signos de hipertensión intracraneal:** disminución de la conciencia;
+      **pupilas desiguales**; postura rígida o **posturas anormales (opistótonos)**; parálisis
+      focal de un miembro; respiración irregular.
+  - type: "prose"
+    title: "Pruebas de laboratorio"
+    markdown: |
+      - La **punción lumbar** y el examen del LCR confirman el diagnóstico. **Si el
+        LCR es turbio, asuma una meningitis e inicie el tratamiento** mientras espera
+        la confirmación.
+      - **LCR:** glucosa baja (< 1.5 mmol/L, o cociente LCR:suero ≤ 0.4); proteínas
+        altas (> 0.4 g/L); tinción de Gram y cultivo; recuento de leucocitos
+        polimorfonucleares elevado.
+      - **Hemocultivo** donde sea posible; la **PCR múltiple en LCR** (donde
+        esté disponible) identifica rápidamente el patógeno y orienta el desescalamiento.
+      - **Precaución — hipertensión intracraneal:** sopese el valor de la PL frente al riesgo;
+        ante la duda, **retrase la PL e inicie el tratamiento** de la sospecha de
+        meningitis.
+  - type: "prose"
+    title: "Tratamiento antibiótico — inícielo de inmediato"
+    markdown: |
+      Inicie los antibióticos **antes** de los resultados de laboratorio si hay sospecha clínica de
+      meningitis o el LCR es turbio; si hay signos y la PL no es
+      posible, **trate de inmediato** (un retraso de > 6 h aumenta mucho la mortalidad
+      y las secuelas). **La ceftriaxona es el fármaco de elección:**
+      - **Ceftriaxona 50 mg/kg IM/IV cada 12 h**, **o 100 mg/kg una vez al día**
+        (IM profunda o IV lenta en 30–60 min) — **máximo 4 g/día**. Pasado el
+        periodo neonatal es la opción práctica: dosis una o dos veces al día
+        donde el personal de enfermería escasea.
+      - **O cefotaxima 75 mg/kg IM/IV cada 6–8 h (225–300 mg/kg/día).**
+        🛑 **No 50 mg/kg cada 6 h** — eso son 200 mg/kg/día, por debajo de la
+        dosis de meningitis para un niño de más de 4 semanas.
+      - Donde el **S. pneumoniae resistente a la ceftriaxona supere el 1%**, añada
+        **vancomicina 60 mg/kg/día IV** hasta conocer las sensibilidades. Donde la
+        resistencia es baja, la cefalosporina **sola** es adecuada.
+      - **Último recurso** (solo si no hay cefalosporinas y no se conoce
+        resistencia al cloranfenicol/a los betalactámicos): **cloranfenicol 25 mg/kg
+        IM/IV cada 6 h + ampicilina 75 mg/kg cada 6 h (300 mg/kg/día,
+        máx. 12 g/día)** — la dosis de meningitis, no la dosis de sepsis de 50 mg/kg —
+        o cloranfenicol +
+        **bencilpenicilina 60 mg/kg (100 000 U/kg) cada 6 h**.
+      - **Duración:** **7–10 días** en la mayoría; **5–7 días** pueden bastar en un
+        caso no complicado con mejoría rápida; **prolongue a 10–14 días**
+        en la meningitis neumocócica o complicada o si la respuesta es lenta.
+
+      Revise el tratamiento cuando estén los resultados del LCR. Una vez que mejore, continúe
+      con la cefalosporina de tercera generación diaria, o cloranfenicol oral
+      (salvo que esté desnutrido o tenga diarrea — entonces dé el **ciclo completo
+      por vía parenteral**).
+  - type: "prose"
+    title: "Mala respuesta — busque complicaciones"
+    markdown: |
+      - **Derrame subdural o absceso cerebral** — fiebre persistente más signos
+        neurológicos focales o disminución de la conciencia → remita para pruebas de imagen/
+        atención especializada.
+      - Busque **otros focos de infección** (celulitis en los sitios de inyección,
+        artritis, osteomielitis).
+      - **Repita la PL a los 3–5 días** si la fiebre persiste y el niño no
+        mejora; busque un descenso del recuento de leucocitos y un aumento de la glucosa.
+  - type: "prose"
+    title: "Corticoides"
+    callout: true
+    markdown: |
+      **Los corticoides no son de rutina aquí.** Múltiples ensayos y la revisión
+      Cochrane no hallaron **beneficio en la mortalidad ni en las secuelas en entornos de
+      bajos ingresos**, donde los pacientes consultan más tarde y más graves, y **no se
+      demostró beneficio en los pacientes VIH positivos** — una gran parte de esta
+      población. La evidencia de los países de altos ingresos (menos hipoacusia, menos
+      secuelas neurológicas, menor mortalidad) no es extrapolable.
+
+      **Si se usan**, limítelos a un **niño que consulta precozmente con sospecha de
+      meningitis neumocócica o por Hib** — es donde se concentra el
+      beneficio (neumocócica: mortalidad; Hib en niños: hipoacusia grave,
+      RR ≈ 0.34). **No hay beneficio en la enfermedad meningocócica** ni
+      con microorganismos distintos de Haemophilus en los niños, y la vacunación conjugada está
+      reduciendo el grupo que podría beneficiarse.
+
+      **Dexametasona 0.15 mg/kg IV cada 6 h durante 4 días** (= 0.6 mg/kg/día,
+      que superó a 0.8 mg/kg/día en un metaanálisis pediátrico), administrada
+      **con la primera dosis de antibiótico o justo antes** — como muy tarde hasta unas 4 h
+      después. **Iniciarla tarde no es útil; dela en ese momento o
+      no la dé.**
+
+      **NO la dé** en: **recién nacidos** (datos insuficientes), meningitis por **Listeria
+      monocytogenes** (mayor mortalidad), **sospecha de malaria
+      cerebral** o **sospecha de encefalitis viral**. **Sí** se recomienda
+      en toda meningitis **tuberculosa**
+      ([§6.3.3](topic:who-imci-6-3-3-tb-meningitis)).
+  - type: "prose"
+    title: "Antimalárico (zonas palúdicas)"
+    markdown: |
+      Haga un frotis de sangre o una PDR — **la malaria grave entra en el diagnóstico diferencial**. Trate
+      con un antimalárico eficaz si se diagnostica malaria, o de forma presuntiva
+      si no se puede hacer un frotis.
+  - type: "prose"
+    title: "Cuidados de soporte"
+    markdown: |
+      - **Convulsiones:** diazepam rectal/IV ([Cuadro 9](topic:who-imci-chart9-diazepam));
+        trate las convulsiones repetidas con un anticonvulsivo preventivo (fenitoína
+        o fenobarbital).
+      - **Hipoglucemia:** mida la glucemia; dé **2 ml/kg de dextrosa al 10%** si está baja
+        ([Cuadro 10](topic:who-imci-chart10-glucose)).
+      - **Niño inconsciente:** mantenga la vía aérea abierta; posición de recuperación; cámbielo de postura
+        cada 2 h; que no esté acostado en una cama mojada; cuide los puntos de presión.
+      - **Oxígeno** si hay convulsiones, neumonía con hipoxia (SpO₂ ≤ 90%),
+        cianosis, tiraje intenso o FR > 70/min.
+      - **Líquidos:** la meningitis conlleva riesgo de **SIADH** (sobrehidratación → edema
+        cerebral), pero la hipohidratación perjudica la perfusión — corrija la deshidratación, pero
+        algunos niños solo necesitan el **50–75% del mantenimiento IV** en los primeros 2
+        días. Vigile la sobrecarga de líquidos (edema palpebral, hepatomegalia, crepitantes
+        basales).
+      - **Nutrición:** aliméntelo en cuanto sea seguro (lactancia materna o SNG si hay riesgo de
+        aspiración); continúe midiendo la glucemia.
+  - type: "prose"
+    title: "Vigilancia, complicaciones y seguimiento"
+    markdown: |
+      - **Vigilancia:** enfermería controla la conciencia y los signos vitales (incluido el tamaño
+        pupilar) **cada 3 h durante 24 h**, luego cada 6 h; el médico al menos dos veces
+        al día.
+      - **Complicaciones — agudas:** convulsiones (pueden ser focales → peor
+        pronóstico), choque, hiponatremia. **A largo plazo:** hipoacusia
+        neurosensorial, problemas motores/del desarrollo, epilepsia.
+      - **Seguimiento:** la sordera neurosensorial es frecuente — organice una **evaluación
+        auditiva 1 mes después del alta**; mida el perímetro cefálico
+        del lactante; remita a fisioterapia si hay daño neurológico.

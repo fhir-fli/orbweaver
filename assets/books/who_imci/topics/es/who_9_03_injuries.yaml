@@ -1,0 +1,33 @@
+# translated-from-sha256: b6079f46eac35265d929aaf8e35e9204cc9760c8185604042e14959d8b63457a
+topic:
+  id: "who-imci-9-3-injuries"
+  title: "Traumatismos"
+  list_subtitle: "9.3 · quemaduras · cabeza · tórax · abdomen · fracturas · heridas"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["cirugía", "lesiones", "traumatismo", "pediátrico"]
+  aliases:
+  - "Traumatismos"
+  - "Trauma"
+  category: "medical"
+  page_number: 269
+  blocks:
+  - type: "prose"
+    title: "El problema quirúrgico más frecuente de los niños"
+    highlight: true
+    markdown: |
+      Los traumatismos son los **problemas quirúrgicos más frecuentes de los niños**. Un tratamiento
+      adecuado puede evitar la muerte y la discapacidad de por vida — y siempre que
+      sea posible, intente **prevenir** las lesiones infantiles. (Para valorar a los niños
+      con lesiones graves vea el [§1.10](topic:who-imci-1-10-trauma).)
+  - type: "prose"
+    title: "Esta sección abarca"
+    markdown: |
+      - [Quemaduras](topic:who-imci-9-3-1-burns) — profundidad/extensión, reanimación con líquidos.
+      - [Traumatismos craneoencefálicos](topic:who-imci-9-3-2-head-injuries) — las tres C.
+      - [Traumatismos torácicos](topic:who-imci-9-3-3-chest-injuries) — neumotórax,
+        hemotórax, contusión.
+      - [Traumatismos abdominales](topic:who-imci-9-3-4-abdominal-injuries) — hemorragia
+        interna.
+      - [Fracturas](topic:who-imci-9-3-5-fractures) — férulas, tracción.
+      - [Principios del cuidado de las heridas](topic:who-imci-9-3-6-wound-care) — hemorragia,
+        infección, cierre, tétanos.

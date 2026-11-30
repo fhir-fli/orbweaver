@@ -1,0 +1,54 @@
+# translated-from-sha256: b2a136039c3b5c21e76915d0a2fd979703d7e82615985a309f8cae79e0cd346b
+topic:
+  id: "who-imci-3-12-2-conjunctivitis"
+  title: "Conjuntivitis neonatal"
+  list_subtitle: "3.12.2 · ojos pegajosos frente a oftalmía neonatal"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07 (2021 CDC STI guidelines)"
+  tags: ["conjuntivitis", "oftalmía neonatal", "gonocócica", "ceftriaxona", "cefotaxima", "recién nacido", "pediátrico"]
+  aliases:
+  - "Oftalmía neonatal"
+  - "Ojos pegajosos"
+  category: "medical"
+  page_number: 66
+  blocks:
+  - type: "prose"
+    title: "Ojos pegajosos y conjuntivitis leve"
+    highlight: true
+    markdown: |
+      Trate de forma **ambulatoria** si el niño no tiene otro problema grave.
+      - Enseñe a la madre a **lavar los ojos** con agua o leche materna,
+        y a aplicar la pomada — debe **lavarse las manos** antes y
+        después.
+      - Lave los ojos y aplique **pomada oftálmica de tetraciclina al 1% o de cloranfenicol
+        cuatro veces al día durante 5 días** (la **eritromicina al 0.5%** es una
+        alternativa donde la haya).
+  - type: "prose"
+    title: "Conjuntivitis grave (oftalmía neonatal)"
+    markdown: |
+      Mucho pus y/o tumefacción de los párpados suele indicar una infección
+      **gonocócica**. Trate en **régimen de ingreso** (**riesgo de ceguera**), con
+      **revisión dos veces al día**.
+      - **Lave los ojos** para eliminar el pus.
+      - Dé **ceftriaxona 25–50 mg/kg** (**máximo 250 mg**) IM/IV en
+        dosis única.
+      - **La ceftriaxona es aceptable aquí en dosis única**, pese a la
+        precaución neonatal general — esa precaución se refiere al **desplazamiento de la
+        bilirrubina y la precipitación con calcio con exposiciones repetidas o a dosis altas**,
+        no a una sola dosis para una infección ocular.
+      - **Sustitúyala por cefotaxima 100 mg/kg IM/IV**, también en dosis única, en un
+        recién nacido **ictérico o prematuro** (la ceftriaxona desplaza la bilirrubina
+        → kernícterus) o que **reciba líquidos IV con calcio**
+        (precipitación mortal de ceftriaxona y calcio)
+        ([vea §3.9](topic:who-imci-3-9-meningitis)).
+      - Una dosis basta para la infección **ocular no diseminada**.
+        La infección diseminada o la meningitis requieren un **ciclo completo de
+        varios días**.
+      - Aplique también **pomada oftálmica de tetraciclina o cloranfenicol**.
+  - type: "prose"
+    title: "Trate a los padres"
+    markdown: |
+      Trate también a la **madre y su pareja** de las infecciones de transmisión
+      sexual: **ceftriaxona 500 mg IM en dosis única** para la gonorrea
+      (la amoxicilina y la espectinomicina ya no son adecuadas), más
+      **doxiciclina** para la **Chlamydia** salvo que se haya descartado. Consulte
+      las guías de control de las ITS.

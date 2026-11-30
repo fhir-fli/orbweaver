@@ -1,0 +1,45 @@
+# translated-from-sha256: 6a81950351aff08cfd3e65140b994b67aeccd61b0e02ac754dd5f074919b72a8
+topic:
+  id: "who-imci-7-5-1-eye-problems"
+  title: "Problemas oculares"
+  list_subtitle: "7.5.1 · vitamina A · proteja la córnea"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["problemas oculares", "DAG", "vitamina A", "ulceración corneal", "queratomalacia", "pediátrico"]
+  aliases:
+  - "Problemas oculares en la DAG"
+  category: "medical"
+  page_number: 217
+  blocks:
+  - type: "prose"
+    title: "Vitamina A ante cualquier signo ocular de déficit"
+    highlight: true
+    markdown: |
+      Si el niño tiene algún **signo ocular de déficit de vitamina A**, dé **vitamina
+      A oral los días 1, 2 y 15**:
+      - **< 6 meses:** **50 000 UI**
+      - **6–12 meses:** **100 000 UI**
+      - **niños mayores:** **200 000 UI**
+
+      Si la **primera dosis se dio en el centro que remitió al niño**, dé las dos dosis
+      restantes los **días 2 y 15**.
+
+      **El día 15 es un día fijo, no "al menos 2 semanas después".** La redacción más laxa
+      corresponde a la antigua pauta genérica de la xeroftalmía; en la emaciación grave la
+      pauta es días 1, 2 y 15.
+  - type: "prose"
+    title: "Opacidad o ulceración corneal — proteja el ojo"
+    callout: true
+    markdown: |
+      Si los ojos muestran **opacidad o ulceración corneal**, dé los siguientes
+      cuidados adicionales para **prevenir la rotura corneal y la extrusión del cristalino**:
+      - Instile **gotas oftálmicas de cloranfenicol o tetraciclina 4 veces al día**, según
+        sea necesario, durante **7–10 días**.
+      - Instile **gotas oftálmicas de atropina, una gota 3 veces al día, durante 3–5 días**.
+      - **Cubra** con parches oculares empapados en suero salino.
+      - **Vende** el ojo o los ojos.
+
+      **La ulceración corneal es una urgencia ocular** — sin tratamiento, puede
+      progresar a **perforación y ceguera permanente en cuestión de horas**. Busque la
+      **derivación a oftalmología** donde sea posible. Explore los ojos con **mucha
+      suavidad** — los niños con déficit de vitamina A tienen fotofobia y mantienen los
+      ojos cerrados.

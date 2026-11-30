@@ -1,0 +1,43 @@
+# translated-from-sha256: 8ad9ada0c662d6a24712f915b6e4e6cba1344cb028786ac3ca56aca1bf407a6c
+topic:
+  id: "who-imci-2-4-labs"
+  title: "Pruebas de laboratorio"
+  list_subtitle: "2.4 · pruebas básicas para todo hospital pequeño"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07-02"
+  tags: ["laboratorio", "pruebas", "frotis de sangre", "lcr", "hemocultivo", "pediátrico"]
+  aliases:
+  - "Pruebas"
+  category: "medical"
+  page_number: 43
+  blocks:
+  - type: "prose"
+    title: "Orientadas por la anamnesis y la exploración"
+    highlight: true
+    markdown: |
+      Las pruebas se **orientan** según la anamnesis y la exploración para
+      **acotar el diferencial** — no se piden a ciegas.
+  - type: "prose"
+    title: "Pruebas básicas — todo hospital pediátrico pequeño"
+    markdown: |
+      - **Hb** o hematocrito
+      - **Hemograma completo**
+      - **Frotis de sangre o PDR de paludismo** — confirme por parasitología **antes**
+        de dar antipalúdicos (PDR donde no haya microscopía de calidad)
+      - **Glucemia**
+      - **Microscopía del LCR**
+      - **Análisis de orina** (incluida la microscopía)
+      - **Grupo sanguíneo y pruebas cruzadas**
+      - **Prueba del VIH** — los lactantes **< 18 meses** necesitan una **prueba virológica (NAT)**
+        (PCR de ADN/ARN); las pruebas de anticuerpos solo son fiables a partir de los **18
+        meses**, ya que antes persisten los anticuerpos maternos
+      - Recién nacidos enfermos **< 1 semana:** la **bilirrubina sérica** también es esencial
+  - type: "prose"
+    title: "Otras pruebas valiosas"
+    markdown: |
+      **Pulsioximetría**, **radiografía de tórax**, **microscopía de heces**, **hemocultivos**,
+      y **Xpert MTB/RIF (Ultra) en heces** ante sospecha de TB cuando el
+      niño no puede expectorar — las indicaciones figuran en los capítulos
+      correspondientes. Obtenga **hemocultivos antes de iniciar antibióticos** ante
+      sospecha de sepsis o enfermedad febril grave: la resistencia creciente de los
+      patógenos del torrente sanguíneo a los fármacos de primera línea (p. ej., ceftriaxona) hace que el
+      tratamiento guiado por cultivo sea cada vez más importante donde la capacidad lo permita.

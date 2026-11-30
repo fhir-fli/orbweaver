@@ -1,0 +1,40 @@
+# translated-from-sha256: 9c708af0ed3dd46d1a911a7ae84f81e9c2f31baf9866bf30a283a55fad015c1e
+topic:
+  id: "who-imci-9-4-3-bowel-obstruction"
+  title: "Obstrucción intestinal (después del periodo neonatal)"
+  list_subtitle: "9.4.3 · hernia · adherencias · Ascaris"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Chart 7"
+  tags: ["cirugía", "obstrucción intestinal", "adherencias", "ascaris", "pediátrico"]
+  aliases:
+  - "Obstrucción intestinal (niño mayor)"
+  category: "medical"
+  page_number: 283
+  blocks:
+  - type: "prose"
+    title: "Causas después del periodo neonatal"
+    highlight: true
+    markdown: |
+      La obstrucción intestinal puede deberse a **hernias incarceradas, adherencias**
+      (cicatrices de una cirugía previa), **infección por Ascaris** o
+      [invaginación intestinal](topic:who-imci-9-4-4-intussusception).
+  - type: "prose"
+    title: "Diagnóstico"
+    markdown: |
+      El **nivel** determina la presentación:
+      - **Proximal** → vómitos con mínima distensión.
+      - **Distal** → distensión, con vómitos más tardíos.
+      - Típicamente **dolor abdominal cólico, distensión y ausencia de gases**.
+      - Pueden verse ondas peristálticas a través de la pared abdominal.
+      - La **radiografía de abdomen** muestra asas distendidas con **niveles hidroaéreos**.
+  - type: "prose"
+    title: "Tratamiento"
+    callout: true
+    markdown: |
+      - **No dé nada por vía oral;** reanimación con líquidos (la mayoría ha estado vomitando y
+        está deshidratada). En el choque, dé **10–20 ml/kg por bolo en
+        30–60 min**, revalorando después de cada uno ([Cuadro 7](topic:who-imci-chart7-iv-fluids-shock);
+        **sin bolo** en el choque compensado sin UCI; vigile la sobrecarga); si está
+        deshidratado sin choque, 10–20 ml/kg de solución de Darrow a la mitad /
+        solución salina normal + glucosa al 5% en 20 min.
+      - Coloque una **sonda nasogástrica** para aliviar los vómitos y descomprimir el intestino.
+      - **Valoración urgente** por un cirujano con experiencia en cirugía pediátrica.

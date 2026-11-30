@@ -1,0 +1,82 @@
+# translated-from-sha256: 11a0deab8061b7ba7d56a48ad5b79a25dc6a293c38986d561ac143a975bdcc3f
+topic:
+  id: "who-imci-5-2-2-some-dehydration"
+  title: "Algún grado de deshidratación (Plan B)"
+  list_subtitle: "5.2.2 · SRO en 4 h · zinc · alimentación"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013) · OpenEvidence-reviewed 2026-07"
+  tags: ["algún grado de deshidratación", "plan B", "SRO", "rehidratación oral", "zinc", "alimentación", "pediátrico"]
+  aliases:
+  - "Plan B de la diarrea"
+  - "Algún grado de deshidratación"
+  category: "medical"
+  page_number: 132
+  blocks:
+  - type: "prose"
+    title: "Diagnóstico"
+    highlight: true
+    markdown: |
+      **Algún grado de deshidratación** si hay **dos o más** de: inquietud/irritabilidad;
+      **sediento, bebe con avidez**; ojos hundidos; el pliegue cutáneo regresa lentamente.
+      Dé **SRO** durante las primeras **4 h** en el centro mientras se vigila al niño
+      y se enseña a la madre a prepararlas y administrarlas.
+  - type: "prose"
+    title: "Tratamiento — SRO en las primeras 4 h (Plan B)"
+    markdown: |
+      - Dé las SRO según el **peso del niño** (o la edad si no se conoce el peso) durante
+        **4 h** — cantidad ≈ **peso (kg) × 75 ml**. Si el niño quiere más,
+        dele más.
+      - Enseñe a la madre cómo: una **cucharadita cada 1–2 min** en un niño < 2
+        años; sorbos frecuentes de una taza en un niño mayor.
+      - **Si el niño vomita**, espere **10 min** y luego continúe más despacio (p. ej.,
+        una cucharada cada 2–3 min).
+      - **Continúe la lactancia materna** siempre que el niño quiera.
+  - type: "table"
+    title: "Cuadro 14 · Cantidad de SRO en las primeras 4 h"
+    column_flex: [3, 4]
+    columns: ["Edad / peso", "SRO en 4 h"]
+    rows:
+    - cells: ["**< 4 meses** (< 6 kg)", "200–400 ml"]
+    - cells: ["**4 – < 12 meses** (6 – < 10 kg)", "400–700 ml"]
+    - cells: ["**12 meses – < 2 años** (10 – < 12 kg)", "700–900 ml"]
+    - cells: ["**2 – 5 años** (12–19 kg)", "900–1400 ml"]
+  - type: "prose"
+    title: "A las 4 h — revalore y reclasifique"
+    markdown: |
+      Revalore y clasifique la deshidratación, y luego elija el plan para continuar:
+      - **sin deshidratación** → **Plan A** ([§5.2.3](topic:who-imci-5-2-3-no-dehydration))
+      - **sigue con algún grado de deshidratación** → repita el **Plan B** otras 4 h y empiece
+        a ofrecer alimentos, leche o zumo
+      - **deshidratación grave** → **Plan C** ([§5.2.1](topic:who-imci-5-2-1-severe-dehydration)).
+
+      Inicie la **alimentación** en el centro. Si la madre debe irse antes de las 4 h,
+      enséñele a preparar las SRO en casa y dele sobres suficientes para terminar la
+      rehidratación más **2 días más**.
+  - type: "prose"
+    title: "Zinc"
+    markdown: |
+      Dé **zinc** durante **10–14 días**:
+      - **< 6 meses:** **½ comprimido (10 mg)** al día
+      - **≥ 6 meses:** **1 comprimido (20 mg)** al día
+
+      En los lactantes, disuelva el comprimido en un poco de agua limpia, leche materna extraída
+      o SRO.
+
+      **Las dosis más bajas también funcionan:** un ensayo grande (NEJM 2020) halló que **5 mg y
+      10 mg/día no son inferiores a 20 mg** en la duración de la diarrea y la frecuencia
+      de las deposiciones, con **significativamente menos vómitos**. **20 mg sigue siendo el
+      estándar de la OMS** (aún no revisado formalmente), pero una dosis menor es una opción
+      razonable si los vómitos limitan la adherencia.
+  - type: "prose"
+    title: "Alimentación"
+    markdown: |
+      - Durante el periodo inicial de rehidratación de 4 h, **no dé ningún alimento salvo la leche
+        materna** — los niños amamantados deben seguir mamando con frecuencia.
+      - A las 4 h, si sigue con algún grado de deshidratación y continúan las SRO, **dé alimentos
+        cada 3–4 h**.
+      - **Todos los niños > 6 meses** deben recibir algún alimento **antes
+        del alta**.
+      - Alimentos recomendados: **cereal/alimento feculento mezclado con legumbres, verduras
+        y carne o pescado** (con 1–2 cucharaditas de aceite vegetal); alimentos complementarios
+        locales de AIEPI; **zumo de fruta fresca o plátano machacado** por el
+        potasio. Ofrezca comida al menos **seis veces al día**, continúe cuando la
+        diarrea cese, y dé **una comida adicional al día durante 2 semanas**.

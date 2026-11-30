@@ -1,0 +1,64 @@
+# translated-from-sha256: fb97ef587be5f2d9fdb9d8fa3869eb07b59459d0c5eb515ce4bf8add5cb88830
+topic:
+  id: "who-imci-a1-1-injections"
+  title: "Administración de inyecciones"
+  list_subtitle: "A1.1 · IM · subcutánea · intradérmica"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + CDC/WHO immunization"
+  tags: ["procedimientos", "inyección", "intramuscular", "subcutánea", "intradérmica", "anexo 1", "pediátrico"]
+  aliases:
+  - "Inyecciones"
+  - "Inyección intramuscular"
+  category: "medical"
+  page_number: 335
+  blocks:
+  - type: "prose"
+    title: "Principios generales"
+    highlight: true
+    markdown: |
+      - Averigüe si el niño ha tenido **reacciones adversas** a fármacos en
+        el pasado. **Lávese bien las manos**.
+      - Use **agujas y jeringas desechables**.
+      - **Limpie el sitio** con una solución antiséptica.
+      - **Compruebe la dosis**, cargue la cantidad correcta, y **expulse el
+        aire** antes de inyectar.
+      - Anote siempre el **nombre y la cantidad** del fármaco administrado.
+      - Deseche las jeringas desechables en un **contenedor seguro (para objetos punzantes)**.
+  - type: "prose"
+    title: "A1.1.1 Intramuscular"
+    markdown: |
+      - **Elija el sitio según la edad** (la **cara externa del muslo** —
+        vasto lateral — es el sitio principal en los niños pequeños):
+        - **Lactantes (< 1 año):** cara anterolateral del muslo (**vasto
+          lateral**).
+        - **1–2 años:** vasto lateral o **deltoides**.
+        - **≥ 3 años:** se prefiere el **deltoides**.
+      - **NO use la zona dorsoglútea** (cuadrante superoexterno de la
+        nalga) — **riesgo de lesión del nervio ciático**. Si una zona glútea es
+        inevitable, use la zona **ventroglútea**.
+      - Introduzca la aguja (**calibre 23–25**) en el músculo con un **ángulo de 90°**
+        (45° en el muslo). Retire la aguja y presione firmemente con una torunda sobre
+        el sitio.
+      - La **aspiración** (tirar del émbolo para comprobar si hay sangre) **no es
+        necesaria en las vacunas** (no hay vasos grandes en estos sitios; aumenta
+        el dolor), pero puede mantenerse en las **inyecciones terapéuticas**
+        — si aparece sangre, retire un poco la aguja y vuelva a intentarlo.
+  - type: "prose"
+    title: "A1.1.2 Subcutánea"
+    markdown: |
+      - Elija el sitio como para la inyección IM. Introduzca la aguja (**calibre 23–25**)
+        bajo la piel con un **ángulo de 45°** en la grasa
+        subcutánea — **no entre en el músculo subyacente**.
+      - **Aspire** para asegurarse de que no hay sangre, y luego inyecte despacio.
+      - Retire la aguja y presione firmemente con algodón sobre el sitio.
+  - type: "prose"
+    title: "A1.1.3 Intradérmica"
+    markdown: |
+      - Elija una zona de piel **sana y no infectada** (p. ej., sobre el
+        deltoides).
+      - Estire la piel entre el pulgar y el índice; con la otra mano
+        introduzca despacio la aguja (**calibre 25**), con el **bisel hacia arriba**, unos
+        **2 mm** y casi paralela a la superficie de la piel. Se nota una **resistencia
+        considerable**.
+      - Una **pápula elevada y blanquecina** que muestra la superficie de los folículos
+        pilosos confirma que la inyección se ha puesto **correctamente** (como en la
+        prueba de Mantoux).

@@ -1,0 +1,25 @@
+# translated-from-sha256: d0a7687e6e61cef2a82bd151d370cdbe50bed4c0685ed0571cb780b66121adce
+topic:
+  id: "who-imci-8-3-supportive-care"
+  title: "Cuidados de soporte"
+  list_subtitle: "8.3 · vacunación · cotrimoxazol · nutrición"
+  last_reviewed: "WHO Pocket Book 2nd ed (2013)"
+  tags: ["VIH", "cuidados de soporte", "vacunación", "profilaxis", "pediátrico"]
+  aliases:
+  - "Cuidados de soporte en el VIH"
+  category: "medical"
+  page_number: 240
+  blocks:
+  - type: "prose"
+    title: "Tres pilares junto al TAR"
+    highlight: true
+    markdown: |
+      Además del TAR, tres intervenciones salvan la vida de los niños VIH positivos:
+      - [Vacunación](topic:who-imci-8-3-1-vaccination) — el calendario completo del PAI
+        **más rotavirus, varicela, VPH y meningococo**, con precaución guiada por los
+        CD4 en las vacunas vivas (BCG, fiebre amarilla).
+      - [Profilaxis con cotrimoxazol](topic:who-imci-8-3-2-cotrimoxazole) —
+        previene la PCP y protege frente a las infecciones bacterianas frecuentes,
+        la toxoplasmosis y la malaria.
+      - [Nutrición](topic:who-imci-8-3-3-nutrition) — lactancia materna **hasta los
+        24 meses con TAR**, alimentos ricos en energía, valoración nutricional sistemática.

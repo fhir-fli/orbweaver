@@ -1,0 +1,100 @@
+# translated-from-sha256: 4b9c7494a013666271f34b17425a305681188d5b3a0badcc81a34206da43f1df
+topic:
+  id: "who-imci-chart4-airway"
+  title: "Vía aérea en la respiración obstruida"
+  list_subtitle: "Cuadro 4 de AIEPI · inclinación de la cabeza–elevación del mentón / tracción mandibular"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · 2025 AHA/AAP Peds BLS (no change)"
+  tags: ["vía aérea", "respiración obstruida", "inclinación de la cabeza", "elevación del mentón", "tracción mandibular", "bolsa mascarilla", "aiepi", "pediátrico"]
+  aliases:
+  - "Manejo de la vía aérea"
+  - "Inclinación de la cabeza"
+  - "Tracción mandibular"
+  category: "medical"
+  pages:
+  - page_number: 9
+    blocks:
+    - type: "prose"
+      title: "A: Cuando no se sospecha traumatismo cervical"
+      highlight: true
+      markdown: |
+        **Niño consciente:**
+        1. Inspeccione la boca y retire el cuerpo extraño, si lo hay.
+        2. Aspire las secreciones de la garganta.
+        3. Deje que el niño adopte la posición en que esté más cómodo.
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart04_1.png"
+      caption: "Posición neutra para abrir la vía aérea en un lactante"
+      size: "full"
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart04_2.png"
+      caption: "Posición de inclinación para abrir la vía aérea en un niño mayor"
+      size: "full"
+    - type: "prose"
+      title: "Niño inconsciente"
+      markdown: |
+        1. Incline la cabeza, manténgala inclinada y **eleve el mentón** para abrir la vía aérea.
+          - **Lactante**: posición neutra para abrir la vía aérea
+          - **Niño mayor**: posición de inclinación para abrir la vía aérea
+        2. Inspeccione la boca y retire el cuerpo extraño **solo si es visible**.
+          - **No haga barridos digitales a ciegas.**
+        3. Aspire las secreciones de la garganta.
+        4. Valore la **respuesta** y la **respiración normal**
+           (observe si el tórax se eleva).
+          - Si la respiración está ausente o es insuficiente, **intervenga de inmediato**
+            — no espere a completar una secuencia de evaluación formal.
+  - page_number: 10
+    blocks:
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart04_3.png"
+      caption: "Mire, escuche y sienta la respiración"
+      size: "full"
+    - type: "prose"
+      title: "B: Cuando se sospecha traumatismo cervical o lesión de la columna cervical"
+      highlight: true
+      markdown: |
+        Use la **tracción mandibular** — no incline la cabeza.
+
+        1. Estabilice el cuello como se muestra en el Cuadro 6, y abra la vía aérea.
+        2. Inspeccione la boca y retire el cuerpo extraño **solo si es visible**.
+          - **No haga barridos digitales a ciegas.**
+        3. Aspire las secreciones bajo visión directa.
+        4. Valore la **respuesta** y la **respiración normal**
+           (observe si el tórax se eleva).
+          - Si la respiración está ausente o es insuficiente, **intervenga de inmediato**
+            — no espere a completar una secuencia de evaluación formal.
+    - type: "prose"
+      title: "Tracción mandibular"
+      callout: true
+      markdown: |
+        - Coloque el **cuarto y quinto dedos**
+          detrás del ángulo de la mandíbula
+        - Desplácela hacia arriba de modo que la parte inferior de la
+          mandíbula se proyecte **hacia delante**, a
+          **90° respecto al cuerpo**
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart04_4.png"
+      caption: "Tracción mandibular — cuarto y quinto dedos detrás del ángulo de la mandíbula, proyectándola hacia delante a 90° respecto al cuerpo"
+      size: "full"
+    - type: "prose"
+      title: "Si la tracción mandibular no abre la vía aérea"
+      markdown: |
+        - Use la **inclinación de la cabeza–elevación del mentón**.
+        - **La permeabilidad de la vía aérea tiene prioridad** sobre la preocupación por
+          la inmovilización espinal.
+    - type: "prose"
+      title: "Si sigue sin respirar"
+      markdown: |
+        - **Ventile con bolsa y mascarilla**, idealmente con
+          **bolsa reservorio y oxígeno**.
+        - Dé **1 respiración cada 2–3 segundos** (20–30 respiraciones/min).
+        - **Evite frecuencias de ventilación excesivas** — pueden comprometer
+          la hemodinámica.
+    - type: "image"
+      path: "assets/books/who_imci/images/who_chart04_5.png"
+      caption: "Ventile con bolsa y mascarilla, idealmente con bolsa reservorio y oxígeno"
+      size: "full"
+    - type: "prose"
+      title: "Referencias"
+      markdown: |
+        - OMS, Libro de Bolsillo de Atención Hospitalaria Pediátrica, 2.ª ed. (2013), p.9–10
+        - 2025 AHA/AAP Pediatric BLS Guidelines — Circulation. 2025;152(16_suppl_2):S424–S447

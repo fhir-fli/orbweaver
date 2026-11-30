@@ -1,0 +1,49 @@
+# translated-from-sha256: ab18ff0682aa66805fe2203089d2531a472776c39a13eaf011eb2162b990aaf7
+topic:
+  id: "who-imci-1-9-3-other"
+  title: "Otros envenenamientos"
+  list_subtitle: "1.9.3 · arañas, peces, medusas"
+  last_reviewed: "OpenEvidence-reviewed 2026-07 · WHO PB 2013 + Cochrane 2023 / ARC"
+  tags: ["envenenamiento", "araña", "peces venenosos", "cubomedusa", "antiveneno", "aiepi", "pediátrico"]
+  aliases:
+  - "Picadura de medusa"
+  - "Mordedura de araña"
+  category: "medical"
+  page_number: 38
+  blocks:
+  - type: "prose"
+    title: "General"
+    markdown: |
+      Siga los **mismos principios** que arriba. Dé **antiveneno** (cuando
+      lo haya) ante efectos **locales graves o cualquier efecto sistémico**. La dosis
+      para el veneno de medusa/araña depende de la **cantidad de veneno
+      inoculada** — más alta si hay varias mordeduras, síntomas graves o presentación
+      tardía.
+  - type: "prose"
+    title: "Arañas y peces venenosos"
+    markdown: |
+      - Las **mordeduras de araña** pueden ser dolorosas pero **rara vez causan envenenamiento
+        sistémico**. Existe antiveneno para algunas especies (viuda negra, araña
+        de los plátanos).
+      - Los **peces venenosos** pueden causar un **dolor local muy intenso**; el envenenamiento
+        sistémico es raro.
+      - **Medusas que no son cubomedusas:** la **inmersión en agua caliente (40 °C)** es el
+        primer auxilio más eficaz para el dolor.
+  - type: "prose"
+    title: "⚠ Cubomedusa"
+    callout: true
+    palette:
+      alert: "0xFFD32F2F"
+      alert_fill: "0xFFFDECEA"
+      alert_text: "0xFFB71C1C"
+    markdown: |
+      Las picaduras de cubomedusa pueden ser **rápidamente mortales**.
+      - Aplique **vinagre** para inactivar los nematocistos no descargados, y luego
+        aplique **calor (compresa/agua caliente a 42–45 °C) durante ~45 min** (el paso del calor
+        se basa en **evidencia limitada** para la cubomedusa — el vinagre es
+        el primer paso más firme).
+      - **Evite el agua dulce** (desencadena la descarga de nematocistos). El hielo
+        **no es de primera línea**, pero una **compresa fría/de hielo es una alternativa aceptable
+        si no hay vinagre**.
+      - **Retire con cuidado** los tentáculos adheridos — **NO frote** (frotar
+        descarga más veneno). Puede haber **antiveneno**.
