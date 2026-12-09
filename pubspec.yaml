@@ -22,6 +22,7 @@ dependencies:
 dev_dependencies:
   # sha256 of the English source a translation was made from (test/l10n).
   crypto: ^3.0.6
+  flutter_launcher_icons: ^0.14.4
   flutter_test:
     sdk: flutter
   very_good_analysis: ^9.0.0
@@ -86,3 +87,20 @@ flutter:
           weight: 700
           style: italic
 
+# App icon: fhirfli-icons set. Regenerate with
+# `dart run flutter_launcher_icons`. Linux has no generator; its icon
+# is linux/runner/resources/app_icon.png (the rounded 512 tile).
+flutter_launcher_icons:
+  image_path: "assets/icon/orbweaver-launcher-1024.png"
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  adaptive_icon_background: "#0E1726"
+  adaptive_icon_foreground: "assets/icon/orbweaver-adaptive-foreground-1024.png"
+  # Brings the insect inside Android's 66 dp safe zone (measured).
+  adaptive_icon_foreground_inset: 1
+  web:
+    generate: true
+    image_path: "assets/icon/orbweaver-launcher-1024.png"
+    background_color: "#0E1726"
+    theme_color: "#0E1726"

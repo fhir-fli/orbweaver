@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Orbweaver
+Exec=orbweaver
+Icon=dev.fhirfli.orbweaver
+StartupWMClass=dev.fhirfli.orbweaver
+Terminal=false
+Categories=Utility;
