@@ -22,6 +22,8 @@ dependencies:
 dev_dependencies:
   # sha256 of the English source a translation was made from (test/l10n).
   crypto: ^3.0.6
+  # unimported: a command-line tool, run as `dart run flutter_launcher_icons`;
+  # it writes the app icons from the flutter_launcher_icons block below.
   flutter_launcher_icons: ^0.14.4
   flutter_test:
     sdk: flutter
