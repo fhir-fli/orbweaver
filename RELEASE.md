@@ -20,9 +20,10 @@ signingConfig at it.
 the fhirfli-icons orbweaver set (2026-12-09), in `assets/icon/`; `dart run
 flutter_launcher_icons` writes every Android density, the adaptive icon, all iOS
 entries and the web icons from the `flutter_launcher_icons` block in `pubspec.yaml`.
-The store listings take their own upload: the App Store takes
-`assets/icon/orbweaver-launcher-1024.png` as it is; Play wants 512 × 512, so scale
-that image down.
+The App Store icon is the 1024 entry in the build's asset catalog, so it changes
+with the next iOS build; App Store Connect has no separate icon upload. Play's
+listing icon is a separate upload: `assets/store/play-icon-512.png` (512 × 512,
+32-bit PNG, scaled from `assets/icon/orbweaver-launcher-1024.png`).
 
 **3. There is no privacy policy, and both stores require a URL for every app.**
 This one is cheap here, because the honest policy is almost empty. See below.
