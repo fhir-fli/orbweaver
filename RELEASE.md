@@ -16,15 +16,13 @@ Google Play rejects a debug-signed bundle outright. Create an upload keystore, p
 its details in `android/key.properties` (gitignored), and point the release
 signingConfig at it.
 
-**2. Both platforms still ship the stock Flutter logo.** *(Pipeline ready — only the
-artwork is missing. Drop a square 1024×1024 PNG at `assets/icon/orbweaver.png` and run
-`dart run flutter_launcher_icons`; it writes all five Android densities and all sixteen
-iOS entries. See `assets/icon/README.md` for the three constraints the artwork has to
-survive.)*
-All five Android densities are byte-identical to the Flutter template, and the iOS
-1024 icon is the Flutter logo. Apple rejects placeholder artwork; Play will take it
-but nobody will install it. The icon sets themselves are complete — 5 Android
-densities, 16 iOS entries — so this is artwork, not plumbing.
+**2. ~~Both platforms still ship the stock Flutter logo.~~** Resolved. The icon is
+the fhirfli-icons orbweaver set (2026-12-09), in `assets/icon/`; `dart run
+flutter_launcher_icons` writes every Android density, the adaptive icon, all iOS
+entries and the web icons from the `flutter_launcher_icons` block in `pubspec.yaml`.
+The store listings take their own upload: the App Store takes
+`assets/icon/orbweaver-launcher-1024.png` as it is; Play wants 512 × 512, so scale
+that image down.
 
 **3. There is no privacy policy, and both stores require a URL for every app.**
 This one is cheap here, because the honest policy is almost empty. See below.
